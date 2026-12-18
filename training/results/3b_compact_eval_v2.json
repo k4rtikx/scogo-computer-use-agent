@@ -1,0 +1,630 @@
+{
+  "model": "training/cache/Qwen2.5-Omni-3B",
+  "adapter": "training/outputs/qwen25-omni-3b-compact",
+  "data": "training\\data\\virtual_v2",
+  "output_format": "compact",
+  "swa": {},
+  "next_action": {
+    "records": 24,
+    "exact": 17,
+    "exact_rate": 0.7083,
+    "parsed_rate": 1.0,
+    "avg_latency_ms": 1767.1,
+    "p50_latency_ms": 1622.9,
+    "p95_latency_ms": 2516.4,
+    "avg_prep_ms": 70.0,
+    "avg_gen_ms": 1697.1,
+    "avg_out_tokens": 11.79,
+    "decode_tokens_per_s": 6.9,
+    "samples": [
+      {
+        "id": "t001-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 2663.2,
+        "prep_ms": 36.9,
+        "gen_ms": 2626.3,
+        "out_tokens": 12
+      },
+      {
+        "id": "t001-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "raw": "type OpenSkydive runs real-time computer-use tasks locally.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1897.6,
+        "prep_ms": 21.7,
+        "gen_ms": 1875.9,
+        "out_tokens": 14
+      },
+      {
+        "id": "t001-s3",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1603.7,
+        "prep_ms": 19.1,
+        "gen_ms": 1584.6,
+        "out_tokens": 10
+      },
+      {
+        "id": "t005-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1504.1,
+        "prep_ms": 9.6,
+        "gen_ms": 1494.5,
+        "out_tokens": 12
+      },
+      {
+        "id": "t005-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "Meet the team at nine thirty in the morning."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "Meet the team at nine thirty in the morning."
+        },
+        "raw": "type Meet the team at nine thirty in the morning.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1719.5,
+        "prep_ms": 17.8,
+        "gen_ms": 1701.7,
+        "out_tokens": 12
+      },
+      {
+        "id": "t005-s3",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1622.9,
+        "prep_ms": 20.1,
+        "gen_ms": 1602.7,
+        "out_tokens": 10
+      },
+      {
+        "id": "t009-s1",
+        "category": "notes",
+        "modality": "audio",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1654.4,
+        "prep_ms": 68.1,
+        "gen_ms": 1586.3,
+        "out_tokens": 12
+      },
+      {
+        "id": "t009-s2",
+        "category": "notes",
+        "modality": "audio",
+        "target_action": {
+          "type": "type",
+          "text": "Meet the team at nine thirty in the morning."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "Meet the team at 9:30 in the morning"
+        },
+        "raw": "type Meet the team at 9:30 in the morning",
+        "exact": false,
+        "error": "",
+        "latency_ms": 2061.8,
+        "prep_ms": 69.5,
+        "gen_ms": 1992.3,
+        "out_tokens": 14
+      },
+      {
+        "id": "t009-s3",
+        "category": "notes",
+        "modality": "audio",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1650.8,
+        "prep_ms": 76.3,
+        "gen_ms": 1574.6,
+        "out_tokens": 10
+      },
+      {
+        "id": "t013-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 2516.4,
+        "prep_ms": 1087.2,
+        "gen_ms": 1429.3,
+        "out_tokens": 12
+      },
+      {
+        "id": "t013-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "实时响应和随时打断是最重要的体验。"
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "实时响应和随时打断是最重要的体验。"
+        },
+        "raw": "type 实时响应和随时打断是最重要的体验。",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1777.8,
+        "prep_ms": 19.2,
+        "gen_ms": 1758.7,
+        "out_tokens": 12
+      },
+      {
+        "id": "t013-s3",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1599.5,
+        "prep_ms": 28.7,
+        "gen_ms": 1570.7,
+        "out_tokens": 10
+      }
+    ]
+  },
+  "rollout": {
+    "tasks": 8,
+    "successes": 4,
+    "task_success_rate": 0.5,
+    "per_task": [
+      {
+        "task_id": "t001",
+        "task": "Write a note: OpenSkydive runs real-time computer-use tasks locally.",
+        "category": "notes",
+        "modality": "text",
+        "success": true,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 4992.9,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Notes app icon"
+            },
+            "latency_ms": 1499.1
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "OpenSkydive runs real-time computer-use tasks locally."
+            },
+            "latency_ms": 1820.7
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your note in the Notes app."
+            },
+            "latency_ms": 1592.7
+          }
+        ]
+      },
+      {
+        "task_id": "t005",
+        "task": "Take a note: Meet the team at nine thirty in the morning.",
+        "category": "notes",
+        "modality": "text",
+        "success": true,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 4840.2,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Notes app icon"
+            },
+            "latency_ms": 1510.0
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "Meet the team at nine thirty in the morning."
+            },
+            "latency_ms": 1775.2
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your note in the Notes app."
+            },
+            "latency_ms": 1517.3
+          }
+        ]
+      },
+      {
+        "task_id": "t009",
+        "task": "Save this in Notes: Meet the team at nine thirty in the morning.",
+        "category": "notes",
+        "modality": "audio",
+        "success": false,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 5506.3,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Notes app icon"
+            },
+            "latency_ms": 1611.2
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "Meet the team at 9:30 in the morning"
+            },
+            "latency_ms": 2111.2
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your note in the Notes app."
+            },
+            "latency_ms": 1752.9
+          }
+        ]
+      },
+      {
+        "task_id": "t013",
+        "task": "在笔记里写下：实时响应和随时打断是最重要的体验。",
+        "category": "notes",
+        "modality": "text",
+        "success": true,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 4859.0,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Notes app icon"
+            },
+            "latency_ms": 1496.9
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "实时响应和随时打断是最重要的体验。"
+            },
+            "latency_ms": 1733.4
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your note in the Notes app."
+            },
+            "latency_ms": 1594.2
+          }
+        ]
+      },
+      {
+        "task_id": "t017",
+        "task": "帮我记一条笔记：下周二上午十点开会讨论新版本。",
+        "category": "notes",
+        "modality": "text",
+        "success": true,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 4868.0,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Notes app icon"
+            },
+            "latency_ms": 1499.4
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "下周二上午十点开会讨论新版本。"
+            },
+            "latency_ms": 1767.2
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your note in the Notes app."
+            },
+            "latency_ms": 1576.1
+          }
+        ]
+      },
+      {
+        "task_id": "t019",
+        "task": "Send a message: The new onboarding video is uploaded.",
+        "category": "message",
+        "modality": "text",
+        "success": false,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 4724.7,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1511.5
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "The new onboarding video is uploaded."
+            },
+            "latency_ms": 1599.6
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your message in the Notes app."
+            },
+            "latency_ms": 1585.0
+          }
+        ]
+      },
+      {
+        "task_id": "t023",
+        "task": "Message Skydive Team: The demo went great — thanks everyone!",
+        "category": "message",
+        "modality": "text",
+        "success": false,
+        "status": "done",
+        "steps": 3,
+        "model_calls": 3,
+        "elapsed_ms": 4690.6,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1506.0
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "The demo went great — thanks everyone!"
+            },
+            "latency_ms": 1534.5
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "done",
+              "text": "Saved your message in the Notes app."
+            },
+            "latency_ms": 1624.2
+          }
+        ]
+      },
+      {
+        "task_id": "t027",
+        "task": "给 Skydive Team 发消息：演示很顺利，谢谢大家",
+        "category": "message",
+        "modality": "audio",
+        "success": false,
+        "status": "max_steps",
+        "steps": 6,
+        "model_calls": 6,
+        "elapsed_ms": 11210.5,
+        "trace": [
+          {
+            "step": 1,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1603.4
+          },
+          {
+            "step": 2,
+            "action": {
+              "type": "type",
+              "text": "演示很顺利，谢谢大家。"
+            },
+            "latency_ms": 1874.1
+          },
+          {
+            "step": 3,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1885.6
+          },
+          {
+            "step": 4,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1932.3
+          },
+          {
+            "step": 5,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1912.8
+          },
+          {
+            "step": 6,
+            "action": {
+              "type": "click",
+              "x": 76,
+              "y": 124,
+              "label": "Messages app icon"
+            },
+            "latency_ms": 1944.9
+          }
+        ]
+      }
+    ]
+  },
+  "timestamp": 1797315988.8191466
+}

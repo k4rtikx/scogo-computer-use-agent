@@ -1,0 +1,201 @@
+{
+  "model": "training/cache/Qwen2.5-Omni-3B",
+  "adapter": "training/outputs/qwen25-omni-3b-compact",
+  "data": "training\\data\\virtual_v2",
+  "output_format": "compact",
+  "swa": {},
+  "next_action": {
+    "records": 8,
+    "exact": 7,
+    "exact_rate": 0.875,
+    "parsed_rate": 1.0,
+    "avg_latency_ms": 1571.0,
+    "p50_latency_ms": 1537.7,
+    "p95_latency_ms": 2512.9,
+    "avg_prep_ms": 30.0,
+    "avg_gen_ms": 1541.1,
+    "avg_out_tokens": 12.0,
+    "decode_tokens_per_s": 7.8,
+    "samples": [
+      {
+        "id": "t001-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 2512.9,
+        "prep_ms": 37.4,
+        "gen_ms": 2475.5,
+        "out_tokens": 12
+      },
+      {
+        "id": "t001-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "raw": "type OpenSkydive runs real-time computer-use tasks locally.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1557.7,
+        "prep_ms": 14.8,
+        "gen_ms": 1542.9,
+        "out_tokens": 14
+      },
+      {
+        "id": "t001-s3",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1260.8,
+        "prep_ms": 15.2,
+        "gen_ms": 1245.7,
+        "out_tokens": 10
+      },
+      {
+        "id": "t005-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1347.6,
+        "prep_ms": 9.0,
+        "gen_ms": 1338.6,
+        "out_tokens": 12
+      },
+      {
+        "id": "t005-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "Meet the team at nine thirty in the morning."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "Meet the team at nine thirty in the morning."
+        },
+        "raw": "type Meet the team at nine thirty in the morning.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1407.6,
+        "prep_ms": 14.8,
+        "gen_ms": 1392.9,
+        "out_tokens": 12
+      },
+      {
+        "id": "t005-s3",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1227.9,
+        "prep_ms": 14.3,
+        "gen_ms": 1213.6,
+        "out_tokens": 10
+      },
+      {
+        "id": "t009-s1",
+        "category": "notes",
+        "modality": "audio",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1537.7,
+        "prep_ms": 67.4,
+        "gen_ms": 1470.3,
+        "out_tokens": 12
+      },
+      {
+        "id": "t009-s2",
+        "category": "notes",
+        "modality": "audio",
+        "target_action": {
+          "type": "type",
+          "text": "Meet the team at nine thirty in the morning."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "Meet the team at 9:30 in the morning"
+        },
+        "raw": "type Meet the team at 9:30 in the morning",
+        "exact": false,
+        "error": "",
+        "latency_ms": 1716.0,
+        "prep_ms": 66.9,
+        "gen_ms": 1649.1,
+        "out_tokens": 14
+      }
+    ]
+  },
+  "rollout": {
+    "tasks": 0,
+    "successes": 0,
+    "task_success_rate": 0.0,
+    "per_task": []
+  },
+  "timestamp": 1797315848.3697052
+}

@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-16",
+  "evidence": "E2 for the text tasks only",
+  "source": {
+    "base": "b19c86d279904f5b89a068c953d5dc183b91b325",
+    "state": "Uncommitted working tree. The base identifies the upstream code ancestor. Hashes below identify the first three runs. Later runs specify their own source. Hashes use LF and identify measured paths, not an entire release.",
+    "sha256_lf": {
+      "benchmarks/turn_smoke.py": "8ca2cb16a9ab8e4f96f05448c195dcb2a41482218876b18870b0bbee83cc5cfd",
+      "openskydive/agent.py": "40cc7d9cd7df41831605c802628454641b054df74cfbfadf1c759ce3518b4ace",
+      "openskydive/client/turns.py": "0721d624ca60c1c1044900bb97df2066118188a2593b36b42eaebd04ec33ac65",
+      "openskydive/client/scope.py": "f61e80372dc80a2f0a17715fb8c2281e85d80e1388c7995973cb3ec3bb95fa4b",
+      "openskydive/providers/openai_compat.py": "0737ebc406f9ef315fe06f125ce043a5cb55552ae55bfd0c9117cf9660a597e6",
+      "openskydive/gateway/sglang_realtime.py": "a4850c7a0d58c45344a92b2199365b09ac8e9401bed01553bd1222d85e28a0d1"
+    }
+  },
+  "environment": {
+    "client": "Windows 11, Python 3.12.10",
+    "server": "Ubuntu WSL2, SGLang 1.0.0, PyTorch 2.14.1",
+    "gpu": "NVIDIA GeForce RTX 4070 12 GB",
+    "driver": "610.88",
+    "model": "Qwen3-VL-4B-Instruct-FP8",
+    "served_name": "local-omni",
+    "mem_fraction": 0.63,
+    "max_pixels": 1048576,
+    "context": 4096,
+    "max_running_requests": 2,
+    "max_total_tokens": 4352,
+    "radix_cache": false,
+    "concurrency": 1,
+    "input": "virtual desktop 1280x800, vision_only, no L0, no ASR, no memory, monitor off, balanced, step delay 0, max_steps 6"
+  },
+  "routes": {
+    "step": "In-process test gateway, WebSocket step, constrained compact, normalized model coordinates, KV single.",
+    "direct": "OpenAI-compatible HTTP, single action normalized 0..999 JSON Schema, tools off."
+  },
+  "clock": "Monotonic offsets from starting one virtual task to local observation, action and done events. Excludes model server startup, human input, speech and overlay paint. Step precedes direct. Do not attribute format differences to transport alone.",
+  "checks": "benchmarks/turn_smoke.py compares action receipts and independent virtual state after termination. No retries inside the harness. An ask or a confirmation request fails. These are small development fixtures on a shared layout.",
+  "runs": [
+    {
+      "name": "base_first",
+      "samples": [
+        {"route": "step", "task": "Open Notes", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 125}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 1692, "done_ms": 2026, "observation_ms": [60, 1702]},
+        {"route": "step", "task": "Open Files", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 359, "done_ms": 738, "observation_ms": [7, 367]},
+        {"route": "step", "task": "Point out the Notes icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 126, "to_x": 73, "to_y": 126}], "error_codes": [], "human_requests": 0, "first_action_ms": 534, "done_ms": 534, "observation_ms": [8]},
+        {"route": "step", "task": "Open Files and select expenses.csv", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "click", "x": 343, "y": 290}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 347, "done_ms": 1070, "observation_ms": [8, 355, 738]},
+        {"route": "step", "task": "Open Notes and type Hello world", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 364, "done_ms": 1027, "observation_ms": [7, 421, 675]},
+        {"route": "step", "task": "在笔记里写下：明天开会", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 377, "done_ms": 1064, "observation_ms": [14, 458, 748]},
+        {"route": "direct", "task": "Open Notes", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 81, "y": 126}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 642, "done_ms": 1093, "observation_ms": [8, 648]},
+        {"route": "direct", "task": "Open Files", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 81, "y": 234}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 620, "done_ms": 1166, "observation_ms": [4, 626]},
+        {"route": "direct", "task": "Point out the Notes icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 126}], "error_codes": [], "human_requests": 0, "first_action_ms": 695, "done_ms": 695, "observation_ms": [3]},
+        {"route": "direct", "task": "Open Files and select expenses.csv", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 78, "y": 234}, {"type": "click", "x": 352, "y": 288}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 631, "done_ms": 1863, "observation_ms": [5, 635, 1340]},
+        {"route": "direct", "task": "Open Notes and type Hello world", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 81, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 642, "done_ms": 1494, "observation_ms": [7, 651, 1056]},
+        {"route": "direct", "task": "在笔记里写下：明天开会", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 78, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 648, "done_ms": 1555, "observation_ms": [5, 656, 1087]}
+      ],
+      "summary": {
+        "step": {
+          "passes": 6,
+          "count": 6,
+          "median_first_action_ms": 370.5
+        },
+        "direct": {
+          "passes": 6,
+          "count": 6,
+          "median_first_action_ms": 642.0
+        }
+      }
+    },
+    {
+      "name": "alternate_targets",
+      "samples": [
+        {"route": "step", "task": "Open Photos", "status": "done", "active_app": "photos", "passed": true, "actions": [{"type": "click", "x": 77, "y": 437}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 703, "done_ms": 1088, "observation_ms": [56, 731]},
+        {"route": "step", "task": "Point out the Files icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "rect", "x": 47, "y": 197, "to_x": 111, "to_y": 266}], "error_codes": [], "human_requests": 0, "first_action_ms": 465, "done_ms": 465, "observation_ms": [8]},
+        {"route": "step", "task": "Open Files and select roadmap.md", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "click", "x": 343, "y": 234}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 336, "done_ms": 1134, "observation_ms": [7, 343, 815]},
+        {"route": "step", "task": "在笔记里写下：周五复盘", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 359, "done_ms": 1178, "observation_ms": [7, 469, 875]},
+        {"route": "direct", "task": "Open Photos", "status": "done", "active_app": "photos", "passed": true, "actions": [{"type": "click", "x": 81, "y": 439}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 611, "done_ms": 1155, "observation_ms": [4, 616]},
+        {"route": "direct", "task": "Point out the Files icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 234}], "error_codes": [], "human_requests": 0, "first_action_ms": 689, "done_ms": 689, "observation_ms": [2]},
+        {"route": "direct", "task": "Open Files and select roadmap.md", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 81, "y": 234}, {"type": "click", "x": 352, "y": 236}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 621, "done_ms": 1929, "observation_ms": [3, 626, 1435]},
+        {"route": "direct", "task": "在笔记里写下：周五复盘", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 79, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 634, "done_ms": 1656, "observation_ms": [4, 639, 1162]}
+      ],
+      "summary": {
+        "step": {
+          "passes": 4,
+          "count": 4,
+          "median_first_action_ms": 412.0
+        },
+        "direct": {
+          "passes": 4,
+          "count": 4,
+          "median_first_action_ms": 627.5
+        }
+      }
+    },
+    {
+      "name": "base_repeat",
+      "samples": [
+        {"route": "step", "task": "Open Notes", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 125}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 676, "done_ms": 902, "observation_ms": [56, 701]},
+        {"route": "step", "task": "Open Files", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 332, "done_ms": 596, "observation_ms": [7, 340]},
+        {"route": "step", "task": "Point out the Notes icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 126, "to_x": 73, "to_y": 126}], "error_codes": [], "human_requests": 0, "first_action_ms": 512, "done_ms": 512, "observation_ms": [8]},
+        {"route": "step", "task": "Open Files and select expenses.csv", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "click", "x": 343, "y": 290}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 341, "done_ms": 1041, "observation_ms": [8, 348, 722]},
+        {"route": "step", "task": "Open Notes and type Hello world", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 356, "done_ms": 980, "observation_ms": [7, 407, 649]},
+        {"route": "step", "task": "在笔记里写下：明天开会", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 357, "done_ms": 1010, "observation_ms": [7, 437, 705]},
+        {"route": "direct", "task": "Open Notes", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 81, "y": 126}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 612, "done_ms": 1062, "observation_ms": [7, 617]},
+        {"route": "direct", "task": "Open Files", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 81, "y": 234}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 614, "done_ms": 1157, "observation_ms": [4, 622]},
+        {"route": "direct", "task": "Point out the Notes icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 126}], "error_codes": [], "human_requests": 0, "first_action_ms": 679, "done_ms": 679, "observation_ms": [3]},
+        {"route": "direct", "task": "Open Files and select expenses.csv", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 78, "y": 234}, {"type": "click", "x": 352, "y": 288}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 616, "done_ms": 1853, "observation_ms": [4, 621, 1323]},
+        {"route": "direct", "task": "Open Notes and type Hello world", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 81, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 628, "done_ms": 1510, "observation_ms": [3, 633, 1039]},
+        {"route": "direct", "task": "在笔记里写下：明天开会", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 78, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 628, "done_ms": 1512, "observation_ms": [3, 635, 1040]}
+      ],
+      "summary": {
+        "step": {
+          "passes": 6,
+          "count": 6,
+          "median_first_action_ms": 356.5
+        },
+        "direct": {
+          "passes": 6,
+          "count": 6,
+          "median_first_action_ms": 622.0
+        }
+      }
+    },
+    {
+      "name": "post_interrupt_base",
+      "sha256_lf": {
+        "benchmarks/turn_smoke.py": "8ca2cb16a9ab8e4f96f05448c195dcb2a41482218876b18870b0bbee83cc5cfd",
+        "openskydive/agent.py": "d370ba6a55a96813d841130612ee90db5bf91bd7b095443f68be3c0aabb174c3",
+        "openskydive/client/turns.py": "0721d624ca60c1c1044900bb97df2066118188a2593b36b42eaebd04ec33ac65",
+        "openskydive/client/scope.py": "e78248a62114681c0a766b3b68a382942b7d69bd232d1d15f80bd558e3b0ad7b",
+        "openskydive/providers/openai_compat.py": "0737ebc406f9ef315fe06f125ce043a5cb55552ae55bfd0c9117cf9660a597e6",
+        "openskydive/gateway/sglang_realtime.py": "7ad51cc7f3395e4de113eae6eb4e3d08c0387658c877293deeaaa8eb818d33aa",
+        "openskydive/server.py": "e31aafa47f70e45691f4d193b3a9473c38a734c1b2ec25763644a345209eb95a",
+        "openskydive/routing.py": "5c82176f9b6ad073b2fc129b6f16a0534d0d1f90d7523a465de4ed56f24388be"
+      },
+      "samples": [
+        {"route": "step", "task": "Open Notes", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 125}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 2779, "done_ms": 3105, "observation_ms": [61, 2789]},
+        {"route": "step", "task": "Open Files", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 357, "done_ms": 724, "observation_ms": [8, 366]},
+        {"route": "step", "task": "Point out the Notes icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 126, "to_x": 73, "to_y": 126}], "error_codes": [], "human_requests": 0, "first_action_ms": 529, "done_ms": 529, "observation_ms": [8]},
+        {"route": "step", "task": "Open Files and select expenses.csv", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "click", "x": 343, "y": 290}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 339, "done_ms": 1077, "observation_ms": [8, 355, 741]},
+        {"route": "step", "task": "Open Notes and type Hello world", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 363, "done_ms": 1032, "observation_ms": [8, 418, 673]},
+        {"route": "step", "task": "在笔记里写下：明天开会", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 378, "done_ms": 1055, "observation_ms": [11, 460, 747]},
+        {"route": "direct", "task": "Open Notes", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 81, "y": 126}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 621, "done_ms": 1082, "observation_ms": [7, 627]},
+        {"route": "direct", "task": "Open Files", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 81, "y": 234}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 631, "done_ms": 1188, "observation_ms": [3, 638]},
+        {"route": "direct", "task": "Point out the Notes icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 126}], "error_codes": [], "human_requests": 0, "first_action_ms": 684, "done_ms": 684, "observation_ms": [3]},
+        {"route": "direct", "task": "Open Files and select expenses.csv", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 78, "y": 234}, {"type": "click", "x": 352, "y": 288}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 615, "done_ms": 1813, "observation_ms": [4, 625, 1325]},
+        {"route": "direct", "task": "Open Notes and type Hello world", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 81, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 617, "done_ms": 1460, "observation_ms": [3, 621, 1023]},
+        {"route": "direct", "task": "在笔记里写下：明天开会", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 78, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 630, "done_ms": 1482, "observation_ms": [4, 638, 1043]}
+      ],
+      "summary": {
+        "step": {
+          "passes": 6,
+          "count": 6,
+          "median_first_action_ms": 370.5
+        },
+        "direct": {
+          "passes": 6,
+          "count": 6,
+          "median_first_action_ms": 625.5
+        }
+      }
+    },
+    {
+      "name": "post_interrupt_alternate_targets",
+      "same_source_as": "post_interrupt_base",
+      "samples": [
+        {"route": "step", "task": "Open Photos", "status": "done", "active_app": "photos", "passed": true, "actions": [{"type": "click", "x": 77, "y": 437}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 677, "done_ms": 1082, "observation_ms": [57, 715]},
+        {"route": "step", "task": "Point out the Files icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "rect", "x": 47, "y": 197, "to_x": 111, "to_y": 266}], "error_codes": [], "human_requests": 0, "first_action_ms": 461, "done_ms": 461, "observation_ms": [8]},
+        {"route": "step", "task": "Open Files and select roadmap.md", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "click", "x": 343, "y": 234}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 362, "done_ms": 1245, "observation_ms": [8, 372, 890]},
+        {"route": "step", "task": "在笔记里写下：周五复盘", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 381, "done_ms": 1198, "observation_ms": [11, 492, 894]},
+        {"route": "direct", "task": "Open Photos", "status": "done", "active_app": "photos", "passed": true, "actions": [{"type": "click", "x": 81, "y": 439}, {"type": "done"}], "error_codes": [], "human_requests": 0, "first_action_ms": 613, "done_ms": 1155, "observation_ms": [7, 617]},
+        {"route": "direct", "task": "Point out the Files icon", "status": "done", "active_app": null, "passed": true, "actions": [{"type": "annotate", "shape": "circle", "x": 73, "y": 234}], "error_codes": [], "human_requests": 0, "first_action_ms": 690, "done_ms": 691, "observation_ms": [4]},
+        {"route": "direct", "task": "Open Files and select roadmap.md", "status": "done", "active_app": "files", "passed": true, "actions": [{"type": "click", "x": 81, "y": 234}, {"type": "click", "x": 352, "y": 236}, {"type": "done"}], "error_codes": [], "human_requests": 0, "selected": true, "first_action_ms": 617, "done_ms": 1916, "observation_ms": [4, 623, 1426]},
+        {"route": "direct", "task": "在笔记里写下：周五复盘", "status": "done", "active_app": "notes", "passed": true, "actions": [{"type": "click", "x": 79, "y": 126}, {"type": "type"}, {"type": "done"}], "error_codes": [], "human_requests": 0, "exact_text": true, "first_action_ms": 636, "done_ms": 1712, "observation_ms": [4, 644, 1221]}
+      ],
+      "summary": {
+        "step": {
+          "passes": 4,
+          "count": 4,
+          "median_first_action_ms": 421.0
+        },
+        "direct": {
+          "passes": 4,
+          "count": 4,
+          "median_first_action_ms": 626.5
+        }
+      }
+    }
+  ],
+  "development_diagnostics": [
+    {
+      "stage": "Earlier direct pixel JSON",
+      "failures": "Open Files failed. The single-location task drew four marks before ending."
+    },
+    {
+      "stage": "Earlier normalized schema",
+      "failures": "Three iterations had missing annotation coordinates, extra clicks, or repeated marks. An earlier apparent pass relied on an overly narrow schema."
+    },
+    {
+      "stage": "Completion without a marker",
+      "failures": "Before the single-location check, direct returned only done. During refinement, step emitted an incomplete annotation, including a run where whitespace exhausted the compact token budget."
+    },
+    {
+      "stage": "First extended tasks before D015",
+      "failures": "Both transports typed the Chinese text five times. Step requested confirmation twice after selection, both requests were rejected by the harness. This trial failed even though the item was still selected.",
+      "trials": [
+        {"route": "step", "task": "Open Files and select expenses.csv", "passed": false, "status": "error", "actions": ["click", "click", "click", "click", "type", "click"], "confirmation_requests": 2},
+        {"route": "step", "task": "Open Notes and type Hello world", "passed": true, "status": "done", "actions": ["click", "type", "done"], "confirmation_requests": 0},
+        {"route": "step", "task": "在笔记里写下：明天开会", "passed": false, "status": "error", "actions": ["click", "type", "type", "type", "type", "type"], "confirmation_requests": 0},
+        {"route": "direct", "task": "Open Files and select expenses.csv", "passed": true, "status": "done", "actions": ["click", "click", "done"], "confirmation_requests": 0},
+        {"route": "direct", "task": "Open Notes and type Hello world", "passed": true, "status": "done", "actions": ["click", "type", "done"], "confirmation_requests": 0},
+        {"route": "direct", "task": "在笔记里写下：明天开会", "passed": false, "status": "error", "actions": ["click", "type", "type", "type", "type", "type"], "confirmation_requests": 0}
+      ]
+    }
+  ],
+  "speech_diagnostic": {
+    "evidence": "Synthetic speech replay, distinct from the E2 task runs. No live device or human approval.",
+    "setup": "Windows System.Speech Microsoft Zira Desktop (en), Huihui Desktop (zh), mono 16 kHz PCM16. Gateway SenseVoice int8, sherpa-onnx 2.0.4. Stream adds 200 ms leading and 700 ms trailing silence and sends 20 ms per packet. File uploads the generated WAV.",
+    "method": "The test harness relays the daemon's final transcript to the same step engine with source=voice. Vision-only except for local scrolling. ASR wall time includes playback for stream and only the upload/processing for file. No GPU model audio. Audio was not included.",
+    "samples": [
+      {"synthetic_input": "Open Notes.", "observation": "One click. Notes opened.", "method": "stream", "transcript": "Open notes.", "asr_wall_ms": 2524, "status": "done", "steps": 2, "app": "notes", "actions": [{"type": "click", "x": 73, "y": 126}, {"type": "done"}], "model_called": true},
+      {"synthetic_input": "Open Files.", "observation": "Failed. Transcript was truncated. Two clicks, then ask. The harness stopped.", "method": "file", "transcript": "Open Fi.", "asr_wall_ms": 103, "status": "stopped", "steps": 3, "app": "files", "actions": [{"type": "click", "x": 73, "y": 230}, {"type": "click", "x": 343, "y": 234}], "model_called": true},
+      {"synthetic_input": "请指出左侧的笔记图标。", "observation": "One circle at the icon, no click.", "method": "file", "transcript": "请指出左侧的笔记图标。", "asr_wall_ms": 153, "status": "done", "steps": 1, "app": null, "actions": [{"type": "annotate", "x": 68, "y": 126, "to_x": 128, "to_y": 80, "shape": "circle"}], "model_called": true},
+      {"synthetic_input": "向下滚动。", "observation": "Local scroll command. No model request. Scroll effect not graded.", "method": "stream", "transcript": "向下滚动。", "asr_wall_ms": 2708, "status": "done", "steps": 2, "app": null, "actions": [{"type": "scroll", "x": 640, "y": 400, "amount": 5}, {"type": "done"}], "model_called": false}
+    ]
+  }
+}

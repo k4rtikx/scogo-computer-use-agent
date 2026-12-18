@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-15",
+  "teacher": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "cli": "codex exec",
+    "wrapper": "training/codex_teacher.py"
+  },
+  "groundcua": {
+    "status": "partial",
+    "status_note": "ChatGPT/Codex usage limit reached after 195/414 tasks (resets 22:02); resumable with _reference/scripts/astra_distill_batch.py --tasks astra_teacher_tasks.jsonl --out distilled_astra_v3",
+    "tasks_total": 414,
+    "labelled": 195,
+    "failed": 2,
+    "verified_records": 164,
+    "bbox_hit_strict": 163,
+    "bbox_hit_margin4": 164,
+    "verified_rate": 0.841,
+    "center_dist_p50": 4.1,
+    "center_dist_mean": 83.76,
+    "latency_ms": {
+      "p50": 13971.0,
+      "mean": 16185.2,
+      "max": 55101.9
+    },
+    "action_types": {
+      "click": 193,
+      "key": 2
+    },
+    "by_platform": {
+      "7-Zip": {
+        "total": 17,
+        "hit": 15,
+        "hit_margin4": 15
+      },
+      "Blender": {
+        "total": 17,
+        "hit": 12,
+        "hit_margin4": 12
+      },
+      "Arduino IDE": {
+        "total": 17,
+        "hit": 14,
+        "hit_margin4": 14
+      },
+      "Bash": {
+        "total": 17,
+        "hit": 17,
+        "hit_margin4": 17
+      },
+      "GIMP": {
+        "total": 16,
+        "hit": 10,
+        "hit_margin4": 10
+      },
+      "Krita": {
+        "total": 16,
+        "hit": 14,
+        "hit_margin4": 14
+      },
+      "Chromium": {
+        "total": 17,
+        "hit": 16,
+        "hit_margin4": 16
+      },
+      "LibreOffice Writer": {
+        "total": 14,
+        "hit": 13,
+        "hit_margin4": 14
+      },
+      "Nemo": {
+        "total": 16,
+        "hit": 13,
+        "hit_margin4": 13
+      },
+      "Signal": {
+        "total": 16,
+        "hit": 12,
+        "hit_margin4": 12
+      },
+      "VSCode": {
+        "total": 16,
+        "hit": 13,
+        "hit_margin4": 13
+      },
+      "draw.io": {
+        "total": 16,
+        "hit": 14,
+        "hit_margin4": 14
+      }
+    },
+    "dataset_dir": "<temp>/openskydive_v3\\data\\distilled_astra_v3",
+    "sample_dir": "training/data/distilled_astra_sample"
+  },
+  "videocua_pilot": {
+    "status": "incomplete (usage limit hit; drag-first selection, drags are hard for the teacher)",
+    "labelled": 14,
+    "verified_records": 2,
+    "verified_rate": 0.1429,
+    "by_target_type": {
+      "drag": {
+        "total": 13,
+        "hit": 2
+      },
+      "double_click": {
+        "total": 1,
+        "hit": 0
+      }
+    },
+    "dataset_dir": "<temp>/openskydive_v3\\data\\distilled_astra_videocua"
+  },
+  "samples": [
+    {
+      "id": "astra_0000",
+      "platform": "7-Zip",
+      "task": "Click \"View\".",
+      "bbox": [
+        67,
+        232,
+        227,
+        249
+      ],
+      "target": {
+        "thought": "",
+        "message": "",
+        "action": {
+          "type": "click",
+          "x": 82,
+          "y": 239,
+          "label": "View (F3) in the context menu"
+        }
+      }
+    },
+    {
+      "id": "astra_0003",
+      "platform": "Blender",
+      "task": "Click the input elements labeled \"settings\".",
+      "bbox": [
+        1093,
+        742,
+        1279,
+        761
+      ],
+      "target": {
+        "thought": "",
+        "message": "",
+        "action": {
+          "type": "click",
+          "x": 1137,
+          "y": 750,
+          "label": "Settings"
+        }
+      }
+    },
+    {
+      "id": "astra_0001",
+      "platform": "Arduino IDE",
+      "task": "Click the input elements labeled \"clicked\".",
+      "bbox": [
+        911,
+        557,
+        971,
+        588
+      ],
+      "target": {
+        "thought": "",
+        "message": "",
+        "action": {
+          "type": "click",
+          "x": 940,
+          "y": 573,
+          "label": "OK button in Preferences"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "compact",
+  "data": "training\\data\\videocua_sample",
+  "records": 32,
+  "exact": 2,
+  "exact_rate": 0.0625,
+  "parsed_rate": 1.0,
+  "avg_latency_ms": 206.8,
+  "p50_latency_ms": 221.6,
+  "p95_latency_ms": 237.1,
+  "avg_ttft_ms": 168.2,
+  "p50_ttft_ms": 173.3,
+  "p95_ttft_ms": 189.1,
+  "samples": [
+    {
+      "id": "videocua_GrassGis_46644-s1",
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 129,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 60,
+        "label": "ui element"
+      },
+      "raw": "click 100 60",
+      "exact": false,
+      "error": "",
+      "latency_ms": 209.8,
+      "request_ms": 209.7,
+      "ttft_ms": 177.7,
+      "parse_ms": 0.06
+    },
+    {
+      "id": "videocua_GrassGis_46644-s2",
+      "target_action": {
+        "type": "click",
+        "x": 881,
+        "y": 247,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 269,
+        "y": 169,
+        "label": "ui element"
+      },
+      "raw": "click 269 169",
+      "exact": false,
+      "error": "",
+      "latency_ms": 221.6,
+      "request_ms": 221.6,
+      "ttft_ms": 173.3,
+      "parse_ms": 0.07
+    },
+    {
+      "id": "videocua_GrassGis_46644-s3",
+      "target_action": {
+        "type": "drag",
+        "x": 479,
+        "y": 259,
+        "to_x": 1231,
+        "to_y": 577,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 881,
+        "y": 247,
+        "label": "ui element"
+      },
+      "raw": "click 881 247",
+      "exact": false,
+      "error": "",
+      "latency_ms": 235.7,
+      "request_ms": 235.6,
+      "ttft_ms": 186.9,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_GrassGis_46644-s4",
+      "target_action": {
+        "type": "click",
+        "x": 406,
+        "y": 422,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 106,
+        "y": 199,
+        "label": "ui element"
+      },
+      "raw": "click 106 199",
+      "exact": false,
+      "error": "",
+      "latency_ms": 236.3,
+      "request_ms": 236.3,
+      "ttft_ms": 188.4,
+      "parse_ms": 0.04
+    },
+    {
+      "id": "videocua_GrassGis_46644-s5",
+      "target_action": {
+        "type": "click",
+        "x": 522,
+        "y": 292,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 406,
+        "y": 422,
+        "label": "ui element"
+      },
+      "raw": "click 406 422",
+      "exact": false,
+      "error": "",
+      "latency_ms": 232.7,
+      "request_ms": 232.6,
+      "ttft_ms": 185.0,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_GrassGis_46644-s6",
+      "target_action": {
+        "type": "click",
+        "x": 845,
+        "y": 493,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 522,
+        "y": 292,
+        "label": "ui element"
+      },
+      "raw": "click 522 292",
+      "exact": false,
+      "error": "",
+      "latency_ms": 227.9,
+      "request_ms": 227.8,
+      "ttft_ms": 180.5,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_GrassGis_46644-s7",
+      "target_action": {
+        "type": "click",
+        "x": 897,
+        "y": 597,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 845,
+        "y": 493,
+        "label": "ui element"
+      },
+      "raw": "click 845 493",
+      "exact": false,
+      "error": "",
+      "latency_ms": 241.6,
+      "request_ms": 241.5,
+      "ttft_ms": 193.3,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_GrassGis_46644-s8",
+      "target_action": {
+        "type": "click",
+        "x": 831,
+        "y": 592,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 909,
+        "y": 609,
+        "label": "ui element"
+      },
+      "raw": "click 909 609",
+      "exact": false,
+      "error": "",
+      "latency_ms": 237.9,
+      "request_ms": 237.8,
+      "ttft_ms": 189.1,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_GrassGis_46646-s1",
+      "target_action": {
+        "type": "click",
+        "x": 30,
+        "y": 122,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 106,
+        "y": 19,
+        "label": "ui element"
+      },
+      "raw": "click 106 19",
+      "exact": false,
+      "error": "",
+      "latency_ms": 191.5,
+      "request_ms": 191.5,
+      "ttft_ms": 159.5,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s1",
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 29,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 100,
+        "label": "ui element"
+      },
+      "raw": "click 100 100",
+      "exact": false,
+      "error": "",
+      "latency_ms": 213.6,
+      "request_ms": 213.6,
+      "ttft_ms": 166.0,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s2",
+      "target_action": {
+        "type": "click",
+        "x": 240,
+        "y": 273,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 227,
+        "y": 29,
+        "label": "ui element"
+      },
+      "raw": "click 227 29",
+      "exact": false,
+      "error": "",
+      "latency_ms": 202.9,
+      "request_ms": 202.8,
+      "ttft_ms": 170.7,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s3",
+      "target_action": {
+        "type": "type",
+        "text": "Plugin"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 240,
+        "y": 273,
+        "label": "ui element"
+      },
+      "raw": "click 240 273",
+      "exact": false,
+      "error": "",
+      "latency_ms": 227.5,
+      "request_ms": 227.5,
+      "ttft_ms": 179.6,
+      "parse_ms": 0.05
+    }
+  ],
+  "timestamp": 1797320878.4748695
+}

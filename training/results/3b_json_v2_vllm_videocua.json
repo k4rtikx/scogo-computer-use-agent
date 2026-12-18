@@ -1,0 +1,277 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "json",
+  "data": "training\\data\\videocua_sample",
+  "records": 32,
+  "exact": 1,
+  "exact_rate": 0.0312,
+  "parsed_rate": 1.0,
+  "avg_latency_ms": 625.3,
+  "p50_latency_ms": 616.5,
+  "p95_latency_ms": 742.0,
+  "avg_ttft_ms": 112.6,
+  "p50_ttft_ms": 114.5,
+  "p95_ttft_ms": 126.6,
+  "samples": [
+    {
+      "id": "videocua_GrassGis_46644-s1",
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 129,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 96,
+        "y": 76,
+        "label": "File menu bar"
+      },
+      "raw": "{\"thought\":\"Click File menu bar.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":96,\"y\":76,\"label\":\"File menu bar\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 586.6,
+      "request_ms": 586.4,
+      "ttft_ms": 111.2,
+      "parse_ms": 0.24
+    },
+    {
+      "id": "videocua_GrassGis_46644-s2",
+      "target_action": {
+        "type": "click",
+        "x": 881,
+        "y": 247,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 96,
+        "y": 129,
+        "label": "File menu"
+      },
+      "raw": "{\"thought\":\"Click File menu.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":96,\"y\":129,\"label\":\"File menu\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 569.3,
+      "request_ms": 569.2,
+      "ttft_ms": 109.9,
+      "parse_ms": 0.1
+    },
+    {
+      "id": "videocua_GrassGis_46644-s3",
+      "target_action": {
+        "type": "drag",
+        "x": 479,
+        "y": 259,
+        "to_x": 1231,
+        "to_y": 577,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 769,
+        "y": 309,
+        "label": "File > Import vector map"
+      },
+      "raw": "{\"thought\":\"Click File > Import vector map.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":769,\"y\":309,\"label\":\"File > Import vector map\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 689.8,
+      "request_ms": 689.7,
+      "ttft_ms": 118.4,
+      "parse_ms": 0.09
+    },
+    {
+      "id": "videocua_GrassGis_46644-s4",
+      "target_action": {
+        "type": "click",
+        "x": 406,
+        "y": 422,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 649,
+        "y": 369,
+        "label": "File Import dialog box"
+      },
+      "raw": "{\"thought\":\"Click File Import dialog box.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":649,\"y\":369,\"label\":\"File Import dialog box\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 662.5,
+      "request_ms": 662.4,
+      "ttft_ms": 123.4,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "videocua_GrassGis_46644-s5",
+      "target_action": {
+        "type": "click",
+        "x": 522,
+        "y": 292,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 649,
+        "y": 369,
+        "label": "File Import dialog box"
+      },
+      "raw": "{\"thought\":\"Click File Import dialog box.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":649,\"y\":369,\"label\":\"File Import dialog box\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 660.3,
+      "request_ms": 660.2,
+      "ttft_ms": 121.5,
+      "parse_ms": 0.09
+    },
+    {
+      "id": "videocua_GrassGis_46644-s6",
+      "target_action": {
+        "type": "click",
+        "x": 845,
+        "y": 493,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Imported the vector map."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Imported the vector map.\",\"action\":{\"type\":\"done\",\"text\":\"Imported the vector map.\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 550.0,
+      "request_ms": 549.9,
+      "ttft_ms": 121.6,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "videocua_GrassGis_46644-s7",
+      "target_action": {
+        "type": "click",
+        "x": 897,
+        "y": 597,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Imported the vector map."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Imported the vector map.\",\"action\":{\"type\":\"done\",\"text\":\"Imported the vector map.\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 554.6,
+      "request_ms": 554.5,
+      "ttft_ms": 125.9,
+      "parse_ms": 0.1
+    },
+    {
+      "id": "videocua_GrassGis_46644-s8",
+      "target_action": {
+        "type": "click",
+        "x": 831,
+        "y": 592,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Imported the vector map."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Imported the vector map.\",\"action\":{\"type\":\"done\",\"text\":\"Imported the vector map.\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 554.8,
+      "request_ms": 554.7,
+      "ttft_ms": 126.9,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "videocua_GrassGis_46646-s1",
+      "target_action": {
+        "type": "click",
+        "x": 30,
+        "y": 122,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 969,
+        "y": 169,
+        "label": "Layers toolbar icon"
+      },
+      "raw": "{\"thought\":\"Click Layers toolbar icon.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":969,\"y\":169,\"label\":\"Layers toolbar icon\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 607.6,
+      "request_ms": 607.5,
+      "ttft_ms": 100.7,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s1",
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 29,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 768,
+        "y": 364,
+        "label": "Find the plugin word in the written code"
+      },
+      "raw": "{\"thought\":\"Click the Find word box.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":768,\"y\":364,\"label\":\"Find the plugin word in the written code\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 700.0,
+      "request_ms": 699.9,
+      "ttft_ms": 99.1,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s2",
+      "target_action": {
+        "type": "click",
+        "x": 240,
+        "y": 273,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 649,
+        "y": 76,
+        "label": "Find in the menu bar"
+      },
+      "raw": "{\"thought\":\"Click Find in the menu bar.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":649,\"y\":76,\"label\":\"Find in the menu bar\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 658.5,
+      "request_ms": 658.5,
+      "ttft_ms": 102.6,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s3",
+      "target_action": {
+        "type": "type",
+        "text": "Plugin"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 640,
+        "y": 369,
+        "label": "Find the plugin word in the written code message box"
+      },
+      "raw": "{\"thought\":\"Click Find the plugin word in the written code message box.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":640,\"y\":369,\"label\":\"Find the plugin word in the written code message box\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 844.1,
+      "request_ms": 844.0,
+      "ttft_ms": 114.5,
+      "parse_ms": 0.09
+    }
+  ],
+  "timestamp": 1797321055.988754
+}

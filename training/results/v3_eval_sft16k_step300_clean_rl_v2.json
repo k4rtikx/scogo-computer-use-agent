@@ -1,0 +1,79 @@
+{
+  "policy": "provider",
+  "format": "compact",
+  "temperature": 0.0,
+  "seed": 0,
+  "tasks": 24,
+  "unique_tasks": 24,
+  "duplicate_tasks": 0,
+  "task_fingerprints": [
+    "bc25208f55edde7e16350f4803d2482a888b824fe1db3152a7df6c3be9e011bf",
+    "2a7df119f02d9db4129d79f0cbf5fc7dc8e170223551723f74dab75493e3af7e",
+    "2ec905750587e9b588630cdefeae4a838490c0aed34964d960b285cef742c31b",
+    "8448638a186f3c8268bc5a53d2242b25417a05b1c9cbd001cedc244b0f40723e",
+    "e4a485a0d5300fc8ffef8772547f3e5abb7d94f350c562488cad7970323b5f14",
+    "41c9f827b4b8f61313985a4b6f94e93835b0514d8f24e8c1645196111bb27ea3",
+    "271ac34284ab909a7a61c0e5357f71cb2fe9a5fa4d5f0bd6e02db7d64d7348ab",
+    "98b0c537d3832f64727fbcd0b5892b14c5bd4ffe3358e5de33fe42a8da201ca9",
+    "b5942f682669dac1de9a67c553e0820f35070187413af5fbf7e82e6cee8efaf9",
+    "820e824a5db5c498e15c8d4c1ee2516fc9092a3a329a986dd9e26fe2a3563fec",
+    "3dfdeed13ab5511ba084a00d177e174986056ce000f06186719108f951d31032",
+    "58b00ff5402ea60cc53815e1302498c37e53d8d669e2383f9d6def5233b9f846",
+    "11fb61d4b58bc34bee2211ee08ec8bc4420cb9188f14fa16615592a65013b4cd",
+    "9f1fdfc6610cd45438785c3340c44aa5656118e6d30af81e41df1a45011fcfed",
+    "6bad239cbadc86b1022897c328da03bd67a02f12f05e0baa1804ce51b25ee84b",
+    "ff2695b8c371132b1363c8b1b1dab3528b211d36e42579e6787b98706fc878e4",
+    "7f7d3ff785101286f194a477eb27e3a60676813d8f0755cbc27db2259795874a",
+    "3efe026948a14d82f5114f0705ff5a4db43c8756daacec7ff6959bee28f8da9b",
+    "3e99553d8d73b8de01137aa7fbc6c98d4d279e9ce906981f697a9d516cabbc34",
+    "efa3993b57c6d9fdbc65d74a5f517cb2ddca32555d0c82b9c2facfbd0468b321",
+    "2d7d3dcf32b0c4ed9a621e5938db9bdeaf981e322e4089b1a40fcafa5b33b684",
+    "5c22153f5756bde4f128b405afe14fef038e722b6095498da70c76a51e7cfa5c",
+    "5cf142c311df1f105c722a865ee38e496d416bc68c8136f9a28a8c022c37e2c9",
+    "7884a6ced78504a3fe50c4a91b728b02657e09e7017b6b7d6189396a39a03da2"
+  ],
+  "group_size": 1,
+  "rollouts": 24,
+  "successes": 1,
+  "success_rate": 0.0417,
+  "avg_reward": 0.0107,
+  "categories": {
+    "annotate": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.0296
+    },
+    "delete": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.0297
+    },
+    "message": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.0294
+    },
+    "notes": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.1911
+    },
+    "open_app": {
+      "rollouts": 4,
+      "successes": 1,
+      "success_rate": 0.25,
+      "avg_reward": 0.3916
+    },
+    "star": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.0476
+    }
+  },
+  "timestamp": 1797352196.3697245
+}

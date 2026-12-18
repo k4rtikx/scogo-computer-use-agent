@@ -1,0 +1,22 @@
+{
+  "name": "openskydive-virtual-expert-v2",
+  "tasks": 48,
+  "train_records": 227,
+  "eval_records": 85,
+  "single_records": 180,
+  "chunk_records": 132,
+  "prev_frame_records": 216,
+  "unique_frames": 39,
+  "audio_records": 104,
+  "audio_files": 16,
+  "screen_size": [
+    1280,
+    800
+  ],
+  "license": "Apache-2.0",
+  "generator": "training/generate_virtual_dataset.py (scripted expert planner on the virtual demo desktop)",
+  "features": {
+    "prev_frame": true,
+    "action_chunks": true
+  }
+}

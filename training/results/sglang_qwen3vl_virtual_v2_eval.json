@@ -1,0 +1,433 @@
+{
+  "base_url": "http://127.0.0.1:30000/v1",
+  "model": "local-omni",
+  "format": "json",
+  "resolved_format": "json",
+  "coord_space_arg": "auto",
+  "resolved_coord_space": "norm1000",
+  "model_info": {
+    "model_path": "~/models/Qwen3-VL-4B-Instruct-FP8",
+    "model_type": "qwen3_vl",
+    "architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "has_audio_understanding": false
+  },
+  "data": "training\\data\\virtual_v2",
+  "records": 49,
+  "parsed": 46,
+  "parsed_rate": 0.9388,
+  "type_accuracy": 0.6735,
+  "exact": 4,
+  "exact_rate": 0.0816,
+  "click_records": 25,
+  "click_parsed": 20,
+  "click_hit": 7,
+  "click_hit_rate": 0.28,
+  "click_error_p50_px": 34.41,
+  "click_error_p95_px": 256.28,
+  "grounding_records": 0,
+  "grounding_bbox_hit": 0,
+  "grounding_bbox_hit_rate": 0.0,
+  "avg_latency_ms": 2131.5,
+  "p50_latency_ms": 2112.49,
+  "p95_latency_ms": 6260.83,
+  "avg_first_action_ms": 1803.5,
+  "p50_first_action_ms": 1927.65,
+  "p95_first_action_ms": 2971.64,
+  "max_tokens": 128,
+  "constrained": null,
+  "early_abort_json": true,
+  "warmup": {
+    "requests": 1,
+    "latency_ms": 612.6
+  },
+  "samples": [
+    {
+      "id": "t001-s1",
+      "category": "notes",
+      "task": "Write a note: OpenSkydive runs real-time computer-use tasks locally.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 96,
+        "y": 200,
+        "label": "Notes app"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 75,
+        "y": 250,
+        "label": "Notes app"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 78.59,
+      "latency_ms": 1202.6,
+      "first_action_ms": 1202.3,
+      "error": null
+    },
+    {
+      "id": "t001-s2",
+      "category": "notes",
+      "task": "Write a note: OpenSkydive runs real-time computer-use tasks locally.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "type",
+        "text": "OpenSkydive runs real-time computer-use tasks locally."
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 576,
+        "y": 280,
+        "label": "text area for note"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 450,
+        "y": 350,
+        "label": "text area for note"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 1625.4,
+      "first_action_ms": 1625.1,
+      "error": null
+    },
+    {
+      "id": "t001-s3",
+      "category": "notes",
+      "task": "Write a note: OpenSkydive runs real-time computer-use tasks locally.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Note saved"
+      },
+      "raw_action_norm1000": {
+        "type": "done",
+        "text": "Note saved"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": false,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 471.5,
+      "first_action_ms": 471.2,
+      "error": null
+    },
+    {
+      "id": "t005-s1",
+      "category": "notes",
+      "task": "Take a note: Meet the team at nine thirty in the morning.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 96,
+        "y": 200,
+        "label": "Notes app"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 75,
+        "y": 250,
+        "label": "Notes app"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 78.59,
+      "latency_ms": 1115.4,
+      "first_action_ms": 1115.1,
+      "error": null
+    },
+    {
+      "id": "t005-s2",
+      "category": "notes",
+      "task": "Take a note: Meet the team at nine thirty in the morning.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 512,
+        "y": 280,
+        "label": "Note input area"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 400,
+        "y": 350,
+        "label": "Note input area"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 682.8,
+      "first_action_ms": 682.4,
+      "error": null
+    },
+    {
+      "id": "t005-s3",
+      "category": "notes",
+      "task": "Take a note: Meet the team at nine thirty in the morning.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Note saved"
+      },
+      "raw_action_norm1000": {
+        "type": "done",
+        "text": "Note saved"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": false,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 531.1,
+      "first_action_ms": 530.9,
+      "error": null
+    },
+    {
+      "id": "t009-s1",
+      "category": "notes",
+      "task": "Save this in Notes: Meet the team at nine thirty in the morning.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 96,
+        "y": 200,
+        "label": "Notes app"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 75,
+        "y": 250,
+        "label": "Notes app"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 78.59,
+      "latency_ms": 1138.5,
+      "first_action_ms": 1138.2,
+      "error": null
+    },
+    {
+      "id": "t009-s2",
+      "category": "notes",
+      "task": "Save this in Notes: Meet the team at nine thirty in the morning.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 639,
+        "y": 280,
+        "label": "text input area"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 499,
+        "y": 350,
+        "label": "text input area"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 708.1,
+      "first_action_ms": 707.9,
+      "error": null
+    },
+    {
+      "id": "t009-s3",
+      "category": "notes",
+      "task": "Save this in Notes: Meet the team at nine thirty in the morning.",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "key",
+        "keys": "enter"
+      },
+      "raw_action_norm1000": {
+        "type": "key",
+        "keys": "enter"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": false,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 385.8,
+      "first_action_ms": 385.5,
+      "error": null
+    },
+    {
+      "id": "t013-s1",
+      "category": "notes",
+      "task": "在笔记里写下：实时响应和随时打断是最重要的体验。",
+      "screen_size": [
+        1280,
+        800
+      ],
+      "frame_size": [
+        1280,
+        800
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 96,
+        "y": 200,
+        "label": "Notes"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 75,
+        "y": 250,
+        "label": "Notes"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 78.59,
+      "latency_ms": 830.2,
+      "first_action_ms": 829.7,
+      "error": null
+    }
+  ]
+}

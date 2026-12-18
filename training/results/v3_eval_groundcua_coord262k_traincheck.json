@@ -1,0 +1,697 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "compact",
+  "data": "<temp>/openskydive_v3\\data\\mixed_groundcua_focus",
+  "records": 60,
+  "parsed": 60,
+  "parsed_rate": 1.0,
+  "type_accuracy": 1.0,
+  "exact": 2,
+  "exact_rate": 0.0333,
+  "click_records": 58,
+  "click_parsed": 58,
+  "click_hit": 3,
+  "click_tolerance_px": 24.0,
+  "click_hit_rate": 0.0517,
+  "grounding_records": 58,
+  "grounding_bbox_hit": 4,
+  "grounding_bbox_hit_rate": 0.069,
+  "nonclick_records": 2,
+  "nonclick_exact_rate": 1.0,
+  "avg_latency_ms": 290.9,
+  "p50_latency_ms": 299.6,
+  "p95_latency_ms": 333.9,
+  "avg_ttft_ms": 243.3,
+  "p50_ttft_ms": 253.6,
+  "p95_ttft_ms": 273.8,
+  "by_category": {
+    "groundcua": {
+      "records": 58,
+      "parsed": 58,
+      "type_ok": 58,
+      "exact": 0,
+      "click_hit": 3,
+      "grounding_hit": 4
+    },
+    "notes": {
+      "records": 1,
+      "parsed": 1,
+      "type_ok": 1,
+      "exact": 1,
+      "click_hit": 0,
+      "grounding_hit": 0
+    },
+    "message": {
+      "records": 1,
+      "parsed": 1,
+      "type_ok": 1,
+      "exact": 1,
+      "click_hit": 0,
+      "grounding_hit": 0
+    }
+  },
+  "samples": [
+    {
+      "id": "groundcua_v3:groundcua_VSCode_06d1a7db535e3741-e1",
+      "task": "Click the others labeled \"split terminal\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1237,
+        "y": 77,
+        "label": "split terminal"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1240,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        1225,
+        68,
+        1249,
+        86
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1240 10",
+      "latency_ms": 274.8,
+      "ttft_ms": 226.6
+    },
+    {
+      "id": "groundcua_v3:groundcua_Krita_0d7a4771d78396c1-e5",
+      "task": "Click the others labeled \"Marker Medium\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1212,
+        "y": 538,
+        "label": "Marker Medium"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1160,
+        "y": 508,
+        "label": "ui element"
+      },
+      "bbox": [
+        1193,
+        520,
+        1230,
+        557
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1160 508",
+      "latency_ms": 290.0,
+      "ttft_ms": 225.0
+    },
+    {
+      "id": "groundcua_v3:groundcua_GIMP_14113ade39c0b57e-e7",
+      "task": "Click the menu labeled \"Layer\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 198,
+        "y": 35,
+        "label": "Layer"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        184,
+        27,
+        212,
+        43
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 100 10",
+      "latency_ms": 261.1,
+      "ttft_ms": 229.2
+    },
+    {
+      "id": "groundcua_v3:groundcua_7-Zip_0728d60cf7f14ba7-e7",
+      "task": "Click \"Cursor\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 270,
+        "y": 137,
+        "label": "Cursor"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1086,
+        "y": 610,
+        "label": "ui element"
+      },
+      "bbox": [
+        258,
+        125,
+        283,
+        149
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1086 610",
+      "latency_ms": 334.0,
+      "ttft_ms": 269.5
+    },
+    {
+      "id": "groundcua_v3:groundcua_Krita_0b2b1678ef01322f-e1",
+      "task": "Click the others labeled \"[Not Saved] (151.9 MiB) *\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 670,
+        "y": 52,
+        "label": "[Not Saved] (151.9 MiB) *"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1166,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        591,
+        41,
+        750,
+        62
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1166 10",
+      "latency_ms": 274.0,
+      "ttft_ms": 226.1
+    },
+    {
+      "id": "groundcua_v3:groundcua_VSCode_038faa3781b4c66c-e3",
+      "task": "Click the others labeled \"menu\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1217,
+        "y": 445,
+        "label": "menu"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        1209,
+        435,
+        1225,
+        455
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 10",
+      "latency_ms": 303.8,
+      "ttft_ms": 255.9
+    },
+    {
+      "id": "groundcua_v3:groundcua_Blender_074116eadf173df1-e8",
+      "task": "Click the button labeled \"scene\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1066,
+        "y": 451,
+        "label": "scene"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1200,
+        "y": 400,
+        "label": "ui element"
+      },
+      "bbox": [
+        1042,
+        440,
+        1091,
+        462
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1200 400",
+      "latency_ms": 323.4,
+      "ttft_ms": 259.5
+    },
+    {
+      "id": "groundcua_v3:groundcua_Arduino_IDE_2e610647fad3c9bc-e6",
+      "task": "Click the input elements labeled \"board selecter\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 219,
+        "y": 18,
+        "label": "board selecter"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 120,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        107,
+        3,
+        331,
+        32
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": true
+      },
+      "raw": "click 120 10",
+      "latency_ms": 299.6,
+      "ttft_ms": 267.8
+    },
+    {
+      "id": "groundcua_v3:groundcua_Krita_010a22e0b8d8d43c-e1",
+      "task": "Click the input elements labeled \"Cut (sharp)\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 220,
+        "y": 168,
+        "label": "Cut (sharp)"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 160,
+        "y": 168,
+        "label": "ui element"
+      },
+      "bbox": [
+        59,
+        154,
+        382,
+        181
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": true
+      },
+      "raw": "click 160 168",
+      "latency_ms": 305.1,
+      "ttft_ms": 257.6
+    },
+    {
+      "id": "groundcua_v3:groundcua_GIMP_0106e66dcca3a8c5-e3",
+      "task": "Click the menu labeled \"px\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 315,
+        "y": 775,
+        "label": "px"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 760,
+        "label": "ui element"
+      },
+      "bbox": [
+        292,
+        763,
+        338,
+        787
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 100 760",
+      "latency_ms": 315.7,
+      "ttft_ms": 267.3
+    },
+    {
+      "id": "groundcua_v3:groundcua_Blender_104fd722eef3ed3d-e5",
+      "task": "Click the others labeled \"cursor\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 550,
+        "y": 196,
+        "label": "cursor"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 669,
+        "label": "ui element"
+      },
+      "bbox": [
+        525,
+        175,
+        575,
+        216
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 669",
+      "latency_ms": 306.1,
+      "ttft_ms": 242.3
+    },
+    {
+      "id": "groundcua_v3:groundcua_Nemo_2013964eb74f1af8-e7",
+      "task": "Click the button labeled \"search\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1156,
+        "y": 73,
+        "label": "search"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1220,
+        "y": 126,
+        "label": "ui element"
+      },
+      "bbox": [
+        1141,
+        59,
+        1171,
+        87
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1220 126",
+      "latency_ms": 324.7,
+      "ttft_ms": 260.7
+    },
+    {
+      "id": "groundcua_v3:groundcua_VSCode_0b80907adf958f6f-e2",
+      "task": "Click the input elements labeled \"spaces 2\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1101,
+        "y": 822,
+        "label": "spaces 2"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1208,
+        "y": 824,
+        "label": "ui element"
+      },
+      "bbox": [
+        1070,
+        812,
+        1132,
+        831
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1208 824",
+      "latency_ms": 287.2,
+      "ttft_ms": 223.3
+    },
+    {
+      "id": "groundcua_v3:groundcua_LibreOffice_Writer_0a7aeb1c1a47cc26-e2",
+      "task": "Click the menu labeled \"decrease size\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 722,
+        "y": 46,
+        "label": "decrease size"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1000,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        709,
+        34,
+        736,
+        57
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1000 10",
+      "latency_ms": 268.4,
+      "ttft_ms": 220.3
+    },
+    {
+      "id": "groundcua_v3:groundcua_7-Zip_01252a1ccdb5f50d-e3",
+      "task": "Click the others labeled \"STO72 200408111230 2004.10-291211 7-Zip Plugin 3...\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 316,
+        "y": 182,
+        "label": "STO72 200408111230 2004.10-291211 7-Zip Plugin 3..."
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 566,
+        "y": 100,
+        "label": "ui element"
+      },
+      "bbox": [
+        159,
+        174,
+        473,
+        190
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 566 100",
+      "latency_ms": 312.6,
+      "ttft_ms": 264.8
+    },
+    {
+      "id": "groundcua_v3:groundcua_Signal_03ef1bc8de6d60d9-e2",
+      "task": "Click the others on the screen.",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1162,
+        "y": 316,
+        "label": "Others"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 67,
+        "label": "ui element"
+      },
+      "bbox": [
+        1063,
+        295,
+        1261,
+        338
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 67",
+      "latency_ms": 312.7,
+      "ttft_ms": 264.9
+    },
+    {
+      "id": "groundcua_v3:groundcua_Signal_0c1863ae4763814a-e3",
+      "task": "Click the others labeled \"3:33pm\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1211,
+        "y": 438,
+        "label": "3:33pm"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1200,
+        "y": 60,
+        "label": "ui element"
+      },
+      "bbox": [
+        1189,
+        429,
+        1233,
+        446
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1200 60",
+      "latency_ms": 305.5,
+      "ttft_ms": 257.7
+    },
+    {
+      "id": "groundcua_v3:groundcua_Chromium_1286d28412c9b26a-e7",
+      "task": "Click the sidebar labeled \"customize chromium\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1184,
+        "y": 644,
+        "label": "customize chromium"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1220,
+        "y": 61,
+        "label": "ui element"
+      },
+      "bbox": [
+        1090,
+        623,
+        1277,
+        665
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1220 61",
+      "latency_ms": 310.5,
+      "ttft_ms": 263.0
+    },
+    {
+      "id": "groundcua_v3:groundcua_Bash_12d133b340187094-e2",
+      "task": "Click the sidebar labeled \"sidebar\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1272,
+        "y": 260,
+        "label": "sidebar"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1240,
+        "y": 10,
+        "label": "ui element"
+      },
+      "bbox": [
+        1265,
+        232,
+        1279,
+        287
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1240 10",
+      "latency_ms": 301.3,
+      "ttft_ms": 253.4
+    },
+    {
+      "id": "groundcua_v3:groundcua_draw.io_08cc10c0eebc1339-e3",
+      "task": "Click the button labeled \"add page\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 298,
+        "y": 552,
+        "label": "add page"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 120,
+        "y": 550,
+        "label": "ui element"
+      },
+      "bbox": [
+        285,
+        538,
+        310,
+        565
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 120 550",
+      "latency_ms": 270.7,
+      "ttft_ms": 223.2
+    }
+  ],
+  "timestamp": 1797336201.0063527
+}

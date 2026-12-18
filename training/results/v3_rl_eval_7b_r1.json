@@ -1,0 +1,51 @@
+{
+  "policy": "provider",
+  "format": "compact",
+  "temperature": 0.0,
+  "seed": 0,
+  "tasks": 24,
+  "group_size": 1,
+  "rollouts": 24,
+  "successes": 5,
+  "success_rate": 0.2083,
+  "avg_reward": 0.1699,
+  "categories": {
+    "annotate": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.2
+    },
+    "delete": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.1306
+    },
+    "message": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.17
+    },
+    "notes": {
+      "rollouts": 4,
+      "successes": 2,
+      "success_rate": 0.5,
+      "avg_reward": 0.67
+    },
+    "open_app": {
+      "rollouts": 4,
+      "successes": 3,
+      "success_rate": 0.75,
+      "avg_reward": 0.91
+    },
+    "star": {
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_reward": -0.06
+    }
+  },
+  "timestamp": 1797337516.832609
+}

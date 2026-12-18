@@ -1,0 +1,1894 @@
+{
+  "status": "ok",
+  "stage": "grpo",
+  "method": "deepseek-grpo",
+  "base_model": "training/outputs/qwen25-omni-3b-compact-v2-thinker-fp16",
+  "init_adapter": null,
+  "tasks": 40,
+  "group_size": 4,
+  "tasks_per_iter": 2,
+  "iterations": 16,
+  "compact": true,
+  "dtype": "bf16",
+  "load_in_4bit": false,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "clip_eps": 0.2,
+  "kl_coef": 0.04,
+  "temperature": 0.8,
+  "max_new_tokens": 16,
+  "image_max_pixels": 65536,
+  "optimizer_steps": 16,
+  "update_turns": 471,
+  "rollouts": 128,
+  "successes": 10,
+  "success_rate": 0.0781,
+  "mean_reward": 0.2104,
+  "trainable_params": 29933568,
+  "total_params": 4744549376,
+  "iterations_log": [
+    {
+      "iteration": 1,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.05,
+      "reward_std": 0.0411,
+      "grpo": {
+        "turns": 31,
+        "valid_turns": 31,
+        "updated": true,
+        "loss": -0.033141,
+        "policy_loss": -0.033141,
+        "kl": 0.0,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 77.2,
+      "max_vram_gb": 10.37,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0010_annotate",
+          "category": "annotate",
+          "rewards": [
+            -0.009,
+            0.0134,
+            0.0718,
+            0.0119
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.022,
+          "reward_std": 0.0301,
+          "advantages": [
+            -1.0274,
+            -0.2875,
+            1.6501,
+            -0.3353
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_7_0001_message",
+          "category": "message",
+          "rewards": [
+            0.0267,
+            0.1041,
+            0.092,
+            0.0891
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.078,
+          "reward_std": 0.0302,
+          "advantages": [
+            -1.696,
+            0.864,
+            0.464,
+            0.3681
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0010_annotate",
+        "rl_7_0001_message"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "unseen": 38,
+          "learning": 2
+        },
+        "selected": [
+          "rl_7_0010_annotate",
+          "rl_7_0001_message"
+        ]
+      }
+    },
+    {
+      "iteration": 2,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0676,
+      "reward_std": 0.041,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 0.0,
+        "policy_loss": 0.0,
+        "kl": 0.0,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 159.3,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_cur_7_compose_03",
+          "category": "compose",
+          "rewards": [
+            0.0839,
+            0.127,
+            0.0645,
+            0.0913
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0917,
+          "reward_std": 0.0226,
+          "advantages": [
+            -0.343,
+            1.5544,
+            -1.1962,
+            -0.0152
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_7_0004_annotate",
+          "category": "annotate",
+          "rewards": [
+            0.0153,
+            0.0242,
+            0.1145,
+            0.0198
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0435,
+          "reward_std": 0.0412,
+          "advantages": [
+            -0.6829,
+            -0.4673,
+            1.7228,
+            -0.5725
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_cur_7_compose_03",
+        "rl_7_0004_annotate"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "unseen": 36,
+          "learning": 4
+        },
+        "selected": [
+          "rl_cur_7_compose_03",
+          "rl_7_0004_annotate"
+        ]
+      }
+    },
+    {
+      "iteration": 3,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 2,
+      "success_rate": 0.25,
+      "mean_reward": 0.4621,
+      "reward_std": 0.5667,
+      "grpo": {
+        "turns": 26,
+        "valid_turns": 26,
+        "updated": true,
+        "loss": 0.230754,
+        "policy_loss": 0.230725,
+        "kl": 0.000747,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 227.7,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0002_delete",
+          "category": "delete",
+          "rewards": [
+            0.1217,
+            0.0486,
+            0.1354,
+            0.0777
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0958,
+          "reward_std": 0.0346,
+          "advantages": [
+            0.7451,
+            -1.3615,
+            1.1383,
+            -0.5219
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_open_00",
+          "category": "open_app",
+          "rewards": [
+            1.4329,
+            0.2204,
+            1.445,
+            0.2148
+          ],
+          "success_rate": 0.5,
+          "reward_mean": 0.8283,
+          "reward_std": 0.6107,
+          "advantages": [
+            0.9899,
+            -0.9952,
+            1.0097,
+            -1.0044
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0002_delete",
+        "rl_cur_7_open_00"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 6,
+          "unseen": 34
+        },
+        "selected": [
+          "rl_7_0002_delete",
+          "rl_cur_7_open_00"
+        ]
+      }
+    },
+    {
+      "iteration": 4,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0769,
+      "reward_std": 0.0802,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 2e-05,
+        "policy_loss": -0.0,
+        "kl": 0.000506,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 303.5,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0006_notes",
+          "category": "notes",
+          "rewards": [
+            0.0209,
+            0.2628,
+            0.0922,
+            0.1143
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1225,
+          "reward_std": 0.088,
+          "advantages": [
+            -1.1538,
+            1.5914,
+            -0.3443,
+            -0.0932
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_draft_00",
+          "category": "draft_message",
+          "rewards": [
+            0.0485,
+            0.0254,
+            0.0668,
+            -0.0158
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0312,
+          "reward_std": 0.0308,
+          "advantages": [
+            0.5591,
+            -0.189,
+            1.1487,
+            -1.5187
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0006_notes",
+        "rl_cur_7_draft_00"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 8,
+          "unseen": 32
+        },
+        "selected": [
+          "rl_7_0006_notes",
+          "rl_cur_7_draft_00"
+        ]
+      }
+    },
+    {
+      "iteration": 5,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0914,
+      "reward_std": 0.0688,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 3.6e-05,
+        "policy_loss": -0.0,
+        "kl": 0.000894,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 373.1,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0017_star",
+          "category": "star",
+          "rewards": [
+            0.023,
+            0.0343,
+            0.0751,
+            0.0152
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0369,
+          "reward_std": 0.0231,
+          "advantages": [
+            -0.5986,
+            -0.1138,
+            1.6486,
+            -0.9362
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_select_01",
+          "category": "select_file",
+          "rewards": [
+            0.1481,
+            0.0574,
+            0.1742,
+            0.2038
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1459,
+          "reward_std": 0.0547,
+          "advantages": [
+            0.0408,
+            -1.6132,
+            0.5169,
+            1.0556
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0017_star",
+        "rl_cur_7_select_01"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 10,
+          "unseen": 30
+        },
+        "selected": [
+          "rl_7_0017_star",
+          "rl_cur_7_select_01"
+        ]
+      }
+    },
+    {
+      "iteration": 6,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0913,
+      "reward_std": 0.073,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 5.5e-05,
+        "policy_loss": 0.0,
+        "kl": 0.001378,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 441.0,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0019_message",
+          "category": "message",
+          "rewards": [
+            0.1641,
+            0.0528,
+            0.1056,
+            -0.0394
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0708,
+          "reward_std": 0.0748,
+          "advantages": [
+            1.2462,
+            -0.2399,
+            0.4645,
+            -1.4707
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_compose_02",
+          "category": "compose",
+          "rewards": [
+            0.0089,
+            0.1094,
+            0.1843,
+            0.1444
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1117,
+          "reward_std": 0.065,
+          "advantages": [
+            -1.5796,
+            -0.0355,
+            1.1134,
+            0.5017
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0019_message",
+        "rl_cur_7_compose_02"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 12,
+          "unseen": 28
+        },
+        "selected": [
+          "rl_7_0019_message",
+          "rl_cur_7_compose_02"
+        ]
+      }
+    },
+    {
+      "iteration": 7,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0995,
+      "reward_std": 0.048,
+      "grpo": {
+        "turns": 31,
+        "valid_turns": 31,
+        "updated": true,
+        "loss": -0.046791,
+        "policy_loss": -0.046866,
+        "kl": 0.001865,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 507.4,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_cur_7_draft_03",
+          "category": "draft_message",
+          "rewards": [
+            0.0039,
+            0.094,
+            0.0933,
+            0.1732
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0911,
+          "reward_std": 0.0599,
+          "advantages": [
+            -1.4528,
+            0.0479,
+            0.0367,
+            1.3683
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_compose_02",
+          "category": "compose",
+          "rewards": [
+            0.0855,
+            0.0837,
+            0.1054,
+            0.157
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1079,
+          "reward_std": 0.0296,
+          "advantages": [
+            -0.7538,
+            -0.8155,
+            -0.0838,
+            1.6531
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_cur_7_draft_03",
+        "rl_cur_7_compose_02"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 13,
+          "unseen": 27
+        },
+        "selected": [
+          "rl_cur_7_draft_03",
+          "rl_cur_7_compose_02"
+        ]
+      }
+    },
+    {
+      "iteration": 8,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.137,
+      "reward_std": 0.0458,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 6.3e-05,
+        "policy_loss": -0.0,
+        "kl": 0.001576,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 583.0,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_cur_7_select_02",
+          "category": "select_file",
+          "rewards": [
+            0.1572,
+            0.1386,
+            0.2143,
+            0.1846
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1737,
+          "reward_std": 0.0286,
+          "advantages": [
+            -0.5739,
+            -1.2227,
+            1.415,
+            0.3817
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_open_02",
+          "category": "open_app",
+          "rewards": [
+            0.1167,
+            0.0817,
+            0.1336,
+            0.069
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1002,
+          "reward_std": 0.026,
+          "advantages": [
+            0.6311,
+            -0.71,
+            1.2772,
+            -1.1982
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_cur_7_select_02",
+        "rl_cur_7_open_02"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 15,
+          "unseen": 25
+        },
+        "selected": [
+          "rl_cur_7_select_02",
+          "rl_cur_7_open_02"
+        ]
+      }
+    },
+    {
+      "iteration": 9,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 8,
+      "success_rate": 1.0,
+      "mean_reward": 1.4422,
+      "reward_std": 0.0039,
+      "grpo": {
+        "turns": 4,
+        "valid_turns": 4,
+        "updated": true,
+        "loss": 8.2e-05,
+        "policy_loss": -0.0,
+        "kl": 0.002061,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 597.8,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0015_open_app",
+          "category": "open_app",
+          "rewards": [
+            1.445,
+            1.445,
+            1.445,
+            1.445
+          ],
+          "success_rate": 1.0,
+          "reward_mean": 1.445,
+          "reward_std": 0.0,
+          "advantages": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "status": "mastered"
+        },
+        {
+          "task_id": "rl_cur_7_open_00",
+          "category": "open_app",
+          "rewards": [
+            1.4397,
+            1.445,
+            1.4345,
+            1.4384
+          ],
+          "success_rate": 1.0,
+          "reward_mean": 1.4394,
+          "reward_std": 0.0037,
+          "advantages": [
+            0.0739,
+            1.4539,
+            -1.2681,
+            -0.2597
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0015_open_app",
+        "rl_cur_7_open_00"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 15,
+          "unseen": 24,
+          "mastered": 1
+        },
+        "selected": [
+          "rl_7_0015_open_app",
+          "rl_cur_7_open_00"
+        ]
+      }
+    },
+    {
+      "iteration": 10,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.1503,
+      "reward_std": 0.0335,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 7.9e-05,
+        "policy_loss": 0.0,
+        "kl": 0.001974,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 670.0,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_cur_7_select_02",
+          "category": "select_file",
+          "rewards": [
+            0.17,
+            0.1689,
+            0.1526,
+            0.179
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1676,
+          "reward_std": 0.0095,
+          "advantages": [
+            0.2456,
+            0.1302,
+            -1.5608,
+            1.1849
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_7_0014_delete",
+          "category": "delete",
+          "rewards": [
+            0.1474,
+            0.0854,
+            0.1892,
+            0.1096
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1329,
+          "reward_std": 0.0393,
+          "advantages": [
+            0.3672,
+            -1.2056,
+            1.4291,
+            -0.5907
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_cur_7_select_02",
+        "rl_7_0014_delete"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 16,
+          "unseen": 23,
+          "mastered": 1
+        },
+        "selected": [
+          "rl_cur_7_select_02",
+          "rl_7_0014_delete"
+        ]
+      }
+    },
+    {
+      "iteration": 11,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0964,
+      "reward_std": 0.0709,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 0.000145,
+        "policy_loss": 0.0,
+        "kl": 0.003613,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 736.2,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0016_annotate",
+          "category": "annotate",
+          "rewards": [
+            0.0535,
+            0.0676,
+            0.0241,
+            -0.0002
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0363,
+          "reward_std": 0.0262,
+          "advantages": [
+            0.6546,
+            1.1896,
+            -0.4608,
+            -1.3834
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_7_0008_delete",
+          "category": "delete",
+          "rewards": [
+            0.1582,
+            0.1909,
+            0.081,
+            0.1963
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1566,
+          "reward_std": 0.046,
+          "advantages": [
+            0.0352,
+            0.7438,
+            -1.6394,
+            0.8605
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0016_annotate",
+        "rl_7_0008_delete"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 18,
+          "unseen": 21,
+          "mastered": 1
+        },
+        "selected": [
+          "rl_7_0016_annotate",
+          "rl_7_0008_delete"
+        ]
+      }
+    },
+    {
+      "iteration": 12,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.072,
+      "reward_std": 0.0531,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 0.000101,
+        "policy_loss": 0.0,
+        "kl": 0.002535,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 806.8,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0021_open_app",
+          "category": "open_app",
+          "rewards": [
+            0.115,
+            0.1598,
+            0.0989,
+            0.1162
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1225,
+          "reward_std": 0.0226,
+          "advantages": [
+            -0.3297,
+            1.6438,
+            -1.0382,
+            -0.2759
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_7_0017_star",
+          "category": "star",
+          "rewards": [
+            0.0215,
+            0.029,
+            0.0142,
+            0.0215
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0215,
+          "reward_std": 0.0052,
+          "advantages": [
+            -0.0116,
+            1.394,
+            -1.3814,
+            -0.0011
+          ],
+          "status": "stuck"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0021_open_app",
+        "rl_7_0017_star"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 18,
+          "unseen": 20,
+          "mastered": 1,
+          "stuck": 1
+        },
+        "selected": [
+          "rl_7_0021_open_app",
+          "rl_7_0017_star"
+        ]
+      }
+    },
+    {
+      "iteration": 13,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.1999,
+      "reward_std": 0.148,
+      "grpo": {
+        "turns": 28,
+        "valid_turns": 28,
+        "updated": true,
+        "loss": 0.007542,
+        "policy_loss": 0.007435,
+        "kl": 0.002661,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 873.4,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0018_notes",
+          "category": "notes",
+          "rewards": [
+            0.3917,
+            0.3567,
+            0.3567,
+            0.2601
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.3413,
+          "reward_std": 0.049,
+          "advantages": [
+            1.0264,
+            0.3135,
+            0.3135,
+            -1.6534
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_draft_02",
+          "category": "draft_message",
+          "rewards": [
+            0.0575,
+            0.0039,
+            0.0625,
+            0.1105
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0586,
+          "reward_std": 0.0378,
+          "advantages": [
+            -0.0278,
+            -1.4452,
+            0.1022,
+            1.3708
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0018_notes",
+        "rl_cur_7_draft_02"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 20,
+          "unseen": 18,
+          "mastered": 1,
+          "stuck": 1
+        },
+        "selected": [
+          "rl_7_0018_notes",
+          "rl_cur_7_draft_02"
+        ]
+      }
+    },
+    {
+      "iteration": 14,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.1014,
+      "reward_std": 0.0402,
+      "grpo": {
+        "turns": 31,
+        "valid_turns": 31,
+        "updated": true,
+        "loss": -0.053944,
+        "policy_loss": -0.054162,
+        "kl": 0.00545,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 944.4,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0007_message",
+          "category": "message",
+          "rewards": [
+            0.134,
+            0.1142,
+            0.0997,
+            0.0013
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0873,
+          "reward_std": 0.0511,
+          "advantages": [
+            0.9112,
+            0.5256,
+            0.2422,
+            -1.679
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_open_02",
+          "category": "open_app",
+          "rewards": [
+            0.0934,
+            0.1316,
+            0.1254,
+            0.1118
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1155,
+          "reward_std": 0.0146,
+          "advantages": [
+            -1.5,
+            1.0882,
+            0.668,
+            -0.2562
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0007_message",
+        "rl_cur_7_open_02"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 21,
+          "unseen": 17,
+          "mastered": 1,
+          "stuck": 1
+        },
+        "selected": [
+          "rl_7_0007_message",
+          "rl_cur_7_open_02"
+        ]
+      }
+    },
+    {
+      "iteration": 15,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.1222,
+      "reward_std": 0.066,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 0.00029,
+        "policy_loss": 0.0,
+        "kl": 0.007263,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 1012.3,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_cur_7_select_03",
+          "category": "select_file",
+          "rewards": [
+            0.1201,
+            0.2315,
+            0.1165,
+            0.1811
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1623,
+          "reward_std": 0.0475,
+          "advantages": [
+            -0.8867,
+            1.4542,
+            -0.9625,
+            0.3949
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_7_0022_annotate",
+          "category": "annotate",
+          "rewards": [
+            0.0177,
+            0.0407,
+            0.108,
+            0.1622
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0821,
+          "reward_std": 0.0569,
+          "advantages": [
+            -1.1312,
+            -0.7267,
+            0.4532,
+            1.4046
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_cur_7_select_03",
+        "rl_7_0022_annotate"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 23,
+          "unseen": 15,
+          "mastered": 1,
+          "stuck": 1
+        },
+        "selected": [
+          "rl_cur_7_select_03",
+          "rl_7_0022_annotate"
+        ]
+      }
+    },
+    {
+      "iteration": 16,
+      "tasks": 2,
+      "rollouts": 8,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.1067,
+      "reward_std": 0.0263,
+      "grpo": {
+        "turns": 32,
+        "valid_turns": 32,
+        "updated": true,
+        "loss": 0.000171,
+        "policy_loss": -0.0,
+        "kl": 0.004287,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0
+      },
+      "elapsed_s": 1081.3,
+      "max_vram_gb": 10.6,
+      "temperature": 0.8,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_cur_7_compose_01",
+          "category": "compose",
+          "rewards": [
+            0.0916,
+            0.1448,
+            0.1218,
+            0.0617
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.105,
+          "reward_std": 0.0313,
+          "advantages": [
+            -0.4261,
+            1.2687,
+            0.5349,
+            -1.3775
+          ],
+          "status": "learning"
+        },
+        {
+          "task_id": "rl_cur_7_compose_00",
+          "category": "compose",
+          "rewards": [
+            0.1401,
+            0.0897,
+            0.0931,
+            0.1111
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.1085,
+          "reward_std": 0.02,
+          "advantages": [
+            1.5738,
+            -0.9383,
+            -0.7655,
+            0.1301
+          ],
+          "status": "stuck"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_cur_7_compose_01",
+        "rl_cur_7_compose_00"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "learning": 24,
+          "unseen": 13,
+          "stuck": 2,
+          "mastered": 1
+        },
+        "selected": [
+          "rl_cur_7_compose_01",
+          "rl_cur_7_compose_00"
+        ]
+      }
+    }
+  ],
+  "elapsed_s": 1082.2,
+  "max_vram_gb": 10.6,
+  "output_dir": "<TEMP>\\openskydive_v3\\models\\v3_grpo_curriculum_r1",
+  "checkpoints": [
+    "<TEMP>\\openskydive_v3\\models\\v3_grpo_curriculum_r1\\iter_8"
+  ],
+  "work_dir": "<TEMP>\\openskydive_grpo_70z1w0sr",
+  "sampler": {
+    "strategy": "adaptive",
+    "focus": "balanced",
+    "status_counts": {
+      "learning": 24,
+      "unseen": 13,
+      "stuck": 2,
+      "mastered": 1
+    },
+    "category_counts": {
+      "open_app": 8,
+      "compose": 4,
+      "draft_message": 4,
+      "select_file": 4,
+      "notes": 4,
+      "message": 4,
+      "delete": 4,
+      "annotate": 4,
+      "star": 4
+    },
+    "task_stats": [
+      {
+        "task_id": "rl_cur_7_open_00",
+        "category": "open_app",
+        "attempts": 2,
+        "success_rate": 0.75,
+        "reward_mean": 1.1338,
+        "reward_std": 0.529,
+        "status": "learning",
+        "score": 1.5789,
+        "selected": 2
+      },
+      {
+        "task_id": "rl_cur_7_open_01",
+        "category": "open_app",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.1053,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_cur_7_open_02",
+        "category": "open_app",
+        "attempts": 2,
+        "success_rate": 0.0,
+        "reward_mean": 0.1079,
+        "reward_std": 0.0224,
+        "status": "learning",
+        "score": 0.3104,
+        "selected": 2
+      },
+      {
+        "task_id": "rl_cur_7_open_03",
+        "category": "open_app",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.1053,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_cur_7_compose_00",
+        "category": "compose",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1085,
+        "reward_std": 0.02,
+        "status": "stuck",
+        "score": 0.4077,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_compose_01",
+        "category": "compose",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.105,
+        "reward_std": 0.0313,
+        "status": "learning",
+        "score": 0.521,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_compose_02",
+        "category": "compose",
+        "attempts": 2,
+        "success_rate": 0.0,
+        "reward_mean": 0.1098,
+        "reward_std": 0.0506,
+        "status": "learning",
+        "score": 0.5852,
+        "selected": 2
+      },
+      {
+        "task_id": "rl_cur_7_compose_03",
+        "category": "compose",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0917,
+        "reward_std": 0.0226,
+        "status": "learning",
+        "score": 0.492,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_draft_00",
+        "category": "draft_message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0312,
+        "reward_std": 0.0308,
+        "status": "learning",
+        "score": 0.7334,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_draft_01",
+        "category": "draft_message",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_cur_7_draft_02",
+        "category": "draft_message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0586,
+        "reward_std": 0.0378,
+        "status": "learning",
+        "score": 0.766,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_draft_03",
+        "category": "draft_message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0911,
+        "reward_std": 0.0599,
+        "status": "learning",
+        "score": 0.8703,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_select_00",
+        "category": "select_file",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.3333,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_cur_7_select_01",
+        "category": "select_file",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1459,
+        "reward_std": 0.0547,
+        "status": "learning",
+        "score": 0.5991,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_cur_7_select_02",
+        "category": "select_file",
+        "attempts": 2,
+        "success_rate": 0.0,
+        "reward_mean": 0.1707,
+        "reward_std": 0.0215,
+        "status": "learning",
+        "score": 0.4884,
+        "selected": 2
+      },
+      {
+        "task_id": "rl_cur_7_select_03",
+        "category": "select_file",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1623,
+        "reward_std": 0.0475,
+        "status": "learning",
+        "score": 0.575,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0000_notes",
+        "category": "notes",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0006_notes",
+        "category": "notes",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1225,
+        "reward_std": 0.088,
+        "status": "learning",
+        "score": 1.0024,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0012_notes",
+        "category": "notes",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0018_notes",
+        "category": "notes",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.3413,
+        "reward_std": 0.049,
+        "status": "learning",
+        "score": 0.8188,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0001_message",
+        "category": "message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.078,
+        "reward_std": 0.0302,
+        "status": "learning",
+        "score": 0.7301,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0007_message",
+        "category": "message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0873,
+        "reward_std": 0.0511,
+        "status": "learning",
+        "score": 0.8288,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0013_message",
+        "category": "message",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0019_message",
+        "category": "message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0708,
+        "reward_std": 0.0748,
+        "status": "learning",
+        "score": 0.9403,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0002_delete",
+        "category": "delete",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0958,
+        "reward_std": 0.0346,
+        "status": "learning",
+        "score": 0.532,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0008_delete",
+        "category": "delete",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1566,
+        "reward_std": 0.046,
+        "status": "learning",
+        "score": 0.57,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0014_delete",
+        "category": "delete",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1329,
+        "reward_std": 0.0393,
+        "status": "learning",
+        "score": 0.5477,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0020_delete",
+        "category": "delete",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.3333,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0003_open_app",
+        "category": "open_app",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.1053,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0009_open_app",
+        "category": "open_app",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.1053,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0015_open_app",
+        "category": "open_app",
+        "attempts": 1,
+        "success_rate": 1.0,
+        "reward_mean": 1.445,
+        "reward_std": 0.0,
+        "status": "mastered",
+        "score": 0.0132,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0021_open_app",
+        "category": "open_app",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.1225,
+        "reward_std": 0.0226,
+        "status": "learning",
+        "score": 0.3108,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0004_annotate",
+        "category": "annotate",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0435,
+        "reward_std": 0.0412,
+        "status": "learning",
+        "score": 0.5539,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0010_annotate",
+        "category": "annotate",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.022,
+        "reward_std": 0.0301,
+        "status": "learning",
+        "score": 0.5169,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0016_annotate",
+        "category": "annotate",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0363,
+        "reward_std": 0.0262,
+        "status": "learning",
+        "score": 0.5041,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0022_annotate",
+        "category": "annotate",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0821,
+        "reward_std": 0.0569,
+        "status": "learning",
+        "score": 0.6063,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0005_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0011_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0017_star",
+        "category": "star",
+        "attempts": 2,
+        "success_rate": 0.0,
+        "reward_mean": 0.0292,
+        "reward_std": 0.0184,
+        "status": "stuck",
+        "score": 0.5389,
+        "selected": 2
+      },
+      {
+        "task_id": "rl_7_0023_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 4.7059,
+        "selected": 0
+      }
+    ]
+  },
+  "monitor": {
+    "status": "finished",
+    "iterations": 16,
+    "healthy": true,
+    "alerts": [],
+    "control": {
+      "temperature_boost": 0.0,
+      "sampler_focus": "balanced"
+    },
+    "metrics": {
+      "zero_std_streak": 0,
+      "no_update_streak": 0,
+      "parse_rate": 1.0,
+      "kl": 0.004287,
+      "vram_gb": 10.6,
+      "stuck_ratio": 0.05,
+      "history_len": 16
+    }
+  }
+}

@@ -1,0 +1,4763 @@
+{
+  "model": "training/cache/Qwen2.5-Omni-3B",
+  "image_max_pixels": 262144,
+  "train_records": 4460,
+  "extra_records": 1481,
+  "val_records": 328,
+  "hidden_size": 2048,
+  "arch": "v2",
+  "heads": 16,
+  "latent": 128,
+  "epochs": 40,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 5.10178,
+      "lr": 0.0019969,
+      "elapsed_s": 5.7,
+      "val": {
+        "records": 328,
+        "bbox_hit": 27,
+        "bbox_hit_rate": 0.0823,
+        "center_hit": 26,
+        "center_hit_rate": 0.0793,
+        "mean_center_err_px": 381.47,
+        "median_center_err_px": 234.03,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 3.82444,
+      "lr": 0.0019877,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 33,
+        "bbox_hit_rate": 0.1006,
+        "center_hit": 29,
+        "center_hit_rate": 0.0884,
+        "mean_center_err_px": 381.88,
+        "median_center_err_px": 228.31,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 3.37549,
+      "lr": 0.0019724,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 33,
+        "bbox_hit_rate": 0.1006,
+        "center_hit": 31,
+        "center_hit_rate": 0.0945,
+        "mean_center_err_px": 409.56,
+        "median_center_err_px": 254.9,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 3.03528,
+      "lr": 0.0019511,
+      "elapsed_s": 5.4,
+      "val": {
+        "records": 328,
+        "bbox_hit": 42,
+        "bbox_hit_rate": 0.128,
+        "center_hit": 38,
+        "center_hit_rate": 0.1159,
+        "mean_center_err_px": 358.25,
+        "median_center_err_px": 212.33,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 2.72146,
+      "lr": 0.0019239,
+      "elapsed_s": 5.4,
+      "val": {
+        "records": 328,
+        "bbox_hit": 46,
+        "bbox_hit_rate": 0.1402,
+        "center_hit": 48,
+        "center_hit_rate": 0.1463,
+        "mean_center_err_px": 308.62,
+        "median_center_err_px": 155.59,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 2.51088,
+      "lr": 0.001891,
+      "elapsed_s": 5.6,
+      "val": {
+        "records": 328,
+        "bbox_hit": 52,
+        "bbox_hit_rate": 0.1585,
+        "center_hit": 51,
+        "center_hit_rate": 0.1555,
+        "mean_center_err_px": 320.95,
+        "median_center_err_px": 192.68,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 2.2944,
+      "lr": 0.0018526,
+      "elapsed_s": 5.5,
+      "val": {
+        "records": 328,
+        "bbox_hit": 48,
+        "bbox_hit_rate": 0.1463,
+        "center_hit": 55,
+        "center_hit_rate": 0.1677,
+        "mean_center_err_px": 308.16,
+        "median_center_err_px": 162.72,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 8,
+      "loss": 2.08271,
+      "lr": 0.001809,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 59,
+        "bbox_hit_rate": 0.1799,
+        "center_hit": 56,
+        "center_hit_rate": 0.1707,
+        "mean_center_err_px": 289.05,
+        "median_center_err_px": 154.04,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 9,
+      "loss": 1.96525,
+      "lr": 0.0017604,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 65,
+        "bbox_hit_rate": 0.1982,
+        "center_hit": 63,
+        "center_hit_rate": 0.1921,
+        "mean_center_err_px": 332.79,
+        "median_center_err_px": 145.66,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 1.84857,
+      "lr": 0.0017071,
+      "elapsed_s": 5.4,
+      "val": {
+        "records": 328,
+        "bbox_hit": 67,
+        "bbox_hit_rate": 0.2043,
+        "center_hit": 70,
+        "center_hit_rate": 0.2134,
+        "mean_center_err_px": 317.81,
+        "median_center_err_px": 154.5,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 11,
+      "loss": 1.75398,
+      "lr": 0.0016494,
+      "elapsed_s": 5.5,
+      "val": {
+        "records": 328,
+        "bbox_hit": 67,
+        "bbox_hit_rate": 0.2043,
+        "center_hit": 56,
+        "center_hit_rate": 0.1707,
+        "mean_center_err_px": 289.41,
+        "median_center_err_px": 142.63,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 12,
+      "loss": 1.6615,
+      "lr": 0.0015878,
+      "elapsed_s": 5.4,
+      "val": {
+        "records": 328,
+        "bbox_hit": 66,
+        "bbox_hit_rate": 0.2012,
+        "center_hit": 64,
+        "center_hit_rate": 0.1951,
+        "mean_center_err_px": 286.3,
+        "median_center_err_px": 130.58,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 13,
+      "loss": 1.57711,
+      "lr": 0.0015225,
+      "elapsed_s": 5.7,
+      "val": {
+        "records": 328,
+        "bbox_hit": 69,
+        "bbox_hit_rate": 0.2104,
+        "center_hit": 66,
+        "center_hit_rate": 0.2012,
+        "mean_center_err_px": 311.57,
+        "median_center_err_px": 139.53,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 14,
+      "loss": 1.49666,
+      "lr": 0.001454,
+      "elapsed_s": 5.4,
+      "val": {
+        "records": 328,
+        "bbox_hit": 74,
+        "bbox_hit_rate": 0.2256,
+        "center_hit": 61,
+        "center_hit_rate": 0.186,
+        "mean_center_err_px": 275.86,
+        "median_center_err_px": 120.79,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 15,
+      "loss": 1.45099,
+      "lr": 0.0013827,
+      "elapsed_s": 5.5,
+      "val": {
+        "records": 328,
+        "bbox_hit": 69,
+        "bbox_hit_rate": 0.2104,
+        "center_hit": 59,
+        "center_hit_rate": 0.1799,
+        "mean_center_err_px": 289.04,
+        "median_center_err_px": 124.49,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 16,
+      "loss": 1.35497,
+      "lr": 0.001309,
+      "elapsed_s": 5.4,
+      "val": {
+        "records": 328,
+        "bbox_hit": 71,
+        "bbox_hit_rate": 0.2165,
+        "center_hit": 60,
+        "center_hit_rate": 0.1829,
+        "mean_center_err_px": 297.03,
+        "median_center_err_px": 145.48,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 17,
+      "loss": 1.31301,
+      "lr": 0.0012334,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 76,
+        "bbox_hit_rate": 0.2317,
+        "center_hit": 66,
+        "center_hit_rate": 0.2012,
+        "mean_center_err_px": 286.93,
+        "median_center_err_px": 125.96,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 18,
+      "loss": 1.2744,
+      "lr": 0.0011564,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 74,
+        "bbox_hit_rate": 0.2256,
+        "center_hit": 67,
+        "center_hit_rate": 0.2043,
+        "mean_center_err_px": 286.57,
+        "median_center_err_px": 124.97,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 19,
+      "loss": 1.2323,
+      "lr": 0.0010785,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 76,
+        "bbox_hit_rate": 0.2317,
+        "center_hit": 68,
+        "center_hit_rate": 0.2073,
+        "mean_center_err_px": 293.91,
+        "median_center_err_px": 146.42,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 20,
+      "loss": 1.19333,
+      "lr": 0.001,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 75,
+        "bbox_hit_rate": 0.2287,
+        "center_hit": 67,
+        "center_hit_rate": 0.2043,
+        "mean_center_err_px": 301.05,
+        "median_center_err_px": 124.25,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 21,
+      "loss": 1.16202,
+      "lr": 0.0009215,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 79,
+        "bbox_hit_rate": 0.2409,
+        "center_hit": 72,
+        "center_hit_rate": 0.2195,
+        "mean_center_err_px": 254.05,
+        "median_center_err_px": 109.82,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 22,
+      "loss": 1.1231,
+      "lr": 0.0008436,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 87,
+        "bbox_hit_rate": 0.2652,
+        "center_hit": 73,
+        "center_hit_rate": 0.2226,
+        "mean_center_err_px": 290.8,
+        "median_center_err_px": 123.63,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 23,
+      "loss": 1.08975,
+      "lr": 0.0007666,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 83,
+        "bbox_hit_rate": 0.253,
+        "center_hit": 66,
+        "center_hit_rate": 0.2012,
+        "mean_center_err_px": 275.52,
+        "median_center_err_px": 117.3,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 24,
+      "loss": 1.04321,
+      "lr": 0.000691,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 80,
+        "bbox_hit_rate": 0.2439,
+        "center_hit": 67,
+        "center_hit_rate": 0.2043,
+        "mean_center_err_px": 289.89,
+        "median_center_err_px": 132.57,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 25,
+      "loss": 1.01489,
+      "lr": 0.0006173,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 85,
+        "bbox_hit_rate": 0.2591,
+        "center_hit": 71,
+        "center_hit_rate": 0.2165,
+        "mean_center_err_px": 275.28,
+        "median_center_err_px": 122.62,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 26,
+      "loss": 0.99349,
+      "lr": 0.000546,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 82,
+        "bbox_hit_rate": 0.25,
+        "center_hit": 68,
+        "center_hit_rate": 0.2073,
+        "mean_center_err_px": 283.82,
+        "median_center_err_px": 121.83,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 27,
+      "loss": 0.96781,
+      "lr": 0.0004775,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 80,
+        "bbox_hit_rate": 0.2439,
+        "center_hit": 66,
+        "center_hit_rate": 0.2012,
+        "mean_center_err_px": 283.76,
+        "median_center_err_px": 128.28,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 28,
+      "loss": 0.9511,
+      "lr": 0.0004122,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 82,
+        "bbox_hit_rate": 0.25,
+        "center_hit": 74,
+        "center_hit_rate": 0.2256,
+        "mean_center_err_px": 283.66,
+        "median_center_err_px": 121.72,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 29,
+      "loss": 0.93341,
+      "lr": 0.0003506,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 84,
+        "bbox_hit_rate": 0.2561,
+        "center_hit": 74,
+        "center_hit_rate": 0.2256,
+        "mean_center_err_px": 278.91,
+        "median_center_err_px": 120.38,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 30,
+      "loss": 0.9173,
+      "lr": 0.0002929,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 88,
+        "bbox_hit_rate": 0.2683,
+        "center_hit": 68,
+        "center_hit_rate": 0.2073,
+        "mean_center_err_px": 287.22,
+        "median_center_err_px": 136.65,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 31,
+      "loss": 0.90144,
+      "lr": 0.0002396,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 87,
+        "bbox_hit_rate": 0.2652,
+        "center_hit": 69,
+        "center_hit_rate": 0.2104,
+        "mean_center_err_px": 275.39,
+        "median_center_err_px": 123.99,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 32,
+      "loss": 0.89294,
+      "lr": 0.000191,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 85,
+        "bbox_hit_rate": 0.2591,
+        "center_hit": 73,
+        "center_hit_rate": 0.2226,
+        "mean_center_err_px": 283.89,
+        "median_center_err_px": 120.84,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 33,
+      "loss": 0.88394,
+      "lr": 0.0001474,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 87,
+        "bbox_hit_rate": 0.2652,
+        "center_hit": 74,
+        "center_hit_rate": 0.2256,
+        "mean_center_err_px": 282.63,
+        "median_center_err_px": 123.11,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 34,
+      "loss": 0.87903,
+      "lr": 0.000109,
+      "elapsed_s": 5.3,
+      "val": {
+        "records": 328,
+        "bbox_hit": 88,
+        "bbox_hit_rate": 0.2683,
+        "center_hit": 76,
+        "center_hit_rate": 0.2317,
+        "mean_center_err_px": 272.71,
+        "median_center_err_px": 119.11,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 35,
+      "loss": 0.87374,
+      "lr": 7.61e-05,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 88,
+        "bbox_hit_rate": 0.2683,
+        "center_hit": 78,
+        "center_hit_rate": 0.2378,
+        "mean_center_err_px": 277.11,
+        "median_center_err_px": 121.15,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 36,
+      "loss": 0.87027,
+      "lr": 4.89e-05,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 88,
+        "bbox_hit_rate": 0.2683,
+        "center_hit": 74,
+        "center_hit_rate": 0.2256,
+        "mean_center_err_px": 272.26,
+        "median_center_err_px": 120.53,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 37,
+      "loss": 0.86803,
+      "lr": 2.76e-05,
+      "elapsed_s": 5.1,
+      "val": {
+        "records": 328,
+        "bbox_hit": 87,
+        "bbox_hit_rate": 0.2652,
+        "center_hit": 77,
+        "center_hit_rate": 0.2348,
+        "mean_center_err_px": 276.64,
+        "median_center_err_px": 120.88,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 38,
+      "loss": 0.86652,
+      "lr": 1.23e-05,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 88,
+        "bbox_hit_rate": 0.2683,
+        "center_hit": 76,
+        "center_hit_rate": 0.2317,
+        "mean_center_err_px": 274.42,
+        "median_center_err_px": 120.44,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 39,
+      "loss": 0.86543,
+      "lr": 3.1e-06,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 87,
+        "bbox_hit_rate": 0.2652,
+        "center_hit": 75,
+        "center_hit_rate": 0.2287,
+        "mean_center_err_px": 276.57,
+        "median_center_err_px": 121.08,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    },
+    {
+      "epoch": 40,
+      "loss": 0.86493,
+      "lr": 0.0,
+      "elapsed_s": 5.2,
+      "val": {
+        "records": 328,
+        "bbox_hit": 87,
+        "bbox_hit_rate": 0.2652,
+        "center_hit": 75,
+        "center_hit_rate": 0.2287,
+        "mean_center_err_px": 276.58,
+        "median_center_err_px": 121.01,
+        "grid_center_oracle_bbox_hit": 184,
+        "grid_center_oracle_bbox_hit_rate": 0.561,
+        "perfect_offset_same_cell_bbox_hit": 328,
+        "perfect_offset_same_cell_bbox_hit_rate": 1.0
+      }
+    }
+  ],
+  "best_val": {
+    "records": 328,
+    "bbox_hit": 88,
+    "bbox_hit_rate": 0.2683,
+    "center_hit": 78,
+    "center_hit_rate": 0.2378,
+    "mean_center_err_px": 277.11,
+    "median_center_err_px": 121.15,
+    "grid_center_oracle_bbox_hit": 184,
+    "grid_center_oracle_bbox_hit_rate": 0.561,
+    "perfect_offset_same_cell_bbox_hit": 328,
+    "perfect_offset_same_cell_bbox_hit_rate": 1.0
+  },
+  "output": "<TEMP>\\openskydive_v3\\models\\grounding_head_v6_wide16.pt",
+  "test": {
+    "records": 120,
+    "bbox_hit": 32,
+    "bbox_hit_rate": 0.2667,
+    "center_hit": 34,
+    "center_hit_rate": 0.2833,
+    "mean_center_err_px": 242.53,
+    "median_center_err_px": 86.74,
+    "grid_center_oracle_bbox_hit": 50,
+    "grid_center_oracle_bbox_hit_rate": 0.4167,
+    "perfect_offset_same_cell_bbox_hit": 120,
+    "perfect_offset_same_cell_bbox_hit_rate": 1.0,
+    "samples": [
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e1",
+        "platform": "7-Zip",
+        "instruction": "Click the button labeled \"minimize\".",
+        "box_px": [
+          1162,
+          5,
+          1182,
+          15
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1157.49,
+          "y": 20.06,
+          "bbox_hit": false,
+          "center_err_px": 17.66,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1152.0,
+          "y": 25.96,
+          "bbox_hit": false,
+          "center_err_px": 25.59,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e2",
+        "platform": "7-Zip",
+        "instruction": "Click the button labeled \"delete\".",
+        "box_px": [
+          203,
+          44,
+          242,
+          84
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 229.25,
+          "y": 71.78,
+          "bbox_hit": true,
+          "center_err_px": 10.3,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 230.4,
+          "y": 77.88,
+          "bbox_hit": true,
+          "center_err_px": 15.97,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e3",
+        "platform": "7-Zip",
+        "instruction": "Click the information display labeled \"folders\".",
+        "box_px": [
+          571,
+          115,
+          619,
+          132
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 586.78,
+          "y": 121.08,
+          "bbox_hit": true,
+          "center_err_px": 8.57,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 588.8,
+          "y": 129.81,
+          "bbox_hit": true,
+          "center_err_px": 8.84,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e4",
+        "platform": "7-Zip",
+        "instruction": "Click the others labeled \"cursor\".",
+        "box_px": [
+          50,
+          164,
+          67,
+          179
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 142.05,
+          "y": 378.09,
+          "bbox_hit": false,
+          "center_err_px": 222.85,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 76.8,
+          "y": 181.73,
+          "bbox_hit": false,
+          "center_err_px": 20.97,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e5",
+        "platform": "7-Zip",
+        "instruction": "Click the information display labeled \"261 459\".",
+        "box_px": [
+          299,
+          653,
+          349,
+          674
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 332.94,
+          "y": 663.44,
+          "bbox_hit": true,
+          "center_err_px": 8.94,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 332.8,
+          "y": 649.04,
+          "bbox_hit": true,
+          "center_err_px": 16.93,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e6",
+        "platform": "7-Zip",
+        "instruction": "Click the information display labeled \"comment\".",
+        "box_px": [
+          435,
+          117,
+          494,
+          132
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 477.49,
+          "y": 127.23,
+          "bbox_hit": true,
+          "center_err_px": 13.28,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 486.4,
+          "y": 129.81,
+          "bbox_hit": true,
+          "center_err_px": 22.53,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e7",
+        "platform": "7-Zip",
+        "instruction": "Click the menu labeled \"edit\".",
+        "box_px": [
+          32,
+          23,
+          61,
+          40
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 31.74,
+          "y": 22.53,
+          "bbox_hit": true,
+          "center_err_px": 17.28,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 25.6,
+          "y": 25.96,
+          "bbox_hit": false,
+          "center_err_px": 21.62,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_001f0079a489909e-e8",
+        "platform": "7-Zip",
+        "instruction": "Click the others labeled \"4 459\".",
+        "box_px": [
+          207,
+          191,
+          244,
+          204
+        ],
+        "screen_size": [
+          1280,
+          675
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 229.08,
+          "y": 193.01,
+          "bbox_hit": true,
+          "center_err_px": 5.74,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 230.4,
+          "y": 181.73,
+          "bbox_hit": false,
+          "center_err_px": 16.51,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e1",
+        "platform": "Chromium",
+        "instruction": "Click the button labeled \"close\".",
+        "box_px": [
+          1243,
+          8,
+          1272,
+          29
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1254.73,
+          "y": 11.74,
+          "bbox_hit": true,
+          "center_err_px": 7.3,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1254.4,
+          "y": 26.04,
+          "bbox_hit": true,
+          "center_err_px": 8.15,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e2",
+        "platform": "Chromium",
+        "instruction": "Click the menu labeled \"google apps\".",
+        "box_px": [
+          1234,
+          99,
+          1264,
+          124
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1245.3,
+          "y": 119.65,
+          "bbox_hit": true,
+          "center_err_px": 8.95,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1254.4,
+          "y": 130.19,
+          "bbox_hit": false,
+          "center_err_px": 19.46,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e3",
+        "platform": "Chromium",
+        "instruction": "Click the button labeled \"maximize\".",
+        "box_px": [
+          1203,
+          10,
+          1229,
+          27
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1215.96,
+          "y": 16.4,
+          "bbox_hit": true,
+          "center_err_px": 2.1,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1203.2,
+          "y": 26.04,
+          "bbox_hit": true,
+          "center_err_px": 14.85,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e4",
+        "platform": "Chromium",
+        "instruction": "Click the button labeled \"add new tab\".",
+        "box_px": [
+          264,
+          7,
+          286,
+          29
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 277.21,
+          "y": 29.49,
+          "bbox_hit": true,
+          "center_err_px": 11.7,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 281.6,
+          "y": 26.04,
+          "bbox_hit": true,
+          "center_err_px": 10.4,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e5",
+        "platform": "Chromium",
+        "instruction": "Click the navigation labeled \"go forward\".",
+        "box_px": [
+          40,
+          46,
+          69,
+          73
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 35.21,
+          "y": 65.95,
+          "bbox_hit": false,
+          "center_err_px": 20.34,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 76.8,
+          "y": 78.12,
+          "bbox_hit": false,
+          "center_err_px": 29.05,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e6",
+        "platform": "Chromium",
+        "instruction": "Click the visual elements labeled \"google logo\".",
+        "box_px": [
+          470,
+          178,
+          794,
+          300
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 688.65,
+          "y": 239.61,
+          "bbox_hit": true,
+          "center_err_px": 56.65,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 640.0,
+          "y": 234.35,
+          "bbox_hit": true,
+          "center_err_px": 9.26,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e7",
+        "platform": "Chromium",
+        "instruction": "Click the menu labeled \"customize and control chromium\".",
+        "box_px": [
+          1248,
+          48,
+          1269,
+          71
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1205.31,
+          "y": 650.99,
+          "bbox_hit": false,
+          "center_err_px": 593.88,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1254.4,
+          "y": 78.12,
+          "bbox_hit": false,
+          "center_err_px": 19.06,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_003d7925bcdf9d53-e8",
+        "platform": "Chromium",
+        "instruction": "Click the button labeled \"minimize\".",
+        "box_px": [
+          1162,
+          9,
+          1190,
+          26
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1142.18,
+          "y": 18.54,
+          "bbox_hit": false,
+          "center_err_px": 33.83,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1152.0,
+          "y": 26.04,
+          "bbox_hit": false,
+          "center_err_px": 25.47,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Krita_04a342c1ea2d9b95-e1",
+        "platform": "Krita",
+        "instruction": "Click the others labeled \"refresh\".",
+        "box_px": [
+          1101,
+          201,
+          1117,
+          211
+        ],
+        "screen_size": [
+          1280,
+          683
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 81.57,
+          "y": 61.76,
+          "bbox_hit": false,
+          "center_err_px": 1037.5,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1100.8,
+          "y": 183.88,
+          "bbox_hit": false,
+          "center_err_px": 23.59,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Krita_04a342c1ea2d9b95-e2",
+        "platform": "Krita",
+        "instruction": "Click the others labeled \"scroll right\".",
+        "box_px": [
+          48,
+          645,
+          64,
+          657
+        ],
+        "screen_size": [
+          1280,
+          683
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 1062.39,
+          "y": 340.98,
+          "bbox_hit": false,
+          "center_err_px": 1053.06,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 76.8,
+          "y": 656.73,
+          "bbox_hit": false,
+          "center_err_px": 21.58,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e1",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click the others labeled \"hidebar\".",
+        "box_px": [
+          1272,
+          330,
+          1278,
+          401
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 175.82,
+          "y": 666.85,
+          "bbox_hit": false,
+          "center_err_px": 1139.75,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1254.4,
+          "y": 390.58,
+          "bbox_hit": false,
+          "center_err_px": 32.45,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e2",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click the others labeled \"cursor\".",
+        "box_px": [
+          186,
+          372,
+          245,
+          399
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 215.48,
+          "y": 380.03,
+          "bbox_hit": true,
+          "center_err_px": 5.47,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 230.4,
+          "y": 390.58,
+          "bbox_hit": true,
+          "center_err_px": 15.74,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e3",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click \"redo\".",
+        "box_px": [
+          429,
+          48,
+          469,
+          74
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 188.23,
+          "y": 65.76,
+          "bbox_hit": false,
+          "center_err_px": 260.82,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 435.2,
+          "y": 78.12,
+          "bbox_hit": false,
+          "center_err_px": 21.99,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e4",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click \"styles\".",
+        "box_px": [
+          200,
+          25,
+          235,
+          41
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 333.63,
+          "y": 40.91,
+          "bbox_hit": false,
+          "center_err_px": 116.4,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 230.4,
+          "y": 26.04,
+          "bbox_hit": true,
+          "center_err_px": 14.66,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e5",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click \"standard selection\".",
+        "box_px": [
+          842,
+          656,
+          890,
+          676
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 343.33,
+          "y": 66.32,
+          "bbox_hit": false,
+          "center_err_px": 795.49,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 844.8,
+          "y": 650.96,
+          "bbox_hit": false,
+          "center_err_px": 25.99,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e6",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click \"table\".",
+        "box_px": [
+          245,
+          24,
+          278,
+          41
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 640.3,
+          "y": 80.86,
+          "bbox_hit": false,
+          "center_err_px": 381.87,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 281.6,
+          "y": 26.04,
+          "bbox_hit": true,
+          "center_err_px": 21.11,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e7",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click \"export as pdf\".",
+        "box_px": [
+          138,
+          47,
+          166,
+          74
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 112.4,
+          "y": 59.93,
+          "bbox_hit": false,
+          "center_err_px": 39.61,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 128.0,
+          "y": 78.12,
+          "bbox_hit": false,
+          "center_err_px": 29.77,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_000455fd1b32e0e7-e8",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click \"water mark\".",
+        "box_px": [
+          502,
+          223,
+          590,
+          237
+        ],
+        "screen_size": [
+          1280,
+          677
+        ],
+        "shape": [
+          13,
+          25
+        ],
+        "pred": {
+          "x": 533.46,
+          "y": 235.43,
+          "bbox_hit": true,
+          "center_err_px": 13.67,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 537.6,
+          "y": 234.35,
+          "bbox_hit": true,
+          "center_err_px": 9.46,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_05fc17e86cf53fe0-e1",
+        "platform": "7-Zip",
+        "instruction": "Click the navigation labeled \"Documents\".",
+        "box_px": [
+          71,
+          89,
+          139,
+          134
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 182.71,
+          "y": 185.78,
+          "bbox_hit": false,
+          "center_err_px": 107.5,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 138.46,
+          "bbox_hit": false,
+          "center_err_px": 36.77,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_7-Zip_05fc17e86cf53fe0-e2",
+        "platform": "7-Zip",
+        "instruction": "Click the navigation labeled \"View\".",
+        "box_px": [
+          63,
+          45,
+          97,
+          61
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 85.45,
+          "y": 40.79,
+          "bbox_hit": false,
+          "center_err_px": 13.37,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 27.69,
+          "bbox_hit": false,
+          "center_err_px": 25.31,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_00a559f936c0f2c5-e1",
+        "platform": "Blender",
+        "instruction": "Click the button labeled \"properties\".",
+        "box_px": [
+          1254,
+          159,
+          1279,
+          183
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1263.78,
+          "y": 372.08,
+          "bbox_hit": false,
+          "center_err_px": 201.1,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 193.85,
+          "bbox_hit": false,
+          "center_err_px": 26.37,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_00a559f936c0f2c5-e2",
+        "platform": "Blender",
+        "instruction": "Click the button labeled \"capture\".",
+        "box_px": [
+          1253,
+          117,
+          1279,
+          128
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1265.42,
+          "y": 91.13,
+          "bbox_hit": false,
+          "center_err_px": 31.37,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 138.46,
+          "bbox_hit": false,
+          "center_err_px": 20.38,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_07920e3c6a644eb9-e1",
+        "platform": "Chromium",
+        "instruction": "Click the others labeled \"cursor\".",
+        "box_px": [
+          421,
+          213,
+          448,
+          238
+        ],
+        "screen_size": [
+          1280,
+          688
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 943.48,
+          "y": 192.27,
+          "bbox_hit": false,
+          "center_err_px": 510.06,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 453.33,
+          "y": 238.15,
+          "bbox_hit": false,
+          "center_err_px": 22.69,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Chromium_07920e3c6a644eb9-e2",
+        "platform": "Chromium",
+        "instruction": "Click \"back\".",
+        "box_px": [
+          4,
+          35,
+          25,
+          50
+        ],
+        "screen_size": [
+          1280,
+          688
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 180.58,
+          "y": 19.83,
+          "bbox_hit": false,
+          "center_err_px": 167.62,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 26.67,
+          "y": 26.46,
+          "bbox_hit": false,
+          "center_err_px": 20.13,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e1",
+        "platform": "GIMP",
+        "instruction": "Click the others labeled \"0..100\".",
+        "box_px": [
+          199,
+          43,
+          241,
+          61
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1103.8,
+          "y": 97.7,
+          "bbox_hit": false,
+          "center_err_px": 884.99,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 240.0,
+          "y": 27.69,
+          "bbox_hit": false,
+          "center_err_px": 31.48,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e2",
+        "platform": "GIMP",
+        "instruction": "Click the button labeled \"configure this pane\".",
+        "box_px": [
+          1251,
+          50,
+          1277,
+          66
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1265.69,
+          "y": 365.53,
+          "bbox_hit": false,
+          "center_err_px": 307.54,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 83.08,
+          "bbox_hit": false,
+          "center_err_px": 27.25,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e3",
+        "platform": "GIMP",
+        "instruction": "Click the visual elements labeled \"layer visibility\".",
+        "box_px": [
+          1088,
+          437,
+          1114,
+          458
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1144.67,
+          "y": 430.55,
+          "bbox_hit": false,
+          "center_err_px": 46.84,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1093.33,
+          "y": 470.77,
+          "bbox_hit": false,
+          "center_err_px": 24.5,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e4",
+        "platform": "GIMP",
+        "instruction": "Click the information display labeled \"hardness 050\".",
+        "box_px": [
+          1090,
+          92,
+          1279,
+          105
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1087.71,
+          "y": 294.15,
+          "bbox_hit": false,
+          "center_err_px": 218.28,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1200.0,
+          "y": 83.08,
+          "bbox_hit": false,
+          "center_err_px": 21.87,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e5",
+        "platform": "GIMP",
+        "instruction": "Click the input elements labeled \"brushes\".",
+        "box_px": [
+          1088,
+          106,
+          1253,
+          281
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1144.97,
+          "y": 316.97,
+          "bbox_hit": false,
+          "center_err_px": 126.09,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1146.67,
+          "y": 193.85,
+          "bbox_hit": true,
+          "center_err_px": 23.84,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e6",
+        "platform": "GIMP",
+        "instruction": "Click the others labeled \"color\".",
+        "box_px": [
+          228,
+          247,
+          401,
+          284
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 85.0,
+          "y": 82.48,
+          "bbox_hit": false,
+          "center_err_px": 293.54,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 293.33,
+          "y": 249.23,
+          "bbox_hit": true,
+          "center_err_px": 26.7,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e7",
+        "platform": "GIMP",
+        "instruction": "Click the button labeled \"configure this pane\".",
+        "box_px": [
+          1253,
+          348,
+          1275,
+          365
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1265.69,
+          "y": 365.53,
+          "bbox_hit": true,
+          "center_err_px": 9.19,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 360.0,
+          "bbox_hit": true,
+          "center_err_px": 11.23,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_GIMP_032654a3dab06b88-e8",
+        "platform": "GIMP",
+        "instruction": "Click the visual elements labeled \"link\".",
+        "box_px": [
+          1117,
+          437,
+          1144,
+          457
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 296.43,
+          "y": 176.68,
+          "bbox_hit": false,
+          "center_err_px": 876.79,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1146.67,
+          "y": 470.77,
+          "bbox_hit": false,
+          "center_err_px": 28.75,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_GIMP_0367c93327e186a2-e1",
+        "platform": "GIMP",
+        "instruction": "Click the visual elements labeled \"layer 2\".",
+        "box_px": [
+          1138,
+          485,
+          1276,
+          514
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 392.42,
+          "y": 195.66,
+          "bbox_hit": false,
+          "center_err_px": 869.4,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1200.0,
+          "y": 526.15,
+          "bbox_hit": false,
+          "center_err_px": 27.56,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_GIMP_0367c93327e186a2-e2",
+        "platform": "GIMP",
+        "instruction": "Click the information display labeled \"tool toggle (shift)\".",
+        "box_px": [
+          0,
+          248,
+          114,
+          264
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 136.79,
+          "y": 240.27,
+          "bbox_hit": false,
+          "center_err_px": 81.32,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 249.23,
+          "bbox_hit": true,
+          "center_err_px": 23.98,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_00c4bac63f95985c-e1",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click the button labeled \"Insert Comment\".",
+        "box_px": [
+          707,
+          19,
+          732,
+          45
+        ],
+        "screen_size": [
+          1280,
+          700
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 669.09,
+          "y": 40.07,
+          "bbox_hit": false,
+          "center_err_px": 51.06,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 720.0,
+          "y": 26.92,
+          "bbox_hit": true,
+          "center_err_px": 5.1,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_LibreOffice_Writer_00c4bac63f95985c-e2",
+        "platform": "LibreOffice Writer",
+        "instruction": "Click the navigation labeled \"Zoom slider\".",
+        "box_px": [
+          1166,
+          686,
+          1221,
+          699
+        ],
+        "screen_size": [
+          1280,
+          700
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1197.36,
+          "y": 685.81,
+          "bbox_hit": true,
+          "center_err_px": 7.72,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1200.0,
+          "y": 673.08,
+          "bbox_hit": false,
+          "center_err_px": 20.48,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e1",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"You can add notes for yourself in this chat. If your account has any linke\".",
+        "box_px": [
+          518,
+          229,
+          890,
+          248
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 770.93,
+          "y": 239.41,
+          "bbox_hit": true,
+          "center_err_px": 66.93,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 720.0,
+          "y": 249.23,
+          "bbox_hit": true,
+          "center_err_px": 19.27,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e2",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"Mute always\".",
+        "box_px": [
+          893,
+          229,
+          978,
+          250
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 883.59,
+          "y": 398.68,
+          "bbox_hit": false,
+          "center_err_px": 167.43,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 933.33,
+          "y": 249.23,
+          "bbox_hit": true,
+          "center_err_px": 9.97,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e3",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"Pin message\".",
+        "box_px": [
+          1108,
+          426,
+          1188,
+          446
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1146.52,
+          "y": 430.19,
+          "bbox_hit": true,
+          "center_err_px": 6.0,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1146.67,
+          "y": 415.38,
+          "bbox_hit": false,
+          "center_err_px": 20.66,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e4",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"3:33pm\".",
+        "box_px": [
+          1189,
+          430,
+          1233,
+          446
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1201.42,
+          "y": 433.98,
+          "bbox_hit": true,
+          "center_err_px": 10.38,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1200.0,
+          "y": 415.38,
+          "bbox_hit": false,
+          "center_err_px": 25.15,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e5",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"Sticker message\".",
+        "box_px": [
+          132,
+          158,
+          254,
+          175
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 190.81,
+          "y": 179.85,
+          "bbox_hit": false,
+          "center_err_px": 13.53,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 186.67,
+          "y": 193.85,
+          "bbox_hit": false,
+          "center_err_px": 28.07,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e6",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"seen\".",
+        "box_px": [
+          1233,
+          425,
+          1253,
+          445
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1244.73,
+          "y": 424.73,
+          "bbox_hit": true,
+          "center_err_px": 10.41,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 415.38,
+          "bbox_hit": false,
+          "center_err_px": 22.17,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e7",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"sticker\".",
+        "box_px": [
+          1092,
+          471,
+          1249,
+          622
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1143.5,
+          "y": 584.79,
+          "bbox_hit": true,
+          "center_err_px": 46.85,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1146.67,
+          "y": 526.15,
+          "bbox_hit": true,
+          "center_err_px": 31.34,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Signal_020a2a199314689c-e8",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"icon\".",
+        "box_px": [
+          83,
+          141,
+          126,
+          188
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 91.33,
+          "y": 134.36,
+          "bbox_hit": false,
+          "center_err_px": 32.89,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 138.46,
+          "bbox_hit": true,
+          "center_err_px": 35.75,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Signal_03ec019499ebc520-e1",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"close\".",
+        "box_px": [
+          1253,
+          1,
+          1274,
+          10
+        ],
+        "screen_size": [
+          1280,
+          688
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1262.78,
+          "y": 8.3,
+          "bbox_hit": true,
+          "center_err_px": 2.89,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 26.46,
+          "bbox_hit": false,
+          "center_err_px": 23.3,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Signal_03ec019499ebc520-e2",
+        "platform": "Signal",
+        "instruction": "Click the others labeled \"more\".",
+        "box_px": [
+          231,
+          39,
+          252,
+          56
+        ],
+        "screen_size": [
+          1280,
+          688
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 237.07,
+          "y": 47.89,
+          "bbox_hit": true,
+          "center_err_px": 4.45,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 240.0,
+          "y": 26.46,
+          "bbox_hit": false,
+          "center_err_px": 21.09,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e1",
+        "platform": "VSCode",
+        "instruction": "Click the menu labeled \"timeline\".",
+        "box_px": [
+          33,
+          93,
+          127,
+          104
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 38.66,
+          "y": 47.41,
+          "bbox_hit": false,
+          "center_err_px": 65.72,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 79.27,
+          "bbox_hit": false,
+          "center_err_px": 19.23,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e2",
+        "platform": "VSCode",
+        "instruction": "Click the sidebar labeled \"run and debug\".",
+        "box_px": [
+          4,
+          125,
+          26,
+          147
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 28.56,
+          "y": 273.26,
+          "bbox_hit": false,
+          "center_err_px": 137.93,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 26.67,
+          "y": 132.12,
+          "bbox_hit": true,
+          "center_err_px": 12.3,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e3",
+        "platform": "VSCode",
+        "instruction": "Click the menu labeled \"selection\".",
+        "box_px": [
+          74,
+          5,
+          116,
+          17
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 32.82,
+          "y": 120.07,
+          "bbox_hit": false,
+          "center_err_px": 125.54,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 26.42,
+          "bbox_hit": false,
+          "center_err_px": 21.51,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e4",
+        "platform": "VSCode",
+        "instruction": "Click the navigation labeled \"cursor\".",
+        "box_px": [
+          399,
+          144,
+          449,
+          163
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 417.25,
+          "y": 141.36,
+          "bbox_hit": true,
+          "center_err_px": 13.89,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 400.0,
+          "y": 132.12,
+          "bbox_hit": false,
+          "center_err_px": 32.15,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e5",
+        "platform": "VSCode",
+        "instruction": "Click the sidebar labeled \"testing\".",
+        "box_px": [
+          4,
+          189,
+          27,
+          212
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 70.21,
+          "y": 84.1,
+          "bbox_hit": false,
+          "center_err_px": 128.62,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 26.67,
+          "y": 184.96,
+          "bbox_hit": false,
+          "center_err_px": 19.13,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e6",
+        "platform": "VSCode",
+        "instruction": "Click the sidebar labeled \"extensions\".",
+        "box_px": [
+          7,
+          156,
+          31,
+          179
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 29.48,
+          "y": 128.39,
+          "bbox_hit": false,
+          "center_err_px": 40.49,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 26.67,
+          "y": 184.96,
+          "bbox_hit": false,
+          "center_err_px": 19.07,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e7",
+        "platform": "VSCode",
+        "instruction": "Click the information display labeled \"explorer\".",
+        "box_px": [
+          40,
+          29,
+          95,
+          42
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 36.9,
+          "y": 45.38,
+          "bbox_hit": true,
+          "center_err_px": 32.16,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 26.42,
+          "bbox_hit": true,
+          "center_err_px": 15.45,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e090241ffcbd814-e8",
+        "platform": "VSCode",
+        "instruction": "Click the sidebar labeled \"remote window\".",
+        "box_px": [
+          0,
+          672,
+          24,
+          686
+        ],
+        "screen_size": [
+          1280,
+          687
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 70.98,
+          "y": 82.8,
+          "bbox_hit": false,
+          "center_err_px": 599.11,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 26.67,
+          "y": 660.58,
+          "bbox_hit": false,
+          "center_err_px": 23.55,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e1",
+        "platform": "draw.io",
+        "instruction": "Click the navigation labeled \"Cursor\".",
+        "box_px": [
+          563,
+          389,
+          595,
+          413
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 134.3,
+          "y": 319.7,
+          "bbox_hit": false,
+          "center_err_px": 452.07,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 560.0,
+          "y": 415.38,
+          "bbox_hit": true,
+          "center_err_px": 23.83,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e2",
+        "platform": "draw.io",
+        "instruction": "Click the menu labeled \"view\".",
+        "box_px": [
+          11,
+          38,
+          50,
+          63
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 80.01,
+          "y": 32.42,
+          "bbox_hit": false,
+          "center_err_px": 52.71,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 26.67,
+          "y": 27.69,
+          "bbox_hit": false,
+          "center_err_px": 23.13,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e3",
+        "platform": "draw.io",
+        "instruction": "Click the button labeled \"increase opacity\".",
+        "box_px": [
+          1251,
+          355,
+          1267,
+          365
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1200.76,
+          "y": 421.96,
+          "bbox_hit": false,
+          "center_err_px": 85.03,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 360.0,
+          "bbox_hit": true,
+          "center_err_px": 5.67,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e4",
+        "platform": "draw.io",
+        "instruction": "Click the button labeled \"triangle\".",
+        "box_px": [
+          48,
+          181,
+          80,
+          212
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 78.26,
+          "y": 150.81,
+          "bbox_hit": false,
+          "center_err_px": 47.86,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 193.85,
+          "bbox_hit": true,
+          "center_err_px": 16.22,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e5",
+        "platform": "draw.io",
+        "instruction": "Click the button labeled \"right align\".",
+        "box_px": [
+          544,
+          314,
+          680,
+          332
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 985.05,
+          "y": 196.07,
+          "bbox_hit": false,
+          "center_err_px": 394.05,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 613.33,
+          "y": 304.62,
+          "bbox_hit": false,
+          "center_err_px": 18.43,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e6",
+        "platform": "draw.io",
+        "instruction": "Click the sidebar labeled \"arrows\".",
+        "box_px": [
+          0,
+          535,
+          118,
+          557
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 28.42,
+          "y": 464.83,
+          "bbox_hit": false,
+          "center_err_px": 86.74,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 526.15,
+          "bbox_hit": false,
+          "center_err_px": 28.89,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e7",
+        "platform": "draw.io",
+        "instruction": "Click the sidebar labeled \"advanced\".",
+        "box_px": [
+          0,
+          462,
+          120,
+          488
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 75.82,
+          "y": 579.42,
+          "bbox_hit": false,
+          "center_err_px": 105.61,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 80.0,
+          "y": 470.77,
+          "bbox_hit": true,
+          "center_err_px": 20.44,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_0001f206c7d54268-e8",
+        "platform": "draw.io",
+        "instruction": "Click the button labeled \"blue\".",
+        "box_px": [
+          1162,
+          118,
+          1200,
+          142
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1193.34,
+          "y": 133.36,
+          "bbox_hit": true,
+          "center_err_px": 12.79,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1200.0,
+          "y": 138.46,
+          "bbox_hit": true,
+          "center_err_px": 20.8,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_draw.io_012231834f8f0e4f-e1",
+        "platform": "draw.io",
+        "instruction": "Click the information display labeled \"spacing\".",
+        "box_px": [
+          1127,
+          379,
+          1169,
+          394
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1148.81,
+          "y": 426.2,
+          "bbox_hit": false,
+          "center_err_px": 39.71,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1146.67,
+          "y": 360.0,
+          "bbox_hit": false,
+          "center_err_px": 26.53,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_draw.io_012231834f8f0e4f-e2",
+        "platform": "draw.io",
+        "instruction": "Click the navigation labeled \"scroll bar\".",
+        "box_px": [
+          1270,
+          205,
+          1279,
+          395
+        ],
+        "screen_size": [
+          1280,
+          720
+        ],
+        "shape": [
+          13,
+          24
+        ],
+        "pred": {
+          "x": 1244.55,
+          "y": 518.67,
+          "bbox_hit": false,
+          "center_err_px": 220.71,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1253.33,
+          "y": 304.62,
+          "bbox_hit": false,
+          "center_err_px": 21.66,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e1",
+        "platform": "Arduino IDE",
+        "instruction": "Click the button labeled \"debugger\".",
+        "box_px": [
+          73,
+          52,
+          100,
+          78
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 35.51,
+          "y": 39.92,
+          "bbox_hit": false,
+          "center_err_px": 56.82,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 83.48,
+          "y": 85.71,
+          "bbox_hit": false,
+          "center_err_px": 20.93,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e2",
+        "platform": "Arduino IDE",
+        "instruction": "Click the others labeled \"charge\".",
+        "box_px": [
+          953,
+          0,
+          980,
+          22
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 356.42,
+          "y": 11.23,
+          "bbox_hit": false,
+          "center_err_px": 610.08,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 973.91,
+          "y": 28.57,
+          "bbox_hit": false,
+          "center_err_px": 19.07,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e3",
+        "platform": "Arduino IDE",
+        "instruction": "Click the navigation labeled \"file tab\".",
+        "box_px": [
+          43,
+          87,
+          113,
+          107
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 197.38,
+          "y": 18.01,
+          "bbox_hit": false,
+          "center_err_px": 143.14,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 83.48,
+          "y": 85.71,
+          "bbox_hit": true,
+          "center_err_px": 12.55,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e4",
+        "platform": "Arduino IDE",
+        "instruction": "Click the button labeled \"file setting\".",
+        "box_px": [
+          1214,
+          83,
+          1279,
+          103
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 34.41,
+          "y": 46.97,
+          "bbox_hit": false,
+          "center_err_px": 1212.96,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1252.17,
+          "y": 85.71,
+          "bbox_hit": true,
+          "center_err_px": 9.23,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e5",
+        "platform": "Arduino IDE",
+        "instruction": "Click the menu labeled \"main setting\".",
+        "box_px": [
+          11,
+          0,
+          33,
+          21
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1263.15,
+          "y": 71.32,
+          "bbox_hit": false,
+          "center_err_px": 1242.64,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 27.83,
+          "y": 28.57,
+          "bbox_hit": false,
+          "center_err_px": 18.99,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e6",
+        "platform": "Arduino IDE",
+        "instruction": "Click the information display labeled \"file information\".",
+        "box_px": [
+          972,
+          782,
+          1249,
+          799
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1200.51,
+          "y": 739.01,
+          "bbox_hit": false,
+          "center_err_px": 103.7,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1085.22,
+          "y": 771.43,
+          "bbox_hit": false,
+          "center_err_px": 31.67,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e7",
+        "platform": "Arduino IDE",
+        "instruction": "Click the input elements labeled \"code\".",
+        "box_px": [
+          70,
+          113,
+          484,
+          286
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 186.12,
+          "y": 78.35,
+          "bbox_hit": false,
+          "center_err_px": 151.45,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 250.43,
+          "y": 200.0,
+          "bbox_hit": true,
+          "center_err_px": 26.57,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e8",
+        "platform": "Arduino IDE",
+        "instruction": "Click the sidebar labeled \"library manager\".",
+        "box_px": [
+          1,
+          181,
+          36,
+          214
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 22.36,
+          "y": 209.68,
+          "bbox_hit": true,
+          "center_err_px": 12.77,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 27.83,
+          "y": 200.0,
+          "bbox_hit": true,
+          "center_err_px": 9.66,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_107bbd3e4c449911-e1",
+        "platform": "Arduino IDE",
+        "instruction": "Click the navigation labeled \"file information\".",
+        "box_px": [
+          891,
+          784,
+          1214,
+          799
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 31.18,
+          "y": 77.32,
+          "bbox_hit": false,
+          "center_err_px": 1246.25,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1029.57,
+          "y": 771.43,
+          "bbox_hit": false,
+          "center_err_px": 30.48,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Arduino_IDE_107bbd3e4c449911-e2",
+        "platform": "Arduino IDE",
+        "instruction": "Click the others labeled \"verify\".",
+        "box_px": [
+          4,
+          2,
+          35,
+          32
+        ],
+        "screen_size": [
+          1280,
+          800
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 123.15,
+          "y": 16.85,
+          "bbox_hit": false,
+          "center_err_px": 103.65,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 27.83,
+          "y": 28.57,
+          "bbox_hit": true,
+          "center_err_px": 14.26,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e1",
+        "platform": "Bash",
+        "instruction": "Click the navigation labeled \"Scrollbar\".",
+        "box_px": [
+          1264,
+          51,
+          1279,
+          781
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1266.9,
+          "y": 377.78,
+          "bbox_hit": true,
+          "center_err_px": 38.5,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1252.17,
+          "y": 433.39,
+          "bbox_hit": false,
+          "center_err_px": 26.0,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e2",
+        "platform": "Bash",
+        "instruction": "Click the information display labeled \"5.5. Mi\".",
+        "box_px": [
+          247,
+          103,
+          307,
+          123
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 689.83,
+          "y": 93.88,
+          "bbox_hit": false,
+          "center_err_px": 413.27,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 250.43,
+          "y": 86.68,
+          "bbox_hit": false,
+          "center_err_px": 37.4,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e3",
+        "platform": "Bash",
+        "instruction": "Click the input elements labeled \"free-h\".",
+        "box_px": [
+          287,
+          39,
+          359,
+          59
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 150.11,
+          "y": 107.69,
+          "bbox_hit": false,
+          "center_err_px": 182.58,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 306.09,
+          "y": 28.89,
+          "bbox_hit": false,
+          "center_err_px": 26.27,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e4",
+        "platform": "Bash",
+        "instruction": "Click the information display labeled \"shared\".",
+        "box_px": [
+          460,
+          64,
+          526,
+          81
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 584.91,
+          "y": 368.06,
+          "bbox_hit": false,
+          "center_err_px": 309.53,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 473.04,
+          "y": 86.68,
+          "bbox_hit": false,
+          "center_err_px": 24.48,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e5",
+        "platform": "Bash",
+        "instruction": "Click the button labeled \"search\".",
+        "box_px": [
+          1095,
+          5,
+          1126,
+          32
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1106.83,
+          "y": 20.6,
+          "bbox_hit": true,
+          "center_err_px": 4.23,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1085.22,
+          "y": 28.89,
+          "bbox_hit": false,
+          "center_err_px": 27.34,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e6",
+        "platform": "Bash",
+        "instruction": "Click the information display labeled \"153 Mi\".",
+        "box_px": [
+          467,
+          84,
+          534,
+          103
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 30.4,
+          "y": 111.28,
+          "bbox_hit": false,
+          "center_err_px": 470.43,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 473.04,
+          "y": 86.68,
+          "bbox_hit": true,
+          "center_err_px": 28.29,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e7",
+        "platform": "Bash",
+        "instruction": "Click the button labeled \"minimize\".",
+        "box_px": [
+          1177,
+          5,
+          1206,
+          30
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1255.3,
+          "y": 5.73,
+          "bbox_hit": false,
+          "center_err_px": 64.87,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1196.52,
+          "y": 28.89,
+          "bbox_hit": true,
+          "center_err_px": 12.45,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Bash_0467319dff2eec36-e8",
+        "platform": "Bash",
+        "instruction": "Click the information display labeled \"1.9Gi\".",
+        "box_px": [
+          139,
+          83,
+          196,
+          102
+        ],
+        "screen_size": [
+          1280,
+          809
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 29.99,
+          "y": 106.58,
+          "bbox_hit": false,
+          "center_err_px": 138.23,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 194.78,
+          "y": 86.68,
+          "bbox_hit": true,
+          "center_err_px": 27.9,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e1",
+        "platform": "Krita",
+        "instruction": "Click the others labeled \"scroll up\".",
+        "box_px": [
+          1264,
+          59,
+          1279,
+          80
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 136.72,
+          "y": 78.81,
+          "bbox_hit": false,
+          "center_err_px": 1134.81,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1252.17,
+          "y": 83.46,
+          "bbox_hit": false,
+          "center_err_px": 23.84,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e2",
+        "platform": "Krita",
+        "instruction": "Click the others labeled \"scroll down\".",
+        "box_px": [
+          1264,
+          753,
+          1279,
+          765
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1087.44,
+          "y": 694.73,
+          "bbox_hit": false,
+          "center_err_px": 194.96,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1252.17,
+          "y": 751.18,
+          "bbox_hit": false,
+          "center_err_px": 20.85,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e3",
+        "platform": "Krita",
+        "instruction": "Click the others labeled \"scroll right\".",
+        "box_px": [
+          1249,
+          768,
+          1265,
+          778
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1087.94,
+          "y": 694.83,
+          "bbox_hit": false,
+          "center_err_px": 186.26,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1252.17,
+          "y": 751.18,
+          "bbox_hit": false,
+          "center_err_px": 22.35,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e4",
+        "platform": "Krita",
+        "instruction": "Click \"Save\".",
+        "box_px": [
+          65,
+          5,
+          92,
+          28
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 800.81,
+          "y": 760.17,
+          "bbox_hit": false,
+          "center_err_px": 1036.71,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 83.48,
+          "y": 27.82,
+          "bbox_hit": true,
+          "center_err_px": 12.37,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e5",
+        "platform": "Krita",
+        "instruction": "Click \"Magnetic curve selection took\".",
+        "box_px": [
+          46,
+          261,
+          70,
+          280
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 247.99,
+          "y": 33.46,
+          "bbox_hit": false,
+          "center_err_px": 303.78,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 83.48,
+          "y": 250.39,
+          "bbox_hit": false,
+          "center_err_px": 32.46,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e6",
+        "platform": "Krita",
+        "instruction": "Click \"Edit shapes tool\".",
+        "box_px": [
+          50,
+          50,
+          66,
+          71
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 26.88,
+          "y": 94.2,
+          "bbox_hit": false,
+          "center_err_px": 45.87,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 83.48,
+          "y": 83.46,
+          "bbox_hit": false,
+          "center_err_px": 34.3,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e7",
+        "platform": "Krita",
+        "instruction": "Click \"Wrap around mode\".",
+        "box_px": [
+          1023,
+          6,
+          1050,
+          29
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 1030.93,
+          "y": 12.29,
+          "bbox_hit": true,
+          "center_err_px": 7.63,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1029.57,
+          "y": 27.82,
+          "bbox_hit": true,
+          "center_err_px": 12.43,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Krita_04447ea55cc7afab-e8",
+        "platform": "Krita",
+        "instruction": "Click \"Calligraphy\".",
+        "box_px": [
+          74,
+          49,
+          91,
+          66
+        ],
+        "screen_size": [
+          1280,
+          779
+        ],
+        "shape": [
+          14,
+          23
+        ],
+        "pred": {
+          "x": 31.14,
+          "y": 364.45,
+          "bbox_hit": false,
+          "center_err_px": 311.21,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 83.48,
+          "y": 83.46,
+          "bbox_hit": false,
+          "center_err_px": 25.98,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Bash_0c257302360ea656-e1",
+        "platform": "Bash",
+        "instruction": "Click the input elements labeled \"user@workstation-priyankaj-m4tvmpl6: ~$\".",
+        "box_px": [
+          1,
+          42,
+          309,
+          61
+        ],
+        "screen_size": [
+          1280,
+          544
+        ],
+        "shape": [
+          11,
+          28
+        ],
+        "pred": {
+          "x": 159.58,
+          "y": 65.1,
+          "bbox_hit": false,
+          "center_err_px": 14.36,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 160.0,
+          "y": 74.18,
+          "bbox_hit": false,
+          "center_err_px": 23.23,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Bash_0c257302360ea656-e2",
+        "platform": "Bash",
+        "instruction": "Click the input elements labeled \"-rw-rw-r-- 1 priya user 144 Dec 30 03:54 file1.txt\".",
+        "box_px": [
+          4,
+          62,
+          409,
+          76
+        ],
+        "screen_size": [
+          1280,
+          544
+        ],
+        "shape": [
+          11,
+          28
+        ],
+        "pred": {
+          "x": 159.87,
+          "y": 73.95,
+          "bbox_hit": true,
+          "center_err_px": 46.89,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 205.71,
+          "y": 74.18,
+          "bbox_hit": true,
+          "center_err_px": 5.24,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_27f5ab881c5714e0-e1",
+        "platform": "Nemo",
+        "instruction": "Click the menu labeled \"help\".",
+        "box_px": [
+          241,
+          31,
+          280,
+          50
+        ],
+        "screen_size": [
+          1280,
+          540
+        ],
+        "shape": [
+          11,
+          28
+        ],
+        "pred": {
+          "x": 245.49,
+          "y": 39.7,
+          "bbox_hit": true,
+          "center_err_px": 15.03,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 251.43,
+          "y": 24.55,
+          "bbox_hit": false,
+          "center_err_px": 18.35,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_27f5ab881c5714e0-e2",
+        "platform": "Nemo",
+        "instruction": "Click the navigation labeled \"videos\".",
+        "box_px": [
+          1,
+          222,
+          152,
+          241
+        ],
+        "screen_size": [
+          1280,
+          540
+        ],
+        "shape": [
+          11,
+          28
+        ],
+        "pred": {
+          "x": 67.57,
+          "y": 210.76,
+          "bbox_hit": false,
+          "center_err_px": 22.58,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 68.57,
+          "y": 220.91,
+          "bbox_hit": true,
+          "center_err_px": 13.23,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e1",
+        "platform": "Blender",
+        "instruction": "Click the input elements labeled \"3D cube\".",
+        "box_px": [
+          436,
+          339,
+          615,
+          474
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 92.72,
+          "y": 146.46,
+          "bbox_hit": false,
+          "center_err_px": 504.89,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 552.73,
+          "y": 386.29,
+          "bbox_hit": true,
+          "center_err_px": 33.91,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e2",
+        "platform": "Blender",
+        "instruction": "Click the input elements labeled \"play back controls\".",
+        "box_px": [
+          484,
+          759,
+          593,
+          777
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 494.4,
+          "y": 752.24,
+          "bbox_hit": false,
+          "center_err_px": 46.83,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 552.73,
+          "y": 742.86,
+          "bbox_hit": false,
+          "center_err_px": 28.89,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e3",
+        "platform": "Blender",
+        "instruction": "Click the navigation labeled \"search\".",
+        "box_px": [
+          1139,
+          56,
+          1243,
+          77
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 1184.62,
+          "y": 83.34,
+          "bbox_hit": false,
+          "center_err_px": 18.01,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1192.73,
+          "y": 89.14,
+          "bbox_hit": false,
+          "center_err_px": 22.71,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e4",
+        "platform": "Blender",
+        "instruction": "Click the menu labeled \"modelling\".",
+        "box_px": [
+          273,
+          32,
+          324,
+          57
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 151.28,
+          "y": 48.07,
+          "bbox_hit": false,
+          "center_err_px": 147.26,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 320.0,
+          "y": 29.71,
+          "bbox_hit": true,
+          "center_err_px": 26.09,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e5",
+        "platform": "Blender",
+        "instruction": "Click the input elements labeled \"playback\".",
+        "box_px": [
+          39,
+          757,
+          99,
+          776
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 496.3,
+          "y": 756.75,
+          "bbox_hit": false,
+          "center_err_px": 427.41,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 87.27,
+          "y": 742.86,
+          "bbox_hit": false,
+          "center_err_px": 29.88,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e6",
+        "platform": "Blender",
+        "instruction": "Click the input elements labeled \"marker\".",
+        "box_px": [
+          191,
+          757,
+          241,
+          774
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 30.89,
+          "y": 812.94,
+          "bbox_hit": false,
+          "center_err_px": 191.09,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 203.64,
+          "y": 742.86,
+          "bbox_hit": false,
+          "center_err_px": 25.8,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e7",
+        "platform": "Blender",
+        "instruction": "Click the input elements labeled \"Window\".",
+        "box_px": [
+          129,
+          33,
+          174,
+          53
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 149.44,
+          "y": 33.55,
+          "bbox_hit": true,
+          "center_err_px": 9.67,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 145.45,
+          "y": 29.71,
+          "bbox_hit": true,
+          "center_err_px": 14.6,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Blender_004a500e7faac935-e8",
+        "platform": "Blender",
+        "instruction": "Click the sidebar labeled \"editor type\".",
+        "box_px": [
+          1067,
+          84,
+          1100,
+          105
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 30.01,
+          "y": 84.8,
+          "bbox_hit": false,
+          "center_err_px": 1053.53,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1076.36,
+          "y": 89.14,
+          "bbox_hit": true,
+          "center_err_px": 8.92,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e1",
+        "platform": "Nemo",
+        "instruction": "Click the button labeled \"close\".",
+        "box_px": [
+          1251,
+          0,
+          1276,
+          32
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 1246.76,
+          "y": 12.07,
+          "bbox_hit": false,
+          "center_err_px": 17.19,
+          "center_hit": true
+        },
+        "top1_cell_center": {
+          "x": 1250.91,
+          "y": 29.0,
+          "bbox_hit": true,
+          "center_err_px": 18.1,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e2",
+        "platform": "Nemo",
+        "instruction": "Click the sidebar labeled \"file system\".",
+        "box_px": [
+          22,
+          297,
+          139,
+          316
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 28.94,
+          "y": 360.8,
+          "bbox_hit": false,
+          "center_err_px": 74.88,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 87.27,
+          "y": 319.0,
+          "bbox_hit": true,
+          "center_err_px": 14.22,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e3",
+        "platform": "Nemo",
+        "instruction": "Click the menu labeled \"Book marks\".",
+        "box_px": [
+          155,
+          31,
+          233,
+          55
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 207.97,
+          "y": 20.49,
+          "bbox_hit": false,
+          "center_err_px": 26.49,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 203.64,
+          "y": 29.0,
+          "bbox_hit": true,
+          "center_err_px": 17.0,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e4",
+        "platform": "Nemo",
+        "instruction": "Click the information display labeled \"Documents\".",
+        "box_px": [
+          580,
+          3,
+          707,
+          29
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 255.2,
+          "y": 50.9,
+          "bbox_hit": false,
+          "center_err_px": 389.86,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 669.09,
+          "y": 29.0,
+          "bbox_hit": true,
+          "center_err_px": 28.7,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e5",
+        "platform": "Nemo",
+        "instruction": "Click the sidebar labeled \"network\".",
+        "box_px": [
+          22,
+          384,
+          132,
+          407
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 29.25,
+          "y": 255.56,
+          "bbox_hit": false,
+          "center_err_px": 147.86,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 87.27,
+          "y": 377.0,
+          "bbox_hit": false,
+          "center_err_px": 21.16,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e6",
+        "platform": "Nemo",
+        "instruction": "Click the button labeled \"search\".",
+        "box_px": [
+          1140,
+          59,
+          1171,
+          90
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 1132.6,
+          "y": 65.49,
+          "bbox_hit": false,
+          "center_err_px": 24.61,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 1134.55,
+          "y": 87.0,
+          "bbox_hit": false,
+          "center_err_px": 24.4,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e7",
+        "platform": "Nemo",
+        "instruction": "Click the sidebar labeled \"devices\".",
+        "box_px": [
+          4,
+          339,
+          94,
+          358
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 27.51,
+          "y": 251.57,
+          "bbox_hit": false,
+          "center_err_px": 99.28,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 29.09,
+          "y": 377.0,
+          "bbox_hit": false,
+          "center_err_px": 34.77,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_Nemo_137f2119fce8e0c1-e8",
+        "platform": "Nemo",
+        "instruction": "Click the menu labeled \"Documents\".",
+        "box_px": [
+          230,
+          57,
+          335,
+          90
+        ],
+        "screen_size": [
+          1280,
+          812
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 145.61,
+          "y": 48.02,
+          "bbox_hit": false,
+          "center_err_px": 139.24,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 261.82,
+          "y": 87.0,
+          "bbox_hit": true,
+          "center_err_px": 24.7,
+          "center_hit": false
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e693fcc92c3c9ce-e1",
+        "platform": "VSCode",
+        "instruction": "Click the navigation labeled \"Cursor\".",
+        "box_px": [
+          93,
+          12,
+          125,
+          38
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 1141.05,
+          "y": 48.6,
+          "bbox_hit": false,
+          "center_err_px": 1032.32,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 87.27,
+          "y": 29.71,
+          "bbox_hit": false,
+          "center_err_px": 22.23,
+          "center_hit": true
+        }
+      },
+      {
+        "id": "groundcua_VSCode_0e693fcc92c3c9ce-e2",
+        "platform": "VSCode",
+        "instruction": "Click the others labeled \"extensions\".",
+        "box_px": [
+          3,
+          237,
+          39,
+          273
+        ],
+        "screen_size": [
+          1280,
+          832
+        ],
+        "shape": [
+          14,
+          22
+        ],
+        "pred": {
+          "x": 1247.24,
+          "y": 83.25,
+          "bbox_hit": false,
+          "center_err_px": 1238.21,
+          "center_hit": false
+        },
+        "top1_cell_center": {
+          "x": 29.09,
+          "y": 267.43,
+          "bbox_hit": true,
+          "center_err_px": 14.83,
+          "center_hit": true
+        }
+      }
+    ]
+  }
+}

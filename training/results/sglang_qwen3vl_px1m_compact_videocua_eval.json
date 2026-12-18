@@ -1,0 +1,459 @@
+{
+  "base_url": "http://127.0.0.1:30000/v1",
+  "model": "local-omni",
+  "format": "compact",
+  "resolved_format": "compact",
+  "coord_space_arg": "auto",
+  "resolved_coord_space": "norm1000",
+  "model_info": {
+    "model_path": "~/models/Qwen3-VL-4B-Instruct-FP8",
+    "model_type": "qwen3_vl",
+    "architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "has_audio_understanding": false
+  },
+  "data": "training\\data\\videocua_sample",
+  "records": 32,
+  "parsed": 32,
+  "parsed_rate": 1.0,
+  "type_accuracy": 0.875,
+  "exact": 2,
+  "exact_rate": 0.0625,
+  "click_records": 27,
+  "click_parsed": 25,
+  "click_hit": 14,
+  "click_hit_rate": 0.5185,
+  "click_error_p50_px": 19.31,
+  "click_error_p95_px": 653.39,
+  "grounding_records": 0,
+  "grounding_bbox_hit": 0,
+  "grounding_bbox_hit_rate": 0.0,
+  "avg_latency_ms": 488.5,
+  "p50_latency_ms": 451.58,
+  "p95_latency_ms": 650.76,
+  "avg_first_action_ms": 409.5,
+  "p50_first_action_ms": 430.76,
+  "p95_first_action_ms": 472.23,
+  "max_tokens": 128,
+  "constrained": true,
+  "early_abort_json": true,
+  "warmup": {
+    "requests": 1,
+    "latency_ms": 644.4
+  },
+  "samples": [
+    {
+      "id": "videocua_GrassGis_46644-s1",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 129,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 128,
+        "y": 72,
+        "label": "[Vector menu]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 100,
+        "y": 100,
+        "label": "[Vector menu]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 114.24,
+      "latency_ms": 476.9,
+      "first_action_ms": 287.5,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s2",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 881,
+        "y": 247,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 878,
+        "y": 235,
+        "label": "ui element"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 686,
+        "y": 326,
+        "label": "ui element"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": true,
+        "bbox_hit": false
+      },
+      "click_error_px": 12.37,
+      "latency_ms": 650.8,
+      "first_action_ms": 418.6,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s3",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "drag",
+        "x": 479,
+        "y": 259,
+        "to_x": 1231,
+        "to_y": 577,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 410,
+        "y": 225,
+        "label": "[Vector Code folder]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 320,
+        "y": 312,
+        "label": "[Vector Code folder]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": null,
+      "latency_ms": 472.4,
+      "first_action_ms": 472.2,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s4",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 406,
+        "y": 422,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 399,
+        "y": 404,
+        "label": "[GrassGis folder]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 312,
+        "y": 561,
+        "label": "[GrassGis folder]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": true,
+        "bbox_hit": false
+      },
+      "click_error_px": 19.31,
+      "latency_ms": 707.1,
+      "first_action_ms": 496.3,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s5",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 522,
+        "y": 292,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 840,
+        "y": 479,
+        "label": "[Open]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 656,
+        "y": 665,
+        "label": "[Open]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 368.91,
+      "latency_ms": 443.8,
+      "first_action_ms": 443.5,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s6",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 845,
+        "y": 493,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 840,
+        "y": 479,
+        "label": "[Open]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 656,
+        "y": 666,
+        "label": "[Open]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": true,
+        "bbox_hit": false
+      },
+      "click_error_px": 14.87,
+      "latency_ms": 451.6,
+      "first_action_ms": 451.3,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s7",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 897,
+        "y": 597,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 889,
+        "y": 580,
+        "label": "Import"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 694,
+        "y": 806,
+        "label": "Import"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": true,
+        "bbox_hit": false
+      },
+      "click_error_px": 18.79,
+      "latency_ms": 444.8,
+      "first_action_ms": 426.3,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46644-s8",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "screen_size": [
+        1280,
+        720
+      ],
+      "frame_size": [
+        1280,
+        720
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 831,
+        "y": 592,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 882,
+        "y": 577,
+        "label": "[Import]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 689,
+        "y": 802,
+        "label": "[Import]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 53.16,
+      "latency_ms": 490.6,
+      "first_action_ms": 473.4,
+      "error": null
+    },
+    {
+      "id": "videocua_GrassGis_46646-s1",
+      "category": "videocua",
+      "task": "On this GrassGis app, please Open the layers toolbar.",
+      "screen_size": [
+        1280,
+        671
+      ],
+      "frame_size": [
+        1280,
+        671
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 30,
+        "y": 122,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 13,
+        "y": 100,
+        "label": "[Layers toolbar]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 10,
+        "y": 149,
+        "label": "[Layers toolbar]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 27.8,
+      "latency_ms": 430.9,
+      "first_action_ms": 430.8,
+      "error": null
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s1",
+      "category": "videocua",
+      "task": "On this Kdevelop app, please Find the plugin word in the written code.",
+      "screen_size": [
+        1280,
+        680
+      ],
+      "frame_size": [
+        1280,
+        680
+      ],
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 29,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 173,
+        "y": 135,
+        "label": "[plugin word]"
+      },
+      "raw_action_norm1000": {
+        "type": "click",
+        "x": 135,
+        "y": 198,
+        "label": "[plugin word]"
+      },
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "click_error_px": 118.96,
+      "latency_ms": 444.2,
+      "first_action_ms": 444.0,
+      "error": null
+    }
+  ]
+}

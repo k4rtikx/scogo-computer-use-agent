@@ -1,0 +1,7 @@
+{
+  "name": "openskydive",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix desktop start"
+  }
+}

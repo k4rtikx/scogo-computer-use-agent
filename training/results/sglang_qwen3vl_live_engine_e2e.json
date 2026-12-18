@@ -1,0 +1,34 @@
+{
+  "warmup_ms": 126.3,
+  "format": "compact",
+  "constrained": true,
+  "kv_mode": "auto (resolved single for norm1000 compact)",
+  "results": [
+    {
+      "task": "Write a note: live benchmark hello",
+      "status": "done",
+      "steps": 3,
+      "elapsed_ms": 1036.9,
+      "notes_text": "live benchmark hello",
+      "route": "sglang-realtime",
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "error_events": []
+    },
+    {
+      "task": "Take a note: Meet at nine thirty",
+      "status": "done",
+      "steps": 3,
+      "elapsed_ms": 790.2,
+      "notes_text": "Meet at nine thirty",
+      "route": "sglang-realtime",
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "error_events": []
+    }
+  ]
+}

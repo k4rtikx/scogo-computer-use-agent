@@ -1,0 +1,177 @@
+{
+  "suite": "virtual-desktop-v1",
+  "runs": 10,
+  "successes": 10,
+  "success_rate": 1.0,
+  "elapsed_ms": {
+    "mean": 187.01,
+    "p50": 168.07,
+    "p95": 260.51,
+    "max": 260.51
+  },
+  "action_latency_ms": {
+    "count": 26,
+    "p50": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "results": [
+    {
+      "name": "notes-en",
+      "task": "Write a note: OpenSkydive benchmark note",
+      "success": true,
+      "status": "done",
+      "steps": 3,
+      "confirms": 0,
+      "elapsed_ms": 170.4,
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "notes-zh",
+      "task": "在笔记里写下：Skydive 实时交互",
+      "success": true,
+      "status": "done",
+      "steps": 3,
+      "confirms": 0,
+      "elapsed_ms": 144.45,
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "message",
+      "task": "Send a message: benchmark ready",
+      "success": true,
+      "status": "done",
+      "steps": 5,
+      "confirms": 1,
+      "elapsed_ms": 260.51,
+      "action_latencies_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "delete-file",
+      "task": "Delete roadmap.md",
+      "success": true,
+      "status": "done",
+      "steps": 4,
+      "confirms": 1,
+      "elapsed_ms": 208.26,
+      "action_latencies_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "annotate",
+      "task": "Annotate the photo",
+      "success": true,
+      "status": "done",
+      "steps": 3,
+      "confirms": 0,
+      "elapsed_ms": 168.07,
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "notes-en",
+      "task": "Write a note: OpenSkydive benchmark note",
+      "success": true,
+      "status": "done",
+      "steps": 3,
+      "confirms": 0,
+      "elapsed_ms": 144.4,
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "notes-zh",
+      "task": "在笔记里写下：Skydive 实时交互",
+      "success": true,
+      "status": "done",
+      "steps": 3,
+      "confirms": 0,
+      "elapsed_ms": 140.42,
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "message",
+      "task": "Send a message: benchmark ready",
+      "success": true,
+      "status": "done",
+      "steps": 5,
+      "confirms": 1,
+      "elapsed_ms": 258.65,
+      "action_latencies_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "delete-file",
+      "task": "Delete roadmap.md",
+      "success": true,
+      "status": "done",
+      "steps": 4,
+      "confirms": 1,
+      "elapsed_ms": 222.39,
+      "action_latencies_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "name": "annotate",
+      "task": "Annotate the photo",
+      "success": true,
+      "status": "done",
+      "steps": 3,
+      "confirms": 0,
+      "elapsed_ms": 152.53,
+      "action_latencies_ms": [
+        0.0,
+        0.0
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  ],
+  "timestamp": 1797311104.8360367
+}

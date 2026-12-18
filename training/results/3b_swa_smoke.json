@@ -1,0 +1,71 @@
+{
+  "model": "training/cache/Qwen2.5-Omni-3B",
+  "adapter": "training/outputs/qwen25-omni-3b-compact",
+  "data": "training\\data\\virtual_v2",
+  "output_format": "compact",
+  "swa": {
+    "window": 128,
+    "swa_global_every": 6,
+    "layers": 36,
+    "sliding_layers": 30,
+    "global_layers": 6
+  },
+  "next_action": {
+    "records": 2,
+    "exact": 0,
+    "exact_rate": 0.0,
+    "parsed_rate": 0.0,
+    "avg_latency_ms": 2443.4,
+    "p50_latency_ms": 2249.0,
+    "p95_latency_ms": 2637.8,
+    "avg_prep_ms": 28.4,
+    "avg_gen_ms": 2415.0,
+    "avg_out_tokens": 16.0,
+    "decode_tokens_per_s": 6.6,
+    "samples": [
+      {
+        "id": "t001-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": null,
+        "raw": "Open a compact command line only.",
+        "exact": false,
+        "error": "could not parse compact action: unknown compact command 'Open'",
+        "latency_ms": 2249.0,
+        "prep_ms": 34.4,
+        "gen_ms": 2214.6,
+        "out_tokens": 8
+      },
+      {
+        "id": "t001-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "pred_action": null,
+        "raw": "Screen size: 1280x1280x1280x1280x",
+        "exact": false,
+        "error": "could not parse compact action: unknown compact command 'Screen'",
+        "latency_ms": 2637.8,
+        "prep_ms": 22.5,
+        "gen_ms": 2615.3,
+        "out_tokens": 24
+      }
+    ]
+  },
+  "rollout": {
+    "tasks": 0,
+    "successes": 0,
+    "task_success_rate": 0.0,
+    "per_task": []
+  },
+  "timestamp": 1797315063.7285829
+}

@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-16",
+  "code_commit": "b19c86d279904f5b89a068c953d5dc183b91b325",
+  "runtime": "virtual",
+  "model": "Qwen3-VL-4B-Instruct-FP8",
+  "server": "SGLang on WSL2, RTX 4070 12GB, QUICKSTART.md configuration",
+  "commands": [
+    "python -m openskydive gateway --host 127.0.0.1 --port 18780 --provider sglang --model local-omni --base-url http://127.0.0.1:30000/v1 --sglang-format compact --sglang-constrained --sglang-coord-space norm1000 --kv-mode single --stt-backend off",
+    "python -m openskydive run \"Open Notes\" --virtual --vision-only --gateway-url 127.0.0.1:18780 --max-steps 6 --json"
+  ],
+  "scope": "Single CLI smoke trial. Selected events in order, IDs removed. No microphone, Electron or real desktop. No independent state assertion.",
+  "events": [
+    {
+      "type": "task",
+      "data": {
+        "text": "Open Notes",
+        "source": "text"
+      }
+    },
+    {
+      "type": "gateway_session",
+      "data": {
+        "mode": "step",
+        "route": "sglang-realtime",
+        "capabilities": {
+          "streaming_actions": true,
+          "temporal_frames": 1,
+          "audio": false,
+          "max_fps": 4,
+          "max_frame_width": 1280
+        }
+      }
+    },
+    {
+      "type": "observation",
+      "data": {
+        "step": 1,
+        "obs_seq": 1,
+        "screen": [
+          1280,
+          800
+        ],
+        "mode": "virtual",
+        "realtime": false,
+        "active_app": null
+      }
+    },
+    {
+      "type": "safety",
+      "data": {
+        "step": 1,
+        "action": {
+          "type": "click",
+          "x": 73,
+          "y": 125,
+          "label": "Notes icon"
+        },
+        "norm_action": {
+          "type": "click",
+          "x": 57,
+          "y": 156,
+          "label": "Notes icon"
+        },
+        "describe": "click (73, 125) — Notes icon",
+        "decision": "allow",
+        "category": "benign",
+        "reason": "",
+        "tiers": [
+          {
+            "tier": 1,
+            "decision": "allow",
+            "category": "benign",
+            "reason": "",
+            "latency_ms": 0.02
+          }
+        ]
+      }
+    },
+    {
+      "type": "action",
+      "data": {
+        "step": 1,
+        "action": {
+          "type": "click",
+          "x": 73,
+          "y": 125,
+          "label": "Notes icon"
+        },
+        "norm_action": {
+          "type": "click",
+          "x": 57,
+          "y": 156,
+          "label": "Notes icon"
+        },
+        "describe": "click (73, 125) — Notes icon",
+        "ok": true,
+        "detail": "Opened Notes.",
+        "latency_ms": 0.0,
+        "thought": "",
+        "message": ""
+      }
+    },
+    {
+      "type": "observation",
+      "data": {
+        "step": 2,
+        "obs_seq": 2,
+        "screen": [
+          1280,
+          800
+        ],
+        "mode": "virtual",
+        "realtime": false,
+        "active_app": null
+      }
+    },
+    {
+      "type": "usage",
+      "data": {
+        "input_tokens": 1269,
+        "output_tokens": 13,
+        "total_tokens": 1282,
+        "budget_tokens": 0,
+        "percent": 0
+      }
+    },
+    {
+      "type": "action",
+      "data": {
+        "step": 2,
+        "action": {
+          "type": "done"
+        },
+        "norm_action": {
+          "type": "done"
+        },
+        "describe": "done",
+        "ok": true,
+        "detail": "Task complete.",
+        "thought": "",
+        "message": ""
+      }
+    },
+    {
+      "type": "usage",
+      "data": {
+        "input_tokens": 2588,
+        "output_tokens": 15,
+        "total_tokens": 2603,
+        "budget_tokens": 0,
+        "percent": 0
+      }
+    },
+    {
+      "type": "session_end",
+      "data": {
+        "status": "done",
+        "stop_reason": null,
+        "steps": 2,
+        "input_tokens": 2588,
+        "output_tokens": 15
+      }
+    }
+  ]
+}

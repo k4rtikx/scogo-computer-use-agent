@@ -1,0 +1,425 @@
+{
+  "status": "ok",
+  "stage": "grpo",
+  "method": "deepseek-grpo",
+  "base_model": "training/outputs/qwen25-omni-3b-compact-v2-thinker-fp16",
+  "init_adapter": null,
+  "tasks": 20,
+  "group_size": 4,
+  "tasks_per_iter": 1,
+  "iterations": 2,
+  "compact": true,
+  "dtype": "bf16",
+  "load_in_4bit": false,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "clip_eps": 0.2,
+  "kl_coef": 0.04,
+  "temperature": 0.9,
+  "max_new_tokens": 16,
+  "image_max_pixels": 65536,
+  "optimizer_steps": 2,
+  "update_turns": 32,
+  "rollouts": 8,
+  "successes": 0,
+  "success_rate": 0.0,
+  "mean_reward": 0.036,
+  "trainable_params": 29933568,
+  "total_params": 4744549376,
+  "iterations_log": [
+    {
+      "iteration": 1,
+      "tasks": 1,
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0545,
+      "reward_std": 0.0064,
+      "grpo": {
+        "turns": 16,
+        "valid_turns": 16,
+        "updated": true,
+        "loss": -0.0,
+        "policy_loss": -0.0,
+        "kl": 0.0,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0,
+        "lr": 5e-05
+      },
+      "lr": 5e-05,
+      "elapsed_s": 31.5,
+      "max_vram_gb": 10.35,
+      "temperature": 0.9,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0014_delete",
+          "category": "delete",
+          "rewards": [
+            0.0444,
+            0.0621,
+            0.0546,
+            0.057
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0545,
+          "reward_std": 0.0064,
+          "advantages": [
+            -1.5464,
+            1.1571,
+            0.0043,
+            0.385
+          ],
+          "status": "stuck"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0014_delete"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "unseen": 19,
+          "stuck": 1
+        },
+        "selected": [
+          "rl_7_0014_delete"
+        ]
+      }
+    },
+    {
+      "iteration": 2,
+      "tasks": 1,
+      "rollouts": 4,
+      "successes": 0,
+      "success_rate": 0.0,
+      "mean_reward": 0.0174,
+      "reward_std": 0.0286,
+      "grpo": {
+        "turns": 16,
+        "valid_turns": 16,
+        "updated": true,
+        "loss": 2.7e-05,
+        "policy_loss": 0.0,
+        "kl": 0.000668,
+        "ratio_mean": 1.0,
+        "clip_fraction": 0.0,
+        "parse_rate": 1.0,
+        "lr": 2.5e-05
+      },
+      "lr": 2.5e-05,
+      "elapsed_s": 64.1,
+      "max_vram_gb": 10.6,
+      "temperature": 0.9,
+      "control": {
+        "temperature_boost": 0.0,
+        "sampler_focus": "balanced"
+      },
+      "task_stats": [
+        {
+          "task_id": "rl_7_0007_message",
+          "category": "message",
+          "rewards": [
+            0.0529,
+            0.0332,
+            -0.0234,
+            0.007
+          ],
+          "success_rate": 0.0,
+          "reward_mean": 0.0174,
+          "reward_std": 0.0286,
+          "advantages": [
+            1.2341,
+            0.5489,
+            -1.42,
+            -0.3629
+          ],
+          "status": "learning"
+        }
+      ],
+      "selected_task_ids": [
+        "rl_7_0007_message"
+      ],
+      "sampler": {
+        "strategy": "adaptive",
+        "focus": "balanced",
+        "status_counts": {
+          "unseen": 18,
+          "learning": 1,
+          "stuck": 1
+        },
+        "selected": [
+          "rl_7_0007_message"
+        ]
+      }
+    }
+  ],
+  "elapsed_s": 65.0,
+  "max_vram_gb": 10.6,
+  "output_dir": "<TEMP>\\openskydive_v3\\models\\v3_grpo_fixed_smoke",
+  "checkpoints": [],
+  "work_dir": "<TEMP>\\openskydive_grpo_4629q6ie",
+  "sampler": {
+    "strategy": "adaptive",
+    "focus": "balanced",
+    "status_counts": {
+      "unseen": 18,
+      "learning": 1,
+      "stuck": 1
+    },
+    "category_counts": {
+      "notes": 4,
+      "message": 4,
+      "delete": 4,
+      "annotate": 4,
+      "star": 4
+    },
+    "task_stats": [
+      {
+        "task_id": "rl_7_0000_notes",
+        "category": "notes",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0006_notes",
+        "category": "notes",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0012_notes",
+        "category": "notes",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0018_notes",
+        "category": "notes",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0001_message",
+        "category": "message",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.0588,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0007_message",
+        "category": "message",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0174,
+        "reward_std": 0.0286,
+        "status": "learning",
+        "score": 1.9364,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0013_message",
+        "category": "message",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.0588,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0019_message",
+        "category": "message",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.0588,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0002_delete",
+        "category": "delete",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.0588,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0008_delete",
+        "category": "delete",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.0588,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0014_delete",
+        "category": "delete",
+        "attempts": 1,
+        "success_rate": 0.0,
+        "reward_mean": 0.0545,
+        "reward_std": 0.0064,
+        "status": "stuck",
+        "score": 0.2572,
+        "selected": 1
+      },
+      {
+        "task_id": "rl_7_0020_delete",
+        "category": "delete",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 2.0588,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0004_annotate",
+        "category": "annotate",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0010_annotate",
+        "category": "annotate",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0016_annotate",
+        "category": "annotate",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0022_annotate",
+        "category": "annotate",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0005_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0011_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0017_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      },
+      {
+        "task_id": "rl_7_0023_star",
+        "category": "star",
+        "attempts": 0,
+        "success_rate": 0.0,
+        "reward_mean": 0.0,
+        "reward_std": 0.0,
+        "status": "unseen",
+        "score": 3.5,
+        "selected": 0
+      }
+    ]
+  },
+  "monitor": {
+    "status": "finished",
+    "iterations": 2,
+    "healthy": true,
+    "alerts": [],
+    "control": {
+      "temperature_boost": 0.0,
+      "sampler_focus": "balanced"
+    },
+    "metrics": {
+      "zero_std_streak": 0,
+      "no_update_streak": 0,
+      "parse_rate": 1.0,
+      "kl": 0.000668,
+      "vram_gb": 10.6,
+      "stuck_ratio": 0.05,
+      "history_len": 2
+    }
+  }
+}

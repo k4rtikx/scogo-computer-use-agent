@@ -1,0 +1,251 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "compact",
+  "data": "training\\data\\virtual_v2",
+  "records": 24,
+  "exact": 18,
+  "exact_rate": 0.75,
+  "parsed_rate": 1.0,
+  "avg_latency_ms": 240.0,
+  "p50_latency_ms": 234.5,
+  "p95_latency_ms": 336.2,
+  "avg_ttft_ms": 130.4,
+  "p50_ttft_ms": 131.2,
+  "p95_ttft_ms": 177.6,
+  "samples": [
+    {
+      "id": "t001-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "raw": "click 76 124 Notes app icon",
+      "exact": true,
+      "error": "",
+      "latency_ms": 250.7,
+      "request_ms": 250.6,
+      "ttft_ms": 171.4,
+      "parse_ms": 0.07
+    },
+    {
+      "id": "t001-s2",
+      "target_action": {
+        "type": "type",
+        "text": "OpenSkydive runs real-time computer-use tasks locally."
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "OpenSkydive runs real-time computer-use tasks locally."
+      },
+      "raw": "type OpenSkydive runs real-time computer-use tasks locally.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 282.8,
+      "request_ms": 282.6,
+      "ttft_ms": 108.6,
+      "parse_ms": 0.15
+    },
+    {
+      "id": "t001-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "done Saved your note in the Notes app.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 234.5,
+      "request_ms": 234.5,
+      "ttft_ms": 123.3,
+      "parse_ms": 0.06
+    },
+    {
+      "id": "t005-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "raw": "click 76 124 Notes app icon",
+      "exact": true,
+      "error": "",
+      "latency_ms": 247.9,
+      "request_ms": 247.9,
+      "ttft_ms": 169.1,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "t005-s2",
+      "target_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "raw": "type Meet the team at nine thirty in the morning.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 210.7,
+      "request_ms": 210.7,
+      "ttft_ms": 67.9,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "t005-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "done Saved your note in the Notes app.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 219.5,
+      "request_ms": 219.4,
+      "ttft_ms": 108.5,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "t009-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "raw": "click 76 124 Notes app icon",
+      "exact": true,
+      "error": "",
+      "latency_ms": 250.6,
+      "request_ms": 250.6,
+      "ttft_ms": 171.0,
+      "parse_ms": 0.04
+    },
+    {
+      "id": "t009-s2",
+      "target_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "raw": "type Meet the team at nine thirty in the morning.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 209.9,
+      "request_ms": 209.9,
+      "ttft_ms": 67.9,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "t009-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "done Saved your note in the Notes app.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 178.1,
+      "request_ms": 178.0,
+      "ttft_ms": 67.2,
+      "parse_ms": 0.05
+    },
+    {
+      "id": "t013-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "raw": "click 76 124 Notes app icon",
+      "exact": true,
+      "error": "",
+      "latency_ms": 210.2,
+      "request_ms": 210.2,
+      "ttft_ms": 131.2,
+      "parse_ms": 0.07
+    },
+    {
+      "id": "t013-s2",
+      "target_action": {
+        "type": "type",
+        "text": "实时响应和随时打断是最重要的体验。"
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "实时响应和随时打断是最重要的体验。"
+      },
+      "raw": "type 实时响应和随时打断是最重要的体验。",
+      "exact": true,
+      "error": "",
+      "latency_ms": 210.9,
+      "request_ms": 210.6,
+      "ttft_ms": 115.9,
+      "parse_ms": 0.27
+    },
+    {
+      "id": "t013-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "done Saved your note in the Notes app.",
+      "exact": true,
+      "error": "",
+      "latency_ms": 264.0,
+      "request_ms": 263.9,
+      "ttft_ms": 152.9,
+      "parse_ms": 0.05
+    }
+  ],
+  "timestamp": 1797334457.92666
+}

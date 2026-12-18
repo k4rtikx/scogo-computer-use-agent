@@ -1,0 +1,72 @@
+[
+  {
+    "task": "Write a note: duplex live ok",
+    "status": "done",
+    "steps": 3,
+    "wall_ms": 737.5,
+    "per_call_ms": [
+      238.0,
+      162.9,
+      240.9
+    ],
+    "avg_call_ms": 213.9,
+    "gateway_session": {
+      "gateway_session_id": "s_51862bb724",
+      "mode": "realtime",
+      "route": "local-vllm-realtime",
+      "capabilities": {
+        "streaming_actions": true,
+        "temporal_frames": 2,
+        "audio": true,
+        "max_fps": 5,
+        "max_frame_width": 1280
+      }
+    },
+    "event_types": [
+      "observation",
+      "action",
+      "observation",
+      "action",
+      "observation",
+      "action",
+      "done"
+    ],
+    "notes": "duplex live ok",
+    "messages": []
+  },
+  {
+    "task": "Take a note: Meet the team at nine thirty in the morning.",
+    "status": "done",
+    "steps": 3,
+    "wall_ms": 684.8,
+    "per_call_ms": [
+      200.3,
+      219.4,
+      229.1
+    ],
+    "avg_call_ms": 216.3,
+    "gateway_session": {
+      "gateway_session_id": "s_57819f7c3b",
+      "mode": "realtime",
+      "route": "local-vllm-realtime",
+      "capabilities": {
+        "streaming_actions": true,
+        "temporal_frames": 2,
+        "audio": true,
+        "max_fps": 5,
+        "max_frame_width": 1280
+      }
+    },
+    "event_types": [
+      "observation",
+      "action",
+      "observation",
+      "action",
+      "observation",
+      "action",
+      "done"
+    ],
+    "notes": "Meet the team at nine thirty in the morning.",
+    "messages": []
+  }
+]

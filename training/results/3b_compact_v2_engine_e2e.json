@@ -1,0 +1,82 @@
+[
+  {
+    "task": "Write a note: OpenSkydive runs real-time computer-use tasks locally.",
+    "status": "done",
+    "steps": 3,
+    "success": true,
+    "wall_ms": 974.5,
+    "per_call_ms": [
+      268.5,
+      304.1,
+      263.8
+    ],
+    "avg_call_ms": 278.8,
+    "max_call_ms": 304.1,
+    "avg_capture_ms": 15.5,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 242.9,
+    "notes": "OpenSkydive runs real-time computer-use tasks locally.",
+    "message": null
+  },
+  {
+    "task": "Take a note: Meet the team at nine thirty in the morning.",
+    "status": "done",
+    "steps": 3,
+    "success": true,
+    "wall_ms": 794.2,
+    "per_call_ms": [
+      221.6,
+      233.3,
+      242.6
+    ],
+    "avg_call_ms": 232.5,
+    "max_call_ms": 242.6,
+    "avg_capture_ms": 3.9,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 221.9,
+    "notes": "Meet the team at nine thirty in the morning.",
+    "message": null
+  },
+  {
+    "task": "Send a message: The new onboarding video is uploaded.",
+    "status": "done",
+    "steps": 3,
+    "success": false,
+    "wall_ms": 776.4,
+    "per_call_ms": [
+      221.5,
+      201.5,
+      240.5
+    ],
+    "avg_call_ms": 221.2,
+    "max_call_ms": 240.5,
+    "avg_capture_ms": 4.0,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 221.6,
+    "notes": null,
+    "message": null
+  },
+  {
+    "task": "在笔记里写下：实时响应和随时打断是最重要的体验。",
+    "status": "done",
+    "steps": 3,
+    "success": true,
+    "wall_ms": 787.5,
+    "per_call_ms": [
+      218.1,
+      233.4,
+      239.9
+    ],
+    "avg_call_ms": 230.5,
+    "max_call_ms": 239.9,
+    "avg_capture_ms": 3.0,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 219.7,
+    "notes": "实时响应和随时打断是最重要的体验。",
+    "message": null
+  }
+]

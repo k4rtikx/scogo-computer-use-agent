@@ -1,0 +1,317 @@
+{
+  "model": "training/cache/Qwen2.5-Omni-7B",
+  "adapter": "training/outputs/qwen25-omni-7b-qlora",
+  "data": "training\\data\\videocua_sample",
+  "output_format": "json",
+  "swa": {},
+  "next_action": {
+    "records": 32,
+    "exact": 2,
+    "exact_rate": 0.0625,
+    "parsed_rate": 1.0,
+    "avg_latency_ms": 3185.8,
+    "p50_latency_ms": 3302.2,
+    "p95_latency_ms": 3738.4,
+    "avg_prep_ms": 17.4,
+    "avg_gen_ms": 3168.4,
+    "avg_out_tokens": 28.31,
+    "decode_tokens_per_s": 8.9,
+    "samples": [
+      {
+        "id": "videocua_GrassGis_46644-s1",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 227,
+          "y": 129,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 105,
+          "y": 65,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":105,\"y\":65,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3367.3,
+        "prep_ms": 35.5,
+        "gen_ms": 3331.8,
+        "out_tokens": 28
+      },
+      {
+        "id": "videocua_GrassGis_46644-s2",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 881,
+          "y": 247,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 227,
+          "y": 129,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":227,\"y\":129,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3302.2,
+        "prep_ms": 19.9,
+        "gen_ms": 3282.3,
+        "out_tokens": 29
+      },
+      {
+        "id": "videocua_GrassGis_46644-s3",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "drag",
+          "x": 479,
+          "y": 259,
+          "to_x": 1231,
+          "to_y": 577,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 100,
+          "y": 200,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":100,\"y\":200,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3366.0,
+        "prep_ms": 21.8,
+        "gen_ms": 3344.3,
+        "out_tokens": 29
+      },
+      {
+        "id": "videocua_GrassGis_46644-s4",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 406,
+          "y": 422,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 1008,
+          "y": 399,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":1008,\"y\":399,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3382.9,
+        "prep_ms": 18.7,
+        "gen_ms": 3364.2,
+        "out_tokens": 30
+      },
+      {
+        "id": "videocua_GrassGis_46644-s5",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 522,
+          "y": 292,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 1008,
+          "y": 399,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":1008,\"y\":399,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3469.4,
+        "prep_ms": 19.5,
+        "gen_ms": 3449.9,
+        "out_tokens": 30
+      },
+      {
+        "id": "videocua_GrassGis_46644-s6",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 845,
+          "y": 493,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 1008,
+          "y": 357,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":1008,\"y\":357,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3426.6,
+        "prep_ms": 18.3,
+        "gen_ms": 3408.3,
+        "out_tokens": 30
+      },
+      {
+        "id": "videocua_GrassGis_46644-s7",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 897,
+          "y": 597,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 1004,
+          "y": 558,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":1004,\"y\":558,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3549.6,
+        "prep_ms": 19.0,
+        "gen_ms": 3530.6,
+        "out_tokens": 30
+      },
+      {
+        "id": "videocua_GrassGis_46644-s8",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 831,
+          "y": 592,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 127,
+          "y": 209,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":127,\"y\":209,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3370.4,
+        "prep_ms": 19.3,
+        "gen_ms": 3351.1,
+        "out_tokens": 29
+      },
+      {
+        "id": "videocua_GrassGis_46646-s1",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 30,
+          "y": 122,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 126,
+          "y": 35,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":126,\"y\":35,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 2925.5,
+        "prep_ms": 8.9,
+        "gen_ms": 2916.6,
+        "out_tokens": 28
+      },
+      {
+        "id": "videocua_Kdevelop_53146-s1",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 227,
+          "y": 29,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 100,
+          "y": 200,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":100,\"y\":200,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3035.3,
+        "prep_ms": 10.0,
+        "gen_ms": 3025.3,
+        "out_tokens": 29
+      },
+      {
+        "id": "videocua_Kdevelop_53146-s2",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 240,
+          "y": 273,
+          "label": "ui element"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 227,
+          "y": 29,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":227,\"y\":29,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3317.1,
+        "prep_ms": 17.7,
+        "gen_ms": 3299.4,
+        "out_tokens": 28
+      },
+      {
+        "id": "videocua_Kdevelop_53146-s3",
+        "category": "videocua",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "Plugin"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 240,
+          "y": 273,
+          "label": "ui element"
+        },
+        "raw": "{\"thought\":\"\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":240,\"y\":273,\"label\":\"ui element\"}}",
+        "exact": false,
+        "error": "",
+        "latency_ms": 3275.0,
+        "prep_ms": 19.0,
+        "gen_ms": 3256.0,
+        "out_tokens": 29
+      }
+    ]
+  },
+  "rollout": {
+    "tasks": 0,
+    "successes": 0,
+    "task_success_rate": 0.0,
+    "per_task": []
+  },
+  "timestamp": 1797315766.787169
+}

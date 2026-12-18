@@ -1,0 +1,262 @@
+{
+  "records": 16,
+  "bbox_hits": 12,
+  "items": [
+    {
+      "id": "distill_000",
+      "pred": [
+        205,
+        270
+      ],
+      "bbox": [
+        23,
+        162,
+        277,
+        174
+      ],
+      "inside": false,
+      "label": "Available system details list",
+      "task": "Click the others labeled \"Available system details\"."
+    },
+    {
+      "id": "distill_001",
+      "pred": [
+        37,
+        152
+      ],
+      "bbox": [
+        0,
+        144,
+        101,
+        160
+      ],
+      "inside": true,
+      "label": "Desktop folder in left navigation sidebar",
+      "task": "Click the navigation labeled \"Desktop File\"."
+    },
+    {
+      "id": "distill_002",
+      "pred": [
+        290,
+        200
+      ],
+      "bbox": [
+        153,
+        191,
+        463,
+        204
+      ],
+      "inside": true,
+      "label": "7z.dll row data: 1892864 2004-08-11 1230 2004-10-29 1811 7-Zip Engine",
+      "task": "Click the others labeled \"1892864 2004-08-11 1230 2004-10-29 1811 7-Zip Engine\"."
+    },
+    {
+      "id": "distill_003",
+      "pred": [
+        176,
+        82
+      ],
+      "bbox": [
+        156,
+        67,
+        193,
+        101
+      ],
+      "inside": true,
+      "label": "Move button in 7-Zip toolbar",
+      "task": "Click the button labeled \"Move\"."
+    },
+    {
+      "id": "distill_004",
+      "pred": [
+        100,
+        253
+      ],
+      "bbox": [
+        12,
+        246,
+        222,
+        260
+      ],
+      "inside": true,
+      "label": "Command Line Version tree item",
+      "task": "Click the visual elements labeled \"Command line version\"."
+    },
+    {
+      "id": "distill_005",
+      "pred": [
+        362,
+        104
+      ],
+      "bbox": [
+        348,
+        97,
+        375,
+        109
+      ],
+      "inside": true,
+      "label": "size column header",
+      "task": "Click the others labeled \"size\"."
+    },
+    {
+      "id": "distill_006",
+      "pred": [
+        100,
+        187
+      ],
+      "bbox": [
+        22,
+        177,
+        174,
+        199
+      ],
+      "inside": true,
+      "label": "Command Line Version tree item",
+      "task": "Click the visual elements labeled \"Command line version\"."
+    },
+    {
+      "id": "distill_007",
+      "pred": [
+        446,
+        665
+      ],
+      "bbox": [
+        383,
+        654,
+        521,
+        673
+      ],
+      "inside": true,
+      "label": "status bar others field 2024-11-21 15:55:44",
+      "task": "Click the others labeled \"2024-11-21 15:55:44\"."
+    },
+    {
+      "id": "distill_008",
+      "pred": [
+        236,
+        104
+      ],
+      "bbox": [
+        214,
+        130,
+        275,
+        144
+      ],
+      "inside": false,
+      "label": "Modified column header (modified date & time)",
+      "task": "Click the others labeled \"modified date & time\"."
+    },
+    {
+      "id": "distill_009",
+      "pred": [
+        127,
+        612
+      ],
+      "bbox": [
+        98,
+        604,
+        157,
+        620
+      ],
+      "inside": true,
+      "label": "create file menu item",
+      "task": "Click the button labeled \"create file\"."
+    },
+    {
+      "id": "distill_010",
+      "pred": [
+        473,
+        564
+      ],
+      "bbox": [
+        397,
+        557,
+        538,
+        570
+      ],
+      "inside": true,
+      "label": "Add to Archive Dialog link",
+      "task": "Click the others labeled \"add to archive dialog\"."
+    },
+    {
+      "id": "distill_011",
+      "pred": [
+        180,
+        25
+      ],
+      "bbox": [
+        165,
+        17,
+        197,
+        32
+      ],
+      "inside": true,
+      "label": "Help menu in menu bar",
+      "task": "Click the menu labeled \"Help\"."
+    },
+    {
+      "id": "distill_012",
+      "pred": [
+        27,
+        48
+      ],
+      "bbox": [
+        0,
+        31,
+        45,
+        67
+      ],
+      "inside": true,
+      "label": "Hide toolbar button",
+      "task": "Click the visual elements labeled \"hide\"."
+    },
+    {
+      "id": "distill_013",
+      "pred": [
+        94,
+        216
+      ],
+      "bbox": [
+        252,
+        91,
+        1183,
+        360
+      ],
+      "inside": false,
+      "label": "Exit Codes tree item in help contents",
+      "task": "Click the visual elements labeled \"Exit codes\"."
+    },
+    {
+      "id": "distill_014",
+      "pred": [
+        1084,
+        86
+      ],
+      "bbox": [
+        443,
+        235,
+        454,
+        247
+      ],
+      "inside": false,
+      "label": "address bar expand dropdown arrow",
+      "task": "Click the menu labeled \"expand\"."
+    },
+    {
+      "id": "distill_015",
+      "pred": [
+        561,
+        313
+      ],
+      "bbox": [
+        541,
+        302,
+        577,
+        324
+      ],
+      "inside": true,
+      "label": "mouse cursor icon near Desktop item in Browse For Folder",
+      "task": "Click the others labeled \"cursor\"."
+    }
+  ]
+}

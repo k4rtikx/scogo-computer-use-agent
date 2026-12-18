@@ -1,0 +1,87 @@
+{
+  "name": "openskydive-synthetic-ui-v1",
+  "generator": "training/generate_synthetic_ui_dataset.py",
+  "license": "Apache-2.0",
+  "source": "synthetic_ui",
+  "seed": 2026,
+  "variants": 2,
+  "langs": [
+    "en",
+    "zh"
+  ],
+  "resolutions": [
+    "1280x800",
+    "1280x720",
+    "1366x768",
+    "1440x900",
+    "1600x900",
+    "1024x768"
+  ],
+  "themes": [
+    "dark",
+    "light",
+    "ocean",
+    "warm"
+  ],
+  "scenarios": [
+    "settings",
+    "dialog",
+    "file_dialog",
+    "table",
+    "code_editor",
+    "browser",
+    "calendar",
+    "mail",
+    "photo_editor",
+    "media_player",
+    "terminal",
+    "wizard",
+    "maps"
+  ],
+  "with_chunks": true,
+  "with_prev_frame": true,
+  "trajectories": 144,
+  "category_trajectories": {
+    "settings": 12,
+    "dialog": 8,
+    "file_dialog": 8,
+    "table": 12,
+    "code_editor": 12,
+    "browser": 12,
+    "calendar": 12,
+    "mail": 12,
+    "photo_editor": 12,
+    "media_player": 12,
+    "terminal": 8,
+    "wizard": 12,
+    "maps": 12
+  },
+  "resolution_trajectories": {
+    "1280x800": 24,
+    "1366x768": 24,
+    "1280x720": 25,
+    "1440x900": 25,
+    "1600x900": 24,
+    "1024x768": 22
+  },
+  "theme_trajectories": {
+    "dark": 34,
+    "light": 34,
+    "ocean": 38,
+    "warm": 38
+  },
+  "train_records": 450,
+  "eval_records": 150,
+  "unique_images": 342,
+  "action_types": {
+    "click": 196,
+    "done": 144,
+    "chunk": 228,
+    "type": 20,
+    "key": 8,
+    "drag": 4
+  },
+  "dataset_dir": "<TEMP>\\openskydive_v3\\data\\synthetic_ui_v1",
+  "sample_dir": "training/data/synthetic_ui_sample",
+  "description": "Self-built multi-scenario synthetic desktop UI SFT dataset (13 scenarios, 4 themes, 6 resolutions, EN/ZH, chunks, prev-frame)."
+}

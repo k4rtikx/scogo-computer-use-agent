@@ -1,0 +1,251 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "json",
+  "data": "training\\data\\virtual_v2",
+  "records": 24,
+  "exact": 17,
+  "exact_rate": 0.7083,
+  "parsed_rate": 1.0,
+  "avg_latency_ms": 592.2,
+  "p50_latency_ms": 574.3,
+  "p95_latency_ms": 762.4,
+  "avg_ttft_ms": 107.6,
+  "p50_ttft_ms": 111.0,
+  "p95_ttft_ms": 161.6,
+  "samples": [
+    {
+      "id": "t001-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 640,
+        "y": 568,
+        "label": "Type text box"
+      },
+      "raw": "{\"thought\":\"Click Type text box.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":640,\"y\":568,\"label\":\"Type text box\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 904.8,
+      "request_ms": 904.5,
+      "ttft_ms": 357.7,
+      "parse_ms": 0.23
+    },
+    {
+      "id": "t001-s2",
+      "target_action": {
+        "type": "type",
+        "text": "OpenSkydive runs real-time computer-use tasks locally."
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "OpenSkydive runs real-time computer-use tasks locally."
+      },
+      "raw": "{\"thought\":\"Type the note.\",\"message\":\"\",\"action\":{\"type\":\"type\",\"text\":\"OpenSkydive runs real-time computer-use tasks locally.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 565.6,
+      "request_ms": 565.6,
+      "ttft_ms": 120.9,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "t001-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Saved your note in the Notes app.\",\"action\":{\"type\":\"done\",\"text\":\"Saved your note in the Notes app.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 614.1,
+      "request_ms": 614.0,
+      "ttft_ms": 121.8,
+      "parse_ms": 0.09
+    },
+    {
+      "id": "t005-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 76,
+        "y": 164,
+        "label": "Type app icon"
+      },
+      "raw": "{\"thought\":\"Click Type app icon.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":76,\"y\":164,\"label\":\"Type app icon\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 558.5,
+      "request_ms": 558.4,
+      "ttft_ms": 67.4,
+      "parse_ms": 0.09
+    },
+    {
+      "id": "t005-s2",
+      "target_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "raw": "{\"thought\":\"Write the note.\",\"message\":\"\",\"action\":{\"type\":\"type\",\"text\":\"Meet the team at nine thirty in the morning.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 485.5,
+      "request_ms": 485.4,
+      "ttft_ms": 71.1,
+      "parse_ms": 0.1
+    },
+    {
+      "id": "t005-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Saved your note in the Notes app.\",\"action\":{\"type\":\"done\",\"text\":\"Saved your note in the Notes app.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 605.1,
+      "request_ms": 605.0,
+      "ttft_ms": 113.3,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "t009-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 768,
+        "y": 640,
+        "label": "Notes app icon"
+      },
+      "raw": "{\"thought\":\"Click Notes app icon.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":768,\"y\":640,\"label\":\"Notes app icon\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 573.8,
+      "request_ms": 573.7,
+      "ttft_ms": 66.9,
+      "parse_ms": 0.07
+    },
+    {
+      "id": "t009-s2",
+      "target_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "Meet the team at nine thirty in the morning."
+      },
+      "raw": "{\"thought\":\"Type the note.\",\"message\":\"\",\"action\":{\"type\":\"type\",\"text\":\"Meet the team at nine thirty in the morning.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 493.5,
+      "request_ms": 493.4,
+      "ttft_ms": 81.9,
+      "parse_ms": 0.08
+    },
+    {
+      "id": "t009-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Saved your note in the Notes app.\",\"action\":{\"type\":\"done\",\"text\":\"Saved your note in the Notes app.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 570.2,
+      "request_ms": 570.1,
+      "ttft_ms": 79.2,
+      "parse_ms": 0.09
+    },
+    {
+      "id": "t013-s1",
+      "target_action": {
+        "type": "click",
+        "x": 76,
+        "y": 124,
+        "label": "Notes app icon"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 960,
+        "y": 320,
+        "label": "Notes app icon"
+      },
+      "raw": "{\"thought\":\"Click Notes app icon.\",\"message\":\"\",\"action\":{\"type\":\"click\",\"x\":960,\"y\":320,\"label\":\"Notes app icon\"}}",
+      "exact": false,
+      "error": "",
+      "latency_ms": 573.7,
+      "request_ms": 573.6,
+      "ttft_ms": 67.2,
+      "parse_ms": 0.09
+    },
+    {
+      "id": "t013-s2",
+      "target_action": {
+        "type": "type",
+        "text": "实时响应和随时打断是最重要的体验。"
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "实时响应和随时打断是最重要的体验。"
+      },
+      "raw": "{\"thought\":\"Type the note.\",\"message\":\"\",\"action\":{\"type\":\"type\",\"text\":\"实时响应和随时打断是最重要的体验。\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 485.1,
+      "request_ms": 484.7,
+      "ttft_ms": 88.5,
+      "parse_ms": 0.32
+    },
+    {
+      "id": "t013-s3",
+      "target_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "pred_action": {
+        "type": "done",
+        "text": "Saved your note in the Notes app."
+      },
+      "raw": "{\"thought\":\"Task complete.\",\"message\":\"Saved your note in the Notes app.\",\"action\":{\"type\":\"done\",\"text\":\"Saved your note in the Notes app.\"}}",
+      "exact": true,
+      "error": "",
+      "latency_ms": 603.3,
+      "request_ms": 603.2,
+      "ttft_ms": 111.0,
+      "parse_ms": 0.07
+    }
+  ],
+  "timestamp": 1797321035.196247
+}

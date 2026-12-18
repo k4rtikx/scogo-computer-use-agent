@@ -1,0 +1,67 @@
+{
+  "name": "openskydive-synthetic-ui-v1",
+  "generator": "training/generate_synthetic_ui_dataset.py",
+  "license": "Apache-2.0",
+  "source": "synthetic_ui",
+  "seed": 7,
+  "variants": 1,
+  "langs": [
+    "en"
+  ],
+  "resolutions": [
+    "1280x800"
+  ],
+  "themes": [
+    "dark"
+  ],
+  "scenarios": [
+    "settings",
+    "dialog",
+    "file_dialog",
+    "table",
+    "code_editor",
+    "browser",
+    "calendar",
+    "mail",
+    "photo_editor",
+    "media_player",
+    "terminal",
+    "wizard",
+    "maps"
+  ],
+  "with_chunks": true,
+  "with_prev_frame": true,
+  "trajectories": 36,
+  "category_trajectories": {
+    "settings": 3,
+    "dialog": 2,
+    "file_dialog": 2,
+    "table": 3,
+    "code_editor": 3,
+    "browser": 3,
+    "calendar": 3,
+    "mail": 3,
+    "photo_editor": 3,
+    "media_player": 3,
+    "terminal": 2,
+    "wizard": 3,
+    "maps": 3
+  },
+  "resolution_trajectories": {
+    "1280x800": 36
+  },
+  "theme_trajectories": {
+    "dark": 36
+  },
+  "train_records": 95,
+  "eval_records": 55,
+  "unique_images": 79,
+  "action_types": {
+    "click": 49,
+    "done": 36,
+    "chunk": 57,
+    "type": 5,
+    "key": 2,
+    "drag": 1
+  }
+}

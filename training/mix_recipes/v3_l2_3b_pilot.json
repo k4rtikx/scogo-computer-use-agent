@@ -1,0 +1,49 @@
+{
+  "name": "v3-l2-3b-pilot",
+  "description": "Curated 30K-step pilot: real open-source + GroundCUA grounding + real desktop + teacher-distilled + <=10% virtual.",
+  "seed": 42,
+  "total_train": 30000,
+  "max_per_task": 20,
+  "require_screen_matches_image": true,
+  "require_click_label": true,
+  "drop_actions": [
+    "noop"
+  ],
+  "sources": [
+    {
+      "name": "videocua",
+      "dir": "training/data/videocua",
+      "weight": 0.18
+    },
+    {
+      "name": "agentnet",
+      "dir": "training/data/agentnet",
+      "weight": 0.14
+    },
+    {
+      "name": "procua",
+      "dir": "training/data/procua",
+      "weight": 0.08
+    },
+    {
+      "name": "groundcua",
+      "dir": "training/data/groundcua",
+      "weight": 0.15
+    },
+    {
+      "name": "real_desktop",
+      "dir": "training/data/real_desktop",
+      "weight": 0.15
+    },
+    {
+      "name": "distilled",
+      "dir": "training/data/distilled",
+      "weight": 0.2
+    },
+    {
+      "name": "virtual_v2",
+      "dir": "training/data/virtual_v2",
+      "weight": 0.1
+    }
+  ]
+}

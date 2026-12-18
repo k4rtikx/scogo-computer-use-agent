@@ -1,0 +1,16 @@
+{
+  "name": "openskydive-videocua-sample",
+  "source": "ServiceNow/VideoCUA (MIT)",
+  "tasks_scanned": 59,
+  "tasks_skipped": 0,
+  "train_records": 245,
+  "eval_records": 54,
+  "single_records": 179,
+  "chunk_records": 120,
+  "unique_frames": 178,
+  "features": {
+    "prev_frame": true,
+    "action_chunks": true
+  },
+  "note": "Frames resized to max width; pixel coordinates rescaled to the resized frame. Hover MOVE_TO/KEY_DOWN/KEY_UP skipped."
+}

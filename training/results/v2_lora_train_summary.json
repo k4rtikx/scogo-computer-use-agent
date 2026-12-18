@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "base_model": "training/cache/Qwen2.5-Omni-3B",
+  "dataset": "training\\data\\virtual_v2",
+  "train_records": 227,
+  "epochs": 2,
+  "grad_accum": 8,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "include_chunks": true,
+  "chunk_records": 96,
+  "prev_frame_records": 157,
+  "optimizer_steps": 56,
+  "trainable_params": 29933568,
+  "total_params": 4744549376,
+  "loss_first": 1.2239,
+  "loss_last": 0.0681,
+  "loss_mean": 0.3309,
+  "elapsed_s": 993.0,
+  "max_vram_gb": 13.44,
+  "output_dir": "training\\outputs\\qwen25-omni-3b-lora-v2"
+}

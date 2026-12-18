@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-12-16 11:18:00",
+  "sglang_config": {
+    "format": "json",
+    "coord_space": "norm1000",
+    "json_max_tokens": 128,
+    "old_json_max_tokens": 320,
+    "early_abort_json": true,
+    "constrained_json": true,
+    "preload_hook": true,
+    "max_tokens_reduction_pct": 60.0
+  },
+  "grounding_crop_encoding": {
+    "crop_box": [
+      528,
+      297,
+      1392,
+      783
+    ],
+    "crop_size": [
+      864,
+      486
+    ],
+    "png": {
+      "p50_ms": 28.736,
+      "p95_ms": 31.017,
+      "mean_ms": 29.596,
+      "min_ms": 27.881,
+      "max_ms": 38.071,
+      "b64_bytes": 811224
+    },
+    "jpeg_q85": {
+      "p50_ms": 2.096,
+      "p95_ms": 2.314,
+      "mean_ms": 2.112,
+      "min_ms": 1.905,
+      "max_ms": 2.634,
+      "b64_bytes": 141216
+    },
+    "faster_x": 13.71,
+    "payload_ratio": 0.174
+  },
+  "fuzzy_anchor": {
+    "elements": 81,
+    "exact_anchor": {
+      "p50_ms": 0.157,
+      "p95_ms": 0.296,
+      "mean_ms": 0.171,
+      "min_ms": 0.141,
+      "max_ms": 1.205
+    },
+    "fuzzy_anchor": {
+      "p50_ms": 0.215,
+      "p95_ms": 0.405,
+      "mean_ms": 0.237,
+      "min_ms": 0.193,
+      "max_ms": 1.59
+    }
+  },
+  "sglang_json_early_abort": {
+    "trailing_delay_ms": 600.0,
+    "wait_full_stream": {
+      "p50_ms": 618.074,
+      "p95_ms": 620.826,
+      "mean_ms": 617.123,
+      "min_ms": 612.468,
+      "max_ms": 620.826
+    },
+    "early_abort": {
+      "p50_ms": 4.784,
+      "p95_ms": 5.352,
+      "mean_ms": 4.916,
+      "min_ms": 4.61,
+      "max_ms": 5.352
+    },
+    "saved_ms_mean": 612.2
+  },
+  "gateway_client_reuse": {
+    "tasks": 8,
+    "fresh_client_per_task": {
+      "p50_ms": 1.856,
+      "p95_ms": 2.602,
+      "mean_ms": 1.818,
+      "min_ms": 1.45,
+      "max_ms": 2.602
+    },
+    "reused_client_across_tasks": {
+      "p50_ms": 0.519,
+      "p95_ms": 0.567,
+      "mean_ms": 0.512,
+      "min_ms": 0.397,
+      "max_ms": 0.567
+    },
+    "saved_ms_within_session": 1.34
+  },
+  "gateway_event_queue": {
+    "events": 20,
+    "per_event_send_delay_ms": 50.0,
+    "direct_await_processing_ms": 1000.0,
+    "queued_enqueue_total_ms": 0.08,
+    "adapter_blocking_reduction": 12578.6
+  },
+  "ui_settle_gate": {
+    "capture_delay_ms": 12.0,
+    "settle_stable_frame": {
+      "p50_ms": 52.601,
+      "p95_ms": 55.216,
+      "mean_ms": 53.09,
+      "min_ms": 50.944,
+      "max_ms": 55.216
+    },
+    "old_fixed_step_delay_plus_recapture": {
+      "p50_ms": 70.851,
+      "p95_ms": 72.581,
+      "mean_ms": 66.802,
+      "min_ms": 58.41,
+      "max_ms": 72.581
+    },
+    "saved_ms_p50": 18.2,
+    "reuses_settled_frame": true,
+    "note": "Old path paid fixed step_delay_ms + next capture; new path waits for stable frames (2 captures, UI-ready) and reuses the final frame as the next observation."
+  },
+  "sensevoice_endpointing": {
+    "idle_silence_s": 0.45,
+    "active_silence_s": 0.33,
+    "old_idle_silence_s": 0.72,
+    "old_active_silence_s": 0.5,
+    "idle_saved_ms": 270.0,
+    "active_saved_ms": 170.0,
+    "partial_interval_ms": 220.0,
+    "semantic_endpoint": true,
+    "defaults_match_expected": true
+  },
+  "l0_macros": {
+    "iters": 1000,
+    "lookup": {
+      "p50_ms": 0.014,
+      "p95_ms": 0.018,
+      "mean_ms": 0.014,
+      "min_ms": 0.005,
+      "max_ms": 0.074
+    }
+  },
+  "l1_microbenchmark": {
+    "frame_diff_p50_ms": 2.46,
+    "frame_diff_p95_ms": 2.87,
+    "watcher_policy_ms": 0.0043,
+    "compact_parse_ms": 0.0118,
+    "tier_route_ms": 0.0014,
+    "iters": 40,
+    "resolution": [
+      1280,
+      800
+    ]
+  }
+}

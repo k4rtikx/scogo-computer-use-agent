@@ -1,0 +1,904 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "compact",
+  "data": "training\\data\\videocua_sample",
+  "records": 32,
+  "parsed": 32,
+  "parse_failures": 0,
+  "parsed_rate": 1.0,
+  "type_accuracy": 0.7812,
+  "exact": 2,
+  "exact_rate": 0.0625,
+  "click_records": 27,
+  "click_parsed": 23,
+  "click_error_p50_px": 380.43,
+  "click_error_p95_px": 1075.1,
+  "click_hit": 0,
+  "click_tolerance_px": 24.0,
+  "click_hit_rate": 0.0,
+  "grounding_records": 0,
+  "grounding_no_valid_click": 0,
+  "grounding_click_outside_bbox": 0,
+  "bbox_margin_px": 4.0,
+  "grounding_bbox_hit": 0,
+  "grounding_bbox_hit_rate": 0.0,
+  "nonclick_records": 5,
+  "nonclick_exact_rate": 0.4,
+  "avg_latency_ms": 221.3,
+  "p50_latency_ms": 229.0,
+  "p95_latency_ms": 271.3,
+  "avg_ttft_ms": 170.6,
+  "p50_ttft_ms": 175.3,
+  "p95_ttft_ms": 212.9,
+  "by_category": {
+    "videocua": {
+      "records": 32,
+      "parsed": 32,
+      "type_ok": 25,
+      "exact": 2,
+      "click_hit": 0,
+      "grounding_hit": 0
+    }
+  },
+  "samples_truncated": true,
+  "samples": [
+    {
+      "id": "videocua_GrassGis_46644-s1",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 1038.85,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 129,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 67,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 67",
+      "latency_ms": 222.7,
+      "ttft_ms": 175.2
+    },
+    {
+      "id": "videocua_GrassGis_46644-s2",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 239.71,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 881,
+        "y": 247,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 666,
+        "y": 353,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 666 353",
+      "latency_ms": 223.1,
+      "ttft_ms": 175.3
+    },
+    {
+      "id": "videocua_GrassGis_46644-s3",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": null,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "drag",
+        "x": 479,
+        "y": 259,
+        "to_x": 1231,
+        "to_y": 577,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 562,
+        "y": 305,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 562 305",
+      "latency_ms": 239.1,
+      "ttft_ms": 191.4
+    },
+    {
+      "id": "videocua_GrassGis_46644-s4",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 839.43,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 406,
+        "y": 422,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1231,
+        "y": 577,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1231 577",
+      "latency_ms": 243.8,
+      "ttft_ms": 180.6
+    },
+    {
+      "id": "videocua_GrassGis_46644-s5",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 490.23,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 522,
+        "y": 292,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1012,
+        "y": 307,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1012 307",
+      "latency_ms": 245.0,
+      "ttft_ms": 181.4
+    },
+    {
+      "id": "videocua_GrassGis_46644-s6",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 380.43,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 845,
+        "y": 493,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 522,
+        "y": 292,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 522 292",
+      "latency_ms": 230.3,
+      "ttft_ms": 181.9
+    },
+    {
+      "id": "videocua_GrassGis_46644-s7",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 116.28,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 897,
+        "y": 597,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 845,
+        "y": 493,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 845 493",
+      "latency_ms": 235.9,
+      "ttft_ms": 188.8
+    },
+    {
+      "id": "videocua_GrassGis_46644-s8",
+      "task_id": "videocua_GrassGis_46644",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 66.19,
+      "task": "On this GrassGis app, please Import a vector map \"new vextor code\" from the file explorer.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 831,
+        "y": 592,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 897,
+        "y": 597,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 897 597",
+      "latency_ms": 279.1,
+      "ttft_ms": 231.0
+    },
+    {
+      "id": "videocua_GrassGis_46646-s1",
+      "task_id": "videocua_GrassGis_46646",
+      "platform": "GrassGis",
+      "image_size": [
+        1280,
+        671
+      ],
+      "screen_size": [
+        1280,
+        671
+      ],
+      "model_frame_size": [
+        1280,
+        671
+      ],
+      "click_error_px": 1235.27,
+      "task": "On this GrassGis app, please Open the layers toolbar.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 30,
+        "y": 122,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 66,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 66",
+      "latency_ms": 212.7,
+      "ttft_ms": 165.3
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s1",
+      "task_id": "videocua_Kdevelop_53146",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        680
+      ],
+      "screen_size": [
+        1280,
+        680
+      ],
+      "model_frame_size": [
+        1280,
+        680
+      ],
+      "click_error_px": 1046.98,
+      "task": "On this Kdevelop app, please Find the plugin word in the written code.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 227,
+        "y": 29,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1266,
+        "y": 158,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1266 158",
+      "latency_ms": 263.9,
+      "ttft_ms": 200.3
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s2",
+      "task_id": "videocua_Kdevelop_53146",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        680
+      ],
+      "screen_size": [
+        1280,
+        680
+      ],
+      "model_frame_size": [
+        1280,
+        680
+      ],
+      "click_error_px": 312.64,
+      "task": "On this Kdevelop app, please Find the plugin word in the written code.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 240,
+        "y": 273,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 552,
+        "y": 253,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 552 253",
+      "latency_ms": 219.0,
+      "ttft_ms": 171.6
+    },
+    {
+      "id": "videocua_Kdevelop_53146-s3",
+      "task_id": "videocua_Kdevelop_53146",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        680
+      ],
+      "screen_size": [
+        1280,
+        680
+      ],
+      "model_frame_size": [
+        1280,
+        680
+      ],
+      "click_error_px": null,
+      "task": "On this Kdevelop app, please Find the plugin word in the written code.",
+      "category": "videocua",
+      "target_action": {
+        "type": "type",
+        "text": "Plugin"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 240,
+        "y": 273,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 240 273",
+      "latency_ms": 235.8,
+      "ttft_ms": 188.0
+    },
+    {
+      "id": "videocua_Kdevelop_53152-s1",
+      "task_id": "videocua_Kdevelop_53152",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 134.35,
+      "task": "On this Kdevelop app, please Use the classes button in the \"View\" menu to hide the side panal in the workspace.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 259,
+        "y": 31,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 126,
+        "y": 50,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 126 50",
+      "latency_ms": 245.0,
+      "ttft_ms": 212.9
+    },
+    {
+      "id": "videocua_Kdevelop_53152-s2",
+      "task_id": "videocua_Kdevelop_53152",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 70.03,
+      "task": "On this Kdevelop app, please Use the classes button in the \"View\" menu to hide the side panal in the workspace.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 284,
+        "y": 63,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 282,
+        "y": 133,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 282 133",
+      "latency_ms": 218.7,
+      "ttft_ms": 171.6
+    },
+    {
+      "id": "videocua_Kdevelop_53543-s1",
+      "task_id": "videocua_Kdevelop_53543",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        684
+      ],
+      "screen_size": [
+        1280,
+        684
+      ],
+      "model_frame_size": [
+        1280,
+        684
+      ],
+      "click_error_px": 733.79,
+      "task": "On this Kdevelop app, please Open the project settings.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 531,
+        "y": 44,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 10,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 10",
+      "latency_ms": 210.6,
+      "ttft_ms": 161.5
+    },
+    {
+      "id": "videocua_Kdevelop_53550-s1",
+      "task_id": "videocua_Kdevelop_53550",
+      "platform": "Kdevelop",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": null,
+      "task": "On this Kdevelop app, please Open a new editor window",
+      "category": "videocua",
+      "target_action": {
+        "type": "key",
+        "keys": "ctrl+n"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 65,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 65",
+      "latency_ms": 220.5,
+      "ttft_ms": 173.0
+    },
+    {
+      "id": "videocua_OnlyOffice_Forms_41768-s1",
+      "task_id": "videocua_OnlyOffice_Forms_41768",
+      "platform": "OnlyOffice Forms",
+      "image_size": [
+        1280,
+        679
+      ],
+      "screen_size": [
+        1280,
+        679
+      ],
+      "model_frame_size": [
+        1280,
+        679
+      ],
+      "click_error_px": 424.13,
+      "task": "On this OnlyOffice Forms app, please Select the form2 for the title.",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 841,
+        "y": 139,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1264,
+        "y": 108,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1264 108",
+      "latency_ms": 223.5,
+      "ttft_ms": 160.2
+    },
+    {
+      "id": "videocua_PDFedit_47590-s1",
+      "task_id": "videocua_PDFedit_47590",
+      "platform": "PDFedit",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 1075.09,
+      "task": "On this PDFedit app, please Insert the image file Screenshot 2024-10-25 202724 into the first page of pdf file Week 1 Preparing_for_ACE_Introduction.pdf",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 1194,
+        "y": 122,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 119,
+        "y": 108,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 119 108",
+      "latency_ms": 208.3,
+      "ttft_ms": 160.7
+    },
+    {
+      "id": "videocua_PDFedit_47590-s2",
+      "task_id": "videocua_PDFedit_47590",
+      "platform": "PDFedit",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": 664.05,
+      "task": "On this PDFedit app, please Insert the image file Screenshot 2024-10-25 202724 into the first page of pdf file Week 1 Preparing_for_ACE_Introduction.pdf",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 578,
+        "y": 370,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1194,
+        "y": 122,
+        "label": "ui element"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1194 122",
+      "latency_ms": 247.2,
+      "ttft_ms": 183.7
+    },
+    {
+      "id": "videocua_PDFedit_47590-s3",
+      "task_id": "videocua_PDFedit_47590",
+      "platform": "PDFedit",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screen_size": [
+        1280,
+        720
+      ],
+      "model_frame_size": [
+        1280,
+        720
+      ],
+      "click_error_px": null,
+      "task": "On this PDFedit app, please Insert the image file Screenshot 2024-10-25 202724 into the first page of pdf file Week 1 Preparing_for_ACE_Introduction.pdf",
+      "category": "videocua",
+      "target_action": {
+        "type": "click",
+        "x": 725,
+        "y": 333,
+        "label": "ui element"
+      },
+      "pred_action": {
+        "type": "type",
+        "text": "Screenshot 2024-10-25 202724"
+      },
+      "error": null,
+      "bbox": null,
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": false,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "type Screenshot 2024-10-25 202724",
+      "latency_ms": 419.3,
+      "ttft_ms": 118.7
+    }
+  ],
+  "timestamp": 1797352241.5808582
+}

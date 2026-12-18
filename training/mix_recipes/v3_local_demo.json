@@ -1,0 +1,9 @@
+{
+  "name": "v3-local-demo",
+  "description": "Small reproducible mix using only the two bundled multimodal datasets.",
+  "seed": 42,
+  "sources": [
+    {"name": "virtual_v2", "dir": "training/data/virtual_v2", "weight": 1},
+    {"name": "videocua_sample", "dir": "training/data/videocua_sample", "weight": 1}
+  ]
+}

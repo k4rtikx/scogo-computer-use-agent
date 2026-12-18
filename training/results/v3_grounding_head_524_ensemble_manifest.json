@@ -1,0 +1,84 @@
+{
+  "name": "v3_grounding_head_524k_ensemble",
+  "description": "Equal-weight probability ensemble of four 524K grounding heads sharing one Qwen2.5-Omni-3B Thinker forward; cell probabilities averaged, intra-cell offsets probability-weighted.",
+  "backbone": "Qwen2.5-Omni-3B",
+  "image_max_pixels": 524288,
+  "patch_layers_union": [
+    -1,
+    -13
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "members": [
+    {
+      "role": "v5_old_last",
+      "checkpoint": "training/results/v3_grounding_head_v5_524_scale.pt",
+      "arch": "v5",
+      "patch_layers": [
+        -1
+      ],
+      "trained_on": "13,633 new GroundCUA, 30 epochs, Colab L4"
+    },
+    {
+      "role": "v5_mid",
+      "checkpoint": "training/results/v3_grounding_head_v5_524_mid_scale.pt",
+      "arch": "v5",
+      "patch_layers": [
+        -13
+      ],
+      "trained_on": "13,633 new GroundCUA, 25 epochs, local"
+    },
+    {
+      "role": "v2_concat",
+      "checkpoint": "training/results/v3_grounding_head_v2_524_concat_scale.pt",
+      "arch": "v2",
+      "patch_layers": [
+        -1,
+        -13
+      ],
+      "trained_on": "13,633 new GroundCUA, 25 epochs, local"
+    },
+    {
+      "role": "v5_concat",
+      "checkpoint": "training/results/v3_grounding_head_v5_524_concat_scale.pt",
+      "arch": "v5",
+      "patch_layers": [
+        -1,
+        -13
+      ],
+      "trained_on": "13,633 new GroundCUA, best epoch 20/30, local"
+    }
+  ],
+  "metrics": {
+    "val": {
+      "records": 1380,
+      "bbox_hit": 714,
+      "center_hit": 568,
+      "strict_bbox_hit": 573,
+      "median_center_err_px": 32.68
+    },
+    "test_cached": {
+      "records": 120,
+      "bbox_hit": 58,
+      "center_hit": 50,
+      "strict_bbox_hit": 46,
+      "median_center_err_px": 29.93
+    },
+    "test_live": {
+      "records": 120,
+      "bbox_hit": 58,
+      "center_hit": 50,
+      "strict_bbox_hit": 46,
+      "median_center_err_px": 29.55,
+      "avg_latency_ms": 430.5,
+      "p50_latency_ms": 417.2,
+      "p95_latency_ms": 456.7,
+      "max_vram_gb": 8.37
+    }
+  },
+  "usage": "python training/eval_grounding_head_live.py --head training/results/v3_grounding_head_v5_524_scale.pt,training/results/v3_grounding_head_v5_524_mid_scale.pt,training/results/v3_grounding_head_v2_524_concat_scale.pt,training/results/v3_grounding_head_v5_524_concat_scale.pt --model training/cache/Qwen2.5-Omni-3B --data <GROUNDCUA_SCALE_DIR> --eval-file <STRAT120_JSONL> --image-max-pixels 524288"
+}

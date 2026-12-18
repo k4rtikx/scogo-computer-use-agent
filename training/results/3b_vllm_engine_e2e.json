@@ -1,0 +1,83 @@
+[
+  {
+    "task": "Write a note: OpenSkydive runs real-time comp",
+    "status": "done",
+    "steps": 3,
+    "success": true,
+    "wall_ms": 1175.5,
+    "per_call_ms": [
+      479.6,
+      309.3,
+      257.6
+    ],
+    "avg_call_ms": 348.9,
+    "capture_ms": 13.3,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 228.2,
+    "notes": "OpenSkydive runs real-time computer-use ",
+    "messages": null
+  },
+  {
+    "task": "Take a note: Meet the team at nine thirty in ",
+    "status": "done",
+    "steps": 3,
+    "success": true,
+    "wall_ms": 834.1,
+    "per_call_ms": [
+      230.7,
+      246.3,
+      261.2
+    ],
+    "avg_call_ms": 246.1,
+    "capture_ms": 3.8,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 240.1,
+    "notes": "Meet the team at nine thirty in the morn",
+    "messages": null
+  },
+  {
+    "task": "Send a message: The new onboarding video is u",
+    "status": "error",
+    "steps": 8,
+    "success": [],
+    "wall_ms": 2139.2,
+    "per_call_ms": [
+      230.1,
+      201.1,
+      282.9,
+      265.3,
+      235.4,
+      232.0,
+      235.2,
+      232.3
+    ],
+    "avg_call_ms": 239.3,
+    "capture_ms": 3.9,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 213.3,
+    "notes": null,
+    "messages": null
+  },
+  {
+    "task": "在笔记里写下：实时响应和随时打断是最重要的体验。",
+    "status": "done",
+    "steps": 3,
+    "success": true,
+    "wall_ms": 828.2,
+    "per_call_ms": [
+      229.5,
+      261.3,
+      241.2
+    ],
+    "avg_call_ms": 244.0,
+    "capture_ms": 3.9,
+    "tier_plan": "L2",
+    "last_used_tier": "L2",
+    "last_total_ms": 220.3,
+    "notes": "实时响应和随时打断是最重要的体验。",
+    "messages": null
+  }
+]

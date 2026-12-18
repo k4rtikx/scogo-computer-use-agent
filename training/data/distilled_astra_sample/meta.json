@@ -1,0 +1,15 @@
+{
+  "name": "openskydive-distilled-astra-sample",
+  "description": "Cross-platform sample of GPT-6.3-Astra (max reasoning) teacher labels on real GroundCUA screenshots, verified against GroundCUA bounding boxes (click inside bbox +/- 4px).",
+  "teacher": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "max"
+  },
+  "full_dataset": "<TEMP>\\openskydive_v3\\data\\distilled_astra_v3",
+  "full_verified_records": 164,
+  "sample_train_records": 12,
+  "sample_eval_records": 3,
+  "license_note": "Derived from GroundCUA (MIT); see training/README.md. Teacher data: use in accordance with OpenAI terms.",
+  "generated": "2026-12-15"
+}

@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  PYTHONUTF8: "1"
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  test:
+    name: ${{ matrix.os }} · Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install package + test deps
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Unit & integration tests
+        run: python -m pytest
+      - name: Demo CLI doctor
+        run: python -m openskydive doctor --demo
+      - name: Demo CLI task run
+        run: |
+          python -m openskydive run "Write a note: ci smoke test" --demo --yes
+      - name: Virtual desktop benchmark
+        run: python -m openskydive bench --repeat 1
+      - name: Dataset and training CLI help
+        run: |
+          python training/check_dataset.py training/data/virtual training/data/virtual_v2 training/data/videocua_sample training/data/distilled_astra_sample training/data/synthetic_ui_sample
+          python training/train_lora.py --help
+          python training/evaluate_omni.py --help
+          python training/import_public_dataset.py --self-test
+          python training/generate_synthetic_ui_dataset.py --help
+          python training/import_screenspot.py --help
+          python training/import_videocua.py --help
+          python training/import_groundcua.py --help
+          python training/import_nightwatch.py --help
+          python training/import_agent_trajectories.py --help
+          python training/merge_datasets.py --help
+          python training/swa_bench.py --help
+          python training/export_merged_l2.py --help
+          python training/eval_l2_server.py --help
+          python training/eval_engine_l2.py --help

@@ -1,0 +1,681 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "local-omni",
+  "format": "compact",
+  "data": "<temp>/openskydive_v3\\data\\groundcua_v3",
+  "records": 120,
+  "parsed": 120,
+  "parsed_rate": 1.0,
+  "type_accuracy": 1.0,
+  "exact": 0,
+  "exact_rate": 0.0,
+  "click_records": 120,
+  "click_parsed": 120,
+  "click_hit": 4,
+  "click_tolerance_px": 24.0,
+  "click_hit_rate": 0.0333,
+  "grounding_records": 120,
+  "grounding_bbox_hit": 7,
+  "grounding_bbox_hit_rate": 0.0583,
+  "nonclick_records": 0,
+  "nonclick_exact_rate": 0.0,
+  "avg_latency_ms": 294.3,
+  "p50_latency_ms": 279.6,
+  "p95_latency_ms": 360.9,
+  "avg_ttft_ms": 194.8,
+  "p50_ttft_ms": 198.1,
+  "p95_ttft_ms": 245.0,
+  "by_category": {
+    "groundcua": {
+      "records": 120,
+      "parsed": 120,
+      "type_ok": 120,
+      "exact": 0,
+      "click_hit": 4,
+      "grounding_hit": 7
+    }
+  },
+  "samples": [
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e1",
+      "task": "Click the button labeled \"minimize\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1172,
+        "y": 10,
+        "label": "minimize"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1250,
+        "y": 10,
+        "label": "minimize"
+      },
+      "bbox": [
+        1162,
+        5,
+        1182,
+        15
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1250 10 minimize",
+      "latency_ms": 307.4,
+      "ttft_ms": 229.1
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e2",
+      "task": "Click the button labeled \"delete\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 222,
+        "y": 64,
+        "label": "delete"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1254,
+        "y": 10,
+        "label": "delete"
+      },
+      "bbox": [
+        203,
+        44,
+        242,
+        84
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1254 10 delete",
+      "latency_ms": 280.7,
+      "ttft_ms": 202.0
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e3",
+      "task": "Click the information display labeled \"folders\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 595,
+        "y": 124,
+        "label": "folders"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1254,
+        "y": 14,
+        "label": "folders"
+      },
+      "bbox": [
+        571,
+        115,
+        619,
+        132
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1254 14 folders",
+      "latency_ms": 238.9,
+      "ttft_ms": 161.8
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e4",
+      "task": "Click the others labeled \"cursor\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 58,
+        "y": 172,
+        "label": "cursor"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1254,
+        "y": 124,
+        "label": "cursor"
+      },
+      "bbox": [
+        50,
+        164,
+        67,
+        179
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1254 124 cursor",
+      "latency_ms": 294.0,
+      "ttft_ms": 196.7
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e5",
+      "task": "Click the information display labeled \"261 459\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 324,
+        "y": 664,
+        "label": "261 459"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 261,
+        "y": 459,
+        "label": "ui element"
+      },
+      "bbox": [
+        299,
+        653,
+        349,
+        674
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 261 459",
+      "latency_ms": 254.9,
+      "ttft_ms": 196.0
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e6",
+      "task": "Click the information display labeled \"comment\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 464,
+        "y": 124,
+        "label": "comment"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1000,
+        "y": 100,
+        "label": "comment"
+      },
+      "bbox": [
+        435,
+        117,
+        494,
+        132
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1000 100 comment",
+      "latency_ms": 302.7,
+      "ttft_ms": 202.2
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e7",
+      "task": "Click the menu labeled \"edit\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 46,
+        "y": 32,
+        "label": "edit"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 12,
+        "y": 12,
+        "label": "edit"
+      },
+      "bbox": [
+        32,
+        23,
+        61,
+        40
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 12 12 edit",
+      "latency_ms": 234.5,
+      "ttft_ms": 195.9
+    },
+    {
+      "id": "groundcua_7-Zip_001f0079a489909e-e8",
+      "task": "Click the others labeled \"4 459\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 226,
+        "y": 198,
+        "label": "4 459"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 4,
+        "y": 459,
+        "label": "ui element"
+      },
+      "bbox": [
+        207,
+        191,
+        244,
+        204
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 4 459",
+      "latency_ms": 214.4,
+      "ttft_ms": 194.5
+    },
+    {
+      "id": "groundcua_7-Zip_05fc17e86cf53fe0-e1",
+      "task": "Click the navigation labeled \"Documents\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 105,
+        "y": 112,
+        "label": "Documents"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 60,
+        "label": "Documents"
+      },
+      "bbox": [
+        71,
+        89,
+        139,
+        134
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 100 60 Documents",
+      "latency_ms": 305.8,
+      "ttft_ms": 247.1
+    },
+    {
+      "id": "groundcua_7-Zip_05fc17e86cf53fe0-e2",
+      "task": "Click the navigation labeled \"View\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 80,
+        "y": 53,
+        "label": "View"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1244,
+        "y": 124,
+        "label": "View"
+      },
+      "bbox": [
+        63,
+        45,
+        97,
+        61
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1244 124 View",
+      "latency_ms": 294.2,
+      "ttft_ms": 197.6
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e1",
+      "task": "Click the button labeled \"debugger\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 86,
+        "y": 65,
+        "label": "debugger"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 122,
+        "y": 12,
+        "label": "debugger"
+      },
+      "bbox": [
+        73,
+        52,
+        100,
+        78
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 122 12 debugger",
+      "latency_ms": 262.9,
+      "ttft_ms": 204.5
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e2",
+      "task": "Click the others labeled \"charge\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 966,
+        "y": 11,
+        "label": "charge"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 100,
+        "label": "charge"
+      },
+      "bbox": [
+        953,
+        0,
+        980,
+        22
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 100 100 charge",
+      "latency_ms": 279.6,
+      "ttft_ms": 203.1
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e3",
+      "task": "Click the navigation labeled \"file tab\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 78,
+        "y": 97,
+        "label": "file tab"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 10,
+        "y": 10,
+        "label": "file tab"
+      },
+      "bbox": [
+        43,
+        87,
+        113,
+        107
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 10 10 file tab",
+      "latency_ms": 223.9,
+      "ttft_ms": 162.9
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e4",
+      "task": "Click the button labeled \"file setting\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1246,
+        "y": 93,
+        "label": "file setting"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1200,
+        "y": 10,
+        "label": "file setting"
+      },
+      "bbox": [
+        1214,
+        83,
+        1279,
+        103
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1200 10 file setting",
+      "latency_ms": 299.5,
+      "ttft_ms": 202.5
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e5",
+      "task": "Click the menu labeled \"main setting\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 22,
+        "y": 10,
+        "label": "main setting"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1200,
+        "y": 10,
+        "label": "main setting"
+      },
+      "bbox": [
+        11,
+        0,
+        33,
+        21
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1200 10 main setting",
+      "latency_ms": 260.9,
+      "ttft_ms": 163.3
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e6",
+      "task": "Click the information display labeled \"file information\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1110,
+        "y": 790,
+        "label": "file information"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 1250,
+        "y": 10,
+        "label": "file information"
+      },
+      "bbox": [
+        972,
+        782,
+        1249,
+        799
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 1250 10 file information",
+      "latency_ms": 295.5,
+      "ttft_ms": 198.1
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e7",
+      "task": "Click the input elements labeled \"code\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 277,
+        "y": 200,
+        "label": "code"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 200,
+        "label": "code"
+      },
+      "bbox": [
+        70,
+        113,
+        484,
+        286
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": true
+      },
+      "raw": "click 100 200 code",
+      "latency_ms": 278.7,
+      "ttft_ms": 200.5
+    },
+    {
+      "id": "groundcua_Arduino_IDE_061da08a7f2a6b5a-e8",
+      "task": "Click the sidebar labeled \"library manager\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 18,
+        "y": 198,
+        "label": "library manager"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 12,
+        "y": 12,
+        "label": "library manager"
+      },
+      "bbox": [
+        1,
+        181,
+        36,
+        214
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 12 12 library manager",
+      "latency_ms": 257.8,
+      "ttft_ms": 199.2
+    },
+    {
+      "id": "groundcua_Arduino_IDE_107bbd3e4c449911-e1",
+      "task": "Click the navigation labeled \"file information\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 1052,
+        "y": 792,
+        "label": "file information"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 10,
+        "y": 10,
+        "label": "file information"
+      },
+      "bbox": [
+        891,
+        784,
+        1214,
+        799
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 10 10 file information",
+      "latency_ms": 321.1,
+      "ttft_ms": 262.5
+    },
+    {
+      "id": "groundcua_Arduino_IDE_107bbd3e4c449911-e2",
+      "task": "Click the others labeled \"verify\".",
+      "category": "groundcua",
+      "target_action": {
+        "type": "click",
+        "x": 20,
+        "y": 17,
+        "label": "verify"
+      },
+      "pred_action": {
+        "type": "click",
+        "x": 100,
+        "y": 100,
+        "label": "verify"
+      },
+      "bbox": [
+        4,
+        2,
+        35,
+        32
+      ],
+      "exact": false,
+      "click_metrics": {
+        "click_parsed": true,
+        "hit_tol": false,
+        "bbox_hit": false
+      },
+      "raw": "click 100 100 verify",
+      "latency_ms": 275.8,
+      "ttft_ms": 198.5
+    }
+  ],
+  "timestamp": 1797337458.999734
+}

@@ -1,0 +1,117 @@
+{
+  "model": "training/cache/Qwen2.5-Omni-3B",
+  "adapter": "training/outputs/qwen25-omni-3b-compact",
+  "data": "training\\data\\virtual_v2",
+  "output_format": "compact",
+  "swa": {},
+  "next_action": {
+    "records": 4,
+    "exact": 4,
+    "exact_rate": 1.0,
+    "parsed_rate": 1.0,
+    "avg_latency_ms": 2160.2,
+    "p50_latency_ms": 2263.9,
+    "p95_latency_ms": 2745.4,
+    "avg_prep_ms": 22.2,
+    "avg_gen_ms": 2138.0,
+    "avg_out_tokens": 12.0,
+    "decode_tokens_per_s": 5.6,
+    "samples": [
+      {
+        "id": "t001-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 2745.4,
+        "prep_ms": 34.3,
+        "gen_ms": 2711.1,
+        "out_tokens": 12
+      },
+      {
+        "id": "t001-s2",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "pred_action": {
+          "type": "type",
+          "text": "OpenSkydive runs real-time computer-use tasks locally."
+        },
+        "raw": "type OpenSkydive runs real-time computer-use tasks locally.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 2263.9,
+        "prep_ms": 26.2,
+        "gen_ms": 2237.7,
+        "out_tokens": 14
+      },
+      {
+        "id": "t001-s3",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "pred_action": {
+          "type": "done",
+          "text": "Saved your note in the Notes app."
+        },
+        "raw": "done Saved your note in the Notes app.",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1806.9,
+        "prep_ms": 18.4,
+        "gen_ms": 1788.4,
+        "out_tokens": 10
+      },
+      {
+        "id": "t005-s1",
+        "category": "notes",
+        "modality": "text",
+        "target_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "pred_action": {
+          "type": "click",
+          "x": 76,
+          "y": 124,
+          "label": "Notes app icon"
+        },
+        "raw": "click 76 124 Notes app icon",
+        "exact": true,
+        "error": "",
+        "latency_ms": 1824.5,
+        "prep_ms": 9.7,
+        "gen_ms": 1814.8,
+        "out_tokens": 12
+      }
+    ]
+  },
+  "rollout": {
+    "tasks": 0,
+    "successes": 0,
+    "task_success_rate": 0.0,
+    "per_task": []
+  },
+  "timestamp": 1797315876.0132706
+}
